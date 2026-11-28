@@ -19,3 +19,12 @@ test('guide exposes nine distinct existing technical demos',()=>{
  assert.equal(links.length,9);assert.equal(new Set(links).size,9);
  for(const x of links)assert.ok(fs.existsSync(path.join(root,'forschung',x,'index.html')));
 });
+test('every guide language preserves the Cannon name beside its functional description',()=>{
+ for(const file of ['index.html','en.html','ru.html']){
+  const html=fs.readFileSync(path.join(root,'forschung/wegweiser',file),'utf8');
+  const cards=[...html.matchAll(/<article\b[^>]*>([\s\S]*?)<\/article>/g)].map(match=>match[1]);
+  const cannon=cards.filter(card=>/href="\.\.\/singularity-cannon\/"/.test(card));
+  assert.equal(cannon.length,1,file);
+  assert.match(cannon[0],/<h2>Singularity Cannon · /,file);
+ }
+});
