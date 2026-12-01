@@ -44,3 +44,34 @@ jobs:
           path: tests/browser/artifacts/
           if-no-files-found: ignore
           retention-days: 3
+
+  desktop:
+    runs-on: windows-2022
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+      - name: Install desktop dependencies
+        working-directory: desktop/ashbound
+        run: npm ci --no-audit --no-fund
+      - name: Audit desktop dependencies
+        working-directory: desktop/ashbound
+        run: npm audit --audit-level=moderate
+      - name: Package Windows desktop
+        working-directory: desktop/ashbound
+        run: npm run package:win
+      - name: Confirm packaged application
+        shell: pwsh
+        run: |
+          $package = '.local-qa/ashbound-desktop/ASHBOUND-win32-x64'
+          foreach ($name in @('ASHBOUND.exe', 'resources/app.asar')) {
+            $path = Join-Path $package $name
+            if (-not (Test-Path -LiteralPath $path -PathType Leaf)) {
+              throw "Missing packaged application file: $path"
+            }
+            Get-FileHash -LiteralPath $path -Algorithm SHA256
+          }
