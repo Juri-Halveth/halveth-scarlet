@@ -2,13 +2,13 @@
 
 # Zustände, Zeit und Varianten · Interaktiver Funktionsraum
 
-SCARLET ist ein browserlokaler Prototyp für Textzustände und Varianten. Der Funktionsraum führt die vorhandenen GStar-Operationen aus und zeigt daneben eine endliche regelbasierte Zellensimulation.
+Gib einen kurzen Text ein, erzeuge eine Variante und spiele die gespeicherten Schritte noch einmal ab. Daneben kannst du eine Zellensimulation anhalten und beobachten, wie sich ihr Zustand mit jedem Schritt verändert. Beide Werkzeuge laufen in deinem Browser.
 
 [**Funktionsraum direkt öffnen**](https://juri-halveth.github.io/halveth-scarlet/) · [Technische Demos](https://juri-halveth.github.io/halveth-scarlet/forschung/wegweiser/) · [Quellcode](https://github.com/Juri-Halveth/halveth-scarlet/tree/main)
 
 **Stand und Grenze:** Eingabe, Varianten, Snapshots, Replay und JSON-Export sind lokal bedienbar. Die Replay-Prüfung gilt für das Textledger und seine Selbstkonsistenz; Zellbewegung und Signale sind ein Modell, keine Außenmessung. Die Einstiegsfläche lädt lokale Ressourcen und hat `connect-src 'none'`; dort gibt es weder Konten noch Wallet-Abfragen.
 
-**Person: Juri. Projekt: HALVETH.** [Namenszuordnung](IDENTITY.md). [Windows: alte glTF-Arbeitskopien prüfen und gezielt reparieren](docs/WINDOWS_GLTF_RECOVERY.md).
+[Alte glTF-Arbeitskopien unter Windows prüfen und reparieren](docs/WINDOWS_GLTF_RECOVERY.md).
 
 ![SCARLET: verzweigte Zustände und Zellräume](assets/netz-starship-hero.svg)
 
@@ -148,7 +148,7 @@ Kontextseiten wurden privat gesichert. Die JURI-THESIS ist als gezielte
 öffentliche Ausnahme wieder erreichbar. Der Redaktionscommit schrieb keine
 Git-Historie um.
 
-Projektleitung: **Juri / HALVETH**. Entwicklung mit KI-Unterstützung.
+Projektleitung: **Juri / HALVETH**. Entwicklung mit KI-Unterstützung. [Namenszuordnung](IDENTITY.md).
 [Lizenzen und Herkunft](LICENSES.md) · Kontakt: **security@halveth.de**.
 
 [Portal Chess direkt öffnen](https://juri-halveth.github.io/halveth-scarlet/forschung/portal-chess/)
