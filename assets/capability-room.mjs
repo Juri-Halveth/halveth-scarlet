@@ -8,7 +8,7 @@ const defaults = Object.fromEntries([
   ...[...document.querySelectorAll('[data-i18n-aria]')].map(el => [el.dataset.i18nAria, el.getAttribute('aria-label')]),
 ]);
 const copy = {
-  de: { ...defaults,
+  de: { ...defaults, initializing: 'Lokaler Raum wird vorbereitet …',
     ready: 'Keim erhalten. Zwei lokale Operationen sind ausgeführt.', planted: 'Neuer Lauf: Eingabe erhalten und Zustand materialisiert.',
     branched: 'Neue Variante erzeugt. Der Elternzustand bleibt erhalten.', observed: 'Ausgewählten Textzustand gelesen und Beobachtung protokolliert.',
     captured: 'Snapshot des bisherigen Textledgers erhalten.', verified: 'Replay bestanden: Textledger aus den Befehlen exakt rekonstruiert.',
@@ -99,7 +99,7 @@ let room = null, running = !matchMedia('(prefers-reduced-motion: reduce)').match
 let statusKey = 'initializing', statusError = false, phase = 'seed', dirty = true;
 let lastFrame = 0, lastPaint = 0, lastNumbers = 0, hiddenAt = null;
 const canvas = $('room-canvas');
-const renderer = createLightRenderer(canvas);
+let renderer = createLightRenderer(canvas);
 if (!renderer) $('field-fallback').hidden = false;
 let renderContent = { states: [], selectedId: null };
 let width = 0, height = 0;
@@ -107,7 +107,7 @@ let width = 0, height = 0;
 function notice(key, error = false) {
   statusKey = key; statusError = error;
   $('room-status').textContent = t(key);
-  $('room-status').dataset.state = error ? 'error' : 'ready';
+  $('room-status').dataset.state = error ? 'error' : key === 'initializing' ? 'loading' : renderer ? 'ready' : 'degraded';
 }
 function setPhase(value) {
   phase = value;
@@ -174,6 +174,7 @@ async function plant(initial = false) {
     text: $('seed-text').value, label: $('seed-label').value, seed: Number(seedString), runId: 'STATE_SPACE_' + Date.now().toString(36) });
   room = candidate;
   lastFrame = 0; setPhase('seed'); report(); dirty = true;
+  draw(room.ecology());
   notice(initial ? 'ready' : 'planted');
 }
 $('plant').addEventListener('click', () => action(() => plant(), { requiresRoom: false }));
@@ -204,8 +205,16 @@ function resize() {
 }
 new ResizeObserver(resize).observe(canvas);
 function draw(snapshot) {
-  renderer?.render(snapshot, renderContent, { phase,
-    instant: !running || matchMedia('(prefers-reduced-motion: reduce)').matches });
+  if (!renderer) return;
+  try {
+    if (renderer.render(snapshot, renderContent, { phase,
+      instant: !running || matchMedia('(prefers-reduced-motion: reduce)').matches })) return;
+  } catch {
+    // The local state, log and export are still usable without graphics.
+  }
+  renderer = null;
+  $('field-fallback').hidden = false;
+  notice(statusKey, statusError);
 }
 function frame(now) {
   if (room && !document.hidden) {

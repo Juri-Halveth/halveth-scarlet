@@ -138,7 +138,7 @@ export function createLightRenderer(canvas) {
     light(cx-core*.15,cy-core*.17,core*.5,1,1);
   }
   function render(snapshot, content, {phase='seed', instant=false}={}) {
-    if(!width||!height||!background||!content.states.length)return;
+    if(!width||!height||!background||!content.states.length)return false;
     const time=snapshot.modelMs/1000;
     if(runKey!==content.states[0].id){runKey=content.states[0].id;births=new Map();activePhase=phase;previousForm=currentForm=FORM[phase];phaseStart=snapshot.modelMs;}
     if(phase!==activePhase){previousForm=instant?FORM[phase]:currentForm;activePhase=phase;phaseStart=snapshot.modelMs;}
@@ -177,6 +177,7 @@ export function createLightRenderer(canvas) {
     }
     for(const {x,y,node} of nodes.values())light(x,y,node.phase==='REST'?9:18,node.phase==='REST'?0:3,node.depth ? .5 : .85);
     ctx.globalCompositeOperation='source-over';ctx.globalAlpha=1;
+    return true;
   }
   return Object.freeze({resize,render});
 }
