@@ -855,11 +855,11 @@ try {
   $("active-correction").textContent = data.currentCorrections
     .map((c) => c.current)
     .join(" ");
-  $("load-status").hidden = true;
   renderResearch();
   renderInventory();
   renderNotebook();
   chooseView("discover");
+  $("load-status").hidden = true;
 } catch (err) {
   $("load-status").textContent =
     "Der Forschungsstand ist gerade unvollständig: " +

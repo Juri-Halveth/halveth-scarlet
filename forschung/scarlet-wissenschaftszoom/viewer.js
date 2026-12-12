@@ -155,7 +155,6 @@ async function main() {
     const dustTexture = lowTextures.earth
     const uniforms = Object.fromEntries(['angle','latitude','zoom','aspect','detailBlend','dustOn','lightingOn','reliefMode','sun','lowTex','highTex','dustTex','earthTex'].map(name => [name, gl.getUniformLocation(program,name)]))
     gl.uniform1i(uniforms.lowTex, 0); gl.uniform1i(uniforms.highTex, 1); gl.uniform1i(uniforms.dustTex, 2); gl.uniform1i(uniforms.earthTex, 3)
-    canvas.dataset.renderer = 'webgl'
     const setStatus = message => { status.textContent = message }
     function updateDetailButton() {
       detailButton.textContent = !detailRequested ? '8192er Detail laden' : highMode === mode && highTexture ? '2048er Vorschau nutzen' : 'Detail-Laden abbrechen'
@@ -244,6 +243,7 @@ async function main() {
       gl.drawArrays(gl.TRIANGLES, 0, 6)
       if (update) updateUI(angle, now)
     }
+    const renderSize = () => Math.min(1440, Math.max(320, Math.round(canvas.clientWidth * Math.min(window.devicePixelRatio || 1, 1.7))))
     function draw(now) {
       drawPending = false
       if (document.hidden || exportBusy) return
@@ -252,7 +252,7 @@ async function main() {
       yaw = reducedMotion.matches ? yawTarget : smoothToward(yaw, yawTarget, dt)
       latitude = reducedMotion.matches ? latTarget : smoothToward(latitude, latTarget, dt)
       if (highMode === mode && highTexture && detailBlend < 1) detailBlend = reducedMotion.matches ? 1 : Math.min(1, (now - detailStart) / 450)
-      const n = Math.min(1440, Math.max(320, Math.round(canvas.clientWidth * Math.min(window.devicePixelRatio || 1, 1.7))))
+      const n = renderSize()
       if (benchmark && benchmark.renderSize !== null && benchmark.renderSize !== n) cancelBenchmark('Renderfläche hat sich während der Messung geändert.')
       render(n, n, now, now - lastUI > 35)
       if (benchmark) {
@@ -382,8 +382,11 @@ async function main() {
       else schedule()
     })
     updateDetailButton()
+    const size = renderSize()
+    render(size, size, performance.now())
+    if (gl.isContextLost() || gl.getError() !== gl.NO_ERROR) throw new Error('Das erste Bild konnte nicht gezeichnet werden.')
+    canvas.dataset.renderer = 'webgl'
     setStatus(reducedMotion.matches ? 'WebGL bereit. Reduzierte Bewegung aktiv; 2048er Vorschau geladen. 8192er Detail ist wählbar.' : 'WebGL bereit. Blick und Zoom gleiten kontinuierlich; 2048er Vorschau geladen. 8192er Detail ist wählbar.')
-    schedule()
   } catch (error) {
     controls.forEach(el => el.disabled = true)
     status.textContent = `Interaktive Ansicht nicht gestartet: ${error.message}`
