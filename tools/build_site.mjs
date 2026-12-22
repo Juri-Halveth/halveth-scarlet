@@ -95,7 +95,7 @@ for (const name of thesisAssets.filter(name=>name.endsWith('.js'))) {
 }
 // Version shared presentation by the exact copied bytes, not a release label.
 const assetDigests=Object.fromEntries([
-  'assets/entry-scroll.js','assets/portal-shell.css','assets/portal-shell.js','languages/hub-language.css','assets/mobile.css',
+  'assets/entry-scroll.js','assets/portal-shell.css','assets/portal-shell.js','languages/hub-language.css','languages/hub-language.js','languages/catalog.js','languages/singularity-cannon.js','languages/portal-chess.js','languages/scarlet-wissenschaftszoom.js','assets/mobile.css',
   'assets/capability-room.css','assets/capability-room.mjs','assets/capability-room-model.mjs','assets/capability-room-visual.mjs',
   'forschung/weltkeimwerk/core.js','forschung/weltkeimwerk/live-core.js',
   ...entityAssets,'assets/universe-data.js',
@@ -129,7 +129,13 @@ for (const file of pages) {
   ].includes(relative);
   const prefix=relativeRoot+'languages/';
   const html=fs.readFileSync(file,'utf8').replace(/<!-- HUB_LANGUAGES_START -->[\s\S]*?<!-- HUB_LANGUAGES_END -->/g,'').replace(/<!-- MOBILE_LAYOUT_START -->[\s\S]*?<!-- MOBILE_LAYOUT_END -->/g,'');
-  const tags=standalonePage?'':'<!-- HUB_LANGUAGES_START --><link rel="stylesheet" href="'+prefix+'hub-language.css"><script src="'+prefix+'catalog.js" defer></script><script src="'+prefix+'hub-language.js" defer></script><!-- HUB_LANGUAGES_END -->';
+  const pageDictionaries={
+    'forschung/singularity-cannon/index.html':'singularity-cannon.js',
+    'forschung/portal-chess/index.html':'portal-chess.js',
+    'forschung/scarlet-wissenschaftszoom/index.html':'scarlet-wissenschaftszoom.js',
+  };
+  const pageDictionary=pageDictionaries[relative]?'<script src="'+prefix+pageDictionaries[relative]+'" defer></script>':'';
+  const tags=standalonePage?'':'<!-- HUB_LANGUAGES_START --><link rel="stylesheet" href="'+prefix+'hub-language.css"><script src="'+prefix+'catalog.js" defer></script>'+pageDictionary+'<script src="'+prefix+'hub-language.js" defer></script><!-- HUB_LANGUAGES_END -->';
   const mobile=standalonePage?'':'<!-- MOBILE_LAYOUT_START --><link rel="stylesheet" href="'+relativeRoot+'assets/mobile.css"><!-- MOBILE_LAYOUT_END -->';
   const archived=/forschung\/(?:ba-uebergangsraum|brightcast-starlight|de-anker-hela|halveth-research|handschriftliche-konvergenzen|microvalue|q-notizen|red-room-dialog|tagesstand-2026-09-13|usdai-sabr-kontext)\//;
   const curated=html.replace(/<a\b[^>]*href=[\"']([^\"']+)[\"'][^>]*>.*?<\/a>/gis,(m,url)=>archived.test(url)?'<a href=\"/halveth-scarlet/forschung/wegweiser/\">Technische Demos / Technical demos</a>':m);

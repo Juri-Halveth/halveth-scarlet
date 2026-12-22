@@ -5,6 +5,7 @@
   "description": "Offline Windows first-person ASHBOUND game prologue",
   "main": "main.cjs",
   "scripts": {
+    "postinstall": "node scripts/patch-electron-plist.mjs",
     "prepare-site": "node prepare-site.cjs",
     "start": "npm run prepare-site && electron .",
     "package:win": "npm run prepare-site && electron-packager . ASHBOUND --platform=win32 --arch=x64 --icon=../../favicon.ico --out=../../.local-qa/ashbound-desktop --overwrite --asar --prune"
@@ -12,5 +13,9 @@
   "devDependencies": {
     "@electron/packager": "20.3.0",
     "electron": "44.9.1"
+  },
+  "overrides": {
+    "plist": "5.0.1",
+    "semver": "7.8.6"
   }
 }

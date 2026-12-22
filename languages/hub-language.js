@@ -6,7 +6,7 @@
  let saved;try{saved=localStorage.getItem('halveth-hub-language');}catch{}
  const pathLanguage=current.pathname.match(/^\/(en|ru)(?:\/|$)/)?.[1];
  let language=supported.has(requested)?requested:pathLanguage||(document.documentElement.hasAttribute('data-language-static')?document.documentElement.lang:supported.has(saved)?saved:'de');
- const dict=window.HalvethHubTranslations||Object.create(null);
+ const dict=Object.assign(Object.create(null),window.HalvethHubTranslations||{},window.HalvethPageTranslations||{});
  const reverse=new Map(),normalized=new Map();
  for(const [source,translations] of Object.entries(dict)){
   normalized.set(source.replace(/\s+/g,' '),source);
@@ -14,7 +14,9 @@
  }
  function t(value){
   const key=String(value).trim(),source=Object.hasOwn(dict,key)?key:reverse.get(key)||normalized.get(key.replace(/\s+/g,' '));
-  return source?(language==='de'?source:dict[source][language]||key):key;
+  if(source)return language==='de'?source:dict[source][language]||key;
+  const dynamic=window.HalvethPageDynamicTranslations;
+  return language==='de'||typeof dynamic!=='function'?key:dynamic(key,language)||key;
  }
  function text(value){
   const trimmed=value.trim();if(!trimmed)return value;
