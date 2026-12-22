@@ -1,11 +1,11 @@
 /* MIT. Local presentation dictionaries; source IDs, code and user input retain their bytes. */
 (function () {
  'use strict';
- const supported=new Set(['de','en','ru']),current=new URL(location.href);
+ const supported=new Set((document.documentElement.dataset?.supportedLanguages||'de en ru').split(/\s+/).filter(Boolean)),current=new URL(location.href);
  const requested=current.searchParams.get('lang');
  let saved;try{saved=localStorage.getItem('halveth-hub-language');}catch{}
  const pathLanguage=current.pathname.match(/^\/(en|ru)(?:\/|$)/)?.[1];
- let language=supported.has(requested)?requested:pathLanguage||(document.documentElement.hasAttribute('data-language-static')?document.documentElement.lang:supported.has(saved)?saved:'de');
+ let language=supported.has(requested)?requested:supported.has(pathLanguage)?pathLanguage:(document.documentElement.hasAttribute('data-language-static')&&supported.has(document.documentElement.lang)?document.documentElement.lang:supported.has(saved)?saved:'de');
  const dict=Object.assign(Object.create(null),window.HalvethHubTranslations||{},window.HalvethPageTranslations||{});
  const reverse=new Map(),normalized=new Map();
  for(const [source,translations] of Object.entries(dict)){
@@ -87,6 +87,7 @@
   const nav=document.createElement('nav');nav.className='hub-navigation';nav.dataset.hubNavigation='';nav.setAttribute('aria-label',language==='ru'?'Главная страница и языки':language==='en'?'Home and languages':'Startseite und Sprachen');
   const home=document.createElement('a');home.href='https://juri-halveth.github.io/'+(language==='de'?'':language+'/');home.textContent=language==='ru'?'← Обзор тем':language==='en'?'← Topic overview':'← Themenübersicht';nav.append(home);
   for(const [lang,label] of [['de','DE'],['en','EN'],['ru','RU']]){
+   if(!supported.has(lang))continue;
    const a=document.createElement('a');a.href=link(location.href,lang);a.textContent=label;a.lang=lang;a.hreflang=lang;
    if(lang===language)a.setAttribute('aria-current','true');
    a.addEventListener('click',event=>{try{localStorage.setItem('halveth-hub-language',lang);}catch{}
