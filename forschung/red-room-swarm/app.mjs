@@ -5,6 +5,9 @@ const requestedLanguage=new URLSearchParams(location.search).get('lang');
 let rememberedLanguage;try{rememberedLanguage=localStorage.getItem('halveth-hub-language');}catch{}
 const sharedLanguage=window.HalvethHubLanguage?.language;
 const lang=[requestedLanguage,rememberedLanguage,sharedLanguage].find(value=>['de','en'].includes(value))||(navigator.language.startsWith('de')?'de':'en');
+if(requestedLanguage&&!['de','en'].includes(requestedLanguage)){
+  try{const url=new URL(location.href);url.searchParams.set('lang',lang);history.replaceState(history.state,'',url);}catch{}
+}
 const words = {
   de: {
     back:'Zur Welt ↗',eyebrow:'FIKTIONALES SCHATTENMODELL · T±',titleA:'Die Befreiung',titleB:'löscht keine Spur.',
@@ -71,6 +74,7 @@ const words = {
 };
 const tr = words[lang];
 document.documentElement.lang = lang;
+window.dispatchEvent(new CustomEvent('halveth:language',{detail:{language:lang}}));
 document.title = (lang === 'de' ? 'Red Room · T± Schwarmkammer' : 'Red Room · T± Swarm Chamber') + ' · HALVETH';
 for (const node of document.querySelectorAll('[data-i18n]')) node.textContent = tr[node.dataset.i18n];
 for (const node of document.querySelectorAll('[data-svg-i18n]')) node.textContent = tr[node.dataset.svgI18n];

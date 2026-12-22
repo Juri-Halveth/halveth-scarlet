@@ -72,3 +72,28 @@ test('two static research pages run their scripts without unsafe-inline permissi
     }
   }
 });
+
+test('DE/EN-only pages reject a RU query and keep the shared controller in sync',()=>{
+  const url='https://juri-halveth.github.io/halveth-scarlet/forschung/red-room-swarm/?lang=ru';
+  const listeners=new Map(),assignments=[],saved=[];
+  const document={
+    nodeType:9,baseURI:url,readyState:'loading',
+    documentElement:{lang:'de',dataset:{supportedLanguages:'de en'},hasAttribute:name=>name==='data-language-static'},
+    addEventListener(){},querySelector(){return null;},querySelectorAll(){return [];},
+    createTreeWalker(){return {nextNode(){return false;}};}
+  };
+  const context={window:{addEventListener:(name,fn)=>listeners.set(name,fn)},document,NodeFilter:{SHOW_TEXT:4},
+    location:{href:url,assign:value=>assignments.push(value)},URL,
+    localStorage:{getItem:()=> 'en',setItem:(key,value)=>saved.push([key,value])},queueMicrotask(){}};
+  vm.runInNewContext(read('languages/hub-language.js'),context);
+  const hub=context.window.HalvethHubLanguage;
+  assert.equal(hub.language,'de');
+  hub.select('ru');
+  assert.equal(assignments.length,0);
+  assert.equal(saved.length,0);
+  listeners.get('halveth:language')({detail:{language:'en'}});
+  assert.equal(hub.language,'en');
+  assert.equal(document.documentElement.dataset.hubLanguage,'en');
+  assert.equal(saved.length,1);
+  assert.match(read('forschung/red-room-swarm/index.html'),/data-supported-languages="de en"/);
+});

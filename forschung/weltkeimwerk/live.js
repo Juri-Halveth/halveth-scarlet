@@ -5,6 +5,9 @@
   const canvas = $('field'), labels = $('inhabitants'), context = canvas.getContext('2d');
   const params = new URL(location.href).searchParams;
   const language = params.get('lang') === 'en' ? 'en' : 'de';
+  if(params.has('lang')&&!['de','en'].includes(params.get('lang'))){
+    try{const url=new URL(location.href);url.searchParams.set('lang',language);history.replaceState(history.state,'',url);}catch{}
+  }
   const en = language === 'en';
   document.documentElement.lang = language;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
