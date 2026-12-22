@@ -34,8 +34,8 @@ def main() -> None:
     ]
     manifest = {
         "schema": "halveth.singularity-release-sha256.v1",
-        "date": "2026-10-18",
-        "revision": 3,
+        "date": "2026-12-22",
+        "revision": 4,
         "distribution": "current",
         "textEncoding": "UTF-8 with LF line endings, matching published Git blobs",
         "files": records,

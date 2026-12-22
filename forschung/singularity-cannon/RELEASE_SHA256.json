@@ -1,7 +1,7 @@
 {
   "schema": "halveth.singularity-release-sha256.v1",
-  "date": "2026-10-18",
-  "revision": 3,
+  "date": "2026-12-22",
+  "revision": 4,
   "distribution": "current",
   "textEncoding": "UTF-8 with LF line endings, matching published Git blobs",
   "files": [
@@ -22,8 +22,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 62082,
-      "sha256": "ef60601c2b366cd0c3dc5cf23077424205fae55a84d846e1d3681bb788ae5df3"
+      "bytes": 62513,
+      "sha256": "0e07c1dd76047cab9e2d9ffac4b72d080cc865bb20df2669ffc5f72344542903"
     },
     {
       "path": "singularity-core.mjs",

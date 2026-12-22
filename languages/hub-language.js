@@ -6,7 +6,7 @@
  let saved;try{saved=localStorage.getItem('halveth-hub-language');}catch{}
  const pathLanguage=current.pathname.match(/^\/(en|ru)(?:\/|$)/)?.[1];
  let language=supported.has(requested)?requested:pathLanguage||(document.documentElement.hasAttribute('data-language-static')?document.documentElement.lang:supported.has(saved)?saved:'de');
- const dict=window.HalvethHubTranslations||Object.create(null);
+ const dict=Object.assign(Object.create(null),window.HalvethHubTranslations||{},window.HalvethPageTranslations||{});
  const reverse=new Map(),normalized=new Map();
  for(const [source,translations] of Object.entries(dict)){
   normalized.set(source.replace(/\s+/g,' '),source);
