@@ -4,6 +4,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
 const vm=require('node:vm');
+const crypto=require('node:crypto');
 const root=path.join(__dirname,'..');
 const read=p=>fs.readFileSync(path.join(root,p),'utf8');
 
@@ -54,4 +55,20 @@ test('Earth zoom CSP allows only the owned NASA image host for its optional dail
   assert.match(html,/Content-Security-Policy/);
   assert.match(html,/img-src 'self' data: blob: https:\/\/gibs\.earthdata\.nasa\.gov/);
   assert.match(html,/script-src 'self'/);
+});
+
+test('two static research pages run their scripts without unsafe-inline permission',()=>{
+  for(const page of ['figuren-und-perspektiven','transaktionsfluss']){
+    const html=read(`forschung/${page}/index.html`).replace(/\r\n?/g,'\n');
+    assert.match(html,/script-src 'self'(?: |;)/);
+    assert.doesNotMatch(html,/script-src[^;]*unsafe-inline/);
+    const scripts=[...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)];
+    const inline=scripts.filter(([,attributes])=>!/\bsrc\s*=/i.test(attributes));
+    if(page==='figuren-und-perspektiven')assert.equal(inline.length,0);
+    else {
+      assert.equal(inline.length,1);
+      const hash='sha256-'+crypto.createHash('sha256').update(inline[0][2]).digest('base64');
+      assert.ok(html.includes(`script-src 'self' '${hash}'`));
+    }
+  }
 });
