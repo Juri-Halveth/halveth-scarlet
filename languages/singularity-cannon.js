@@ -1,5 +1,7 @@
 /* MIT. Presentation text for the Singularity Cannon demo. Model IDs and user data stay unchanged. */
 window.HalvethPageTranslations = Object.freeze({
+  "VERACHEL STUDIOS // ZEITSPUR-LAB 001": {en:"VERACHEL STUDIOS // TIME-TRACE LAB 001",ru:"VERACHEL STUDIOS // ЛАБОРАТОРИЯ ВРЕМЕННОГО СЛЕДА 001"},
+  "INSPIRED BY UNREAL II · ORIGINAL DEMO": {en:"INSPIRED BY UNREAL II · ORIGINAL DEMO",ru:"ВДОХНОВЛЕНО UNREAL II · ОРИГИНАЛЬНАЯ ДЕМОВЕРСИЯ"},
   "HALVETH // SINGULARITY CANNON · Forschungsdemo": {en:"HALVETH // SINGULARITY CANNON · Research demo",ru:"HALVETH // SINGULARITY CANNON · Исследовательская демоверсия"},
   "Eigenständige HALVETH-Spielsimulation eines beweglichen Attraktors, inspiriert von Unreal II. Keine reale Schwarze-Loch-Physik.": {en:"Independent HALVETH game simulation of a moving attractor, inspired by Unreal II. Not real black-hole physics.",ru:"Самостоятельная игровая симуляция HALVETH с движущимся аттрактором, вдохновлённая Unreal II. Это не физика реальной чёрной дыры."},
   "Ein langsames Projektil verändert die": {en:"A slow projectile changes the",ru:"Медленный снаряд изменяет"},

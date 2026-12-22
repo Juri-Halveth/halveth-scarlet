@@ -139,7 +139,7 @@ async function main() {
     const gl = canvas.getContext('webgl', {alpha:true, antialias:false, powerPreference:'high-performance', depth:false, stencil:false, preserveDrawingBuffer:true})
     if (!gl) throw new Error('WebGL auf diesem Gerät nicht verfügbar')
     const maxTexture = gl.getParameter(gl.MAX_TEXTURE_SIZE)
-    $('gpu-limit').textContent = `${maxTexture.toLocaleString('de-DE')} px`
+    $('gpu-limit').textContent = `${maxTexture.toLocaleString(document.documentElement.lang === 'en' ? 'en-US' : document.documentElement.lang === 'ru' ? 'ru-RU' : 'de-DE')} px`
     const program = gl.createProgram()
     gl.attachShader(program, compile(gl, gl.VERTEX_SHADER, vertex))
     gl.attachShader(program, compile(gl, gl.FRAGMENT_SHADER, fragment))
@@ -209,7 +209,7 @@ async function main() {
       $('render-size').textContent = `${canvas.width} × ${canvas.height} px`
       for (const [key, button] of Object.entries(buttons)) button.setAttribute('aria-pressed', String(mode === key))
       zoomInput.value = String(unitFromZoom(Math.exp(logTarget)))
-      zoomValue.value = `${Math.exp(logZoom).toFixed(2).replace('.', ',')}×`
+      zoomValue.value = `${Math.exp(logZoom).toFixed(2).replace('.', document.documentElement.lang === 'en' ? '.' : ',')}×`
       $('zoom-out').disabled = logTarget <= 0; $('zoom-in').disabled = logTarget >= LOG_MAX
       sourceLine.textContent = mode === 'earth' && satelliteState === 'ready' ? `NASA MODIS/GIBS · angefragter Bildtag ${dailyDate} · zeitversetzt` : modes[mode].label
       stage.dataset.zoom = Math.exp(logZoom).toFixed(4)

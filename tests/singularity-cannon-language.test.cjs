@@ -4,6 +4,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
 const vm=require('node:vm');
+const crypto=require('node:crypto');
 const root=path.join(__dirname,'..');
 const read=p=>fs.readFileSync(path.join(root,p),'utf8');
 
@@ -39,4 +40,12 @@ test('public build includes versioned dictionary before the language controller'
   const dictionary=html.indexOf('singularity-cannon.js?v=');
   const controller=html.indexOf('hub-language.js?v=');
   assert.ok(dictionary>0&&controller>dictionary);
+});
+
+test('Singularity Cannon CSP pins its exact inline game script',()=>{
+  const html=read('forschung/singularity-cannon/index.html').replace(/\r\n?/g,'\n');
+  const scripts=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)];
+  assert.equal(scripts.length,1);
+  const hash='sha256-'+crypto.createHash('sha256').update(scripts[0][1]).digest('base64');
+  assert.ok(html.includes(`script-src 'self' '${hash}'`));
 });

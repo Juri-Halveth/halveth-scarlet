@@ -14,7 +14,9 @@
  }
  function t(value){
   const key=String(value).trim(),source=Object.hasOwn(dict,key)?key:reverse.get(key)||normalized.get(key.replace(/\s+/g,' '));
-  return source?(language==='de'?source:dict[source][language]||key):key;
+  if(source)return language==='de'?source:dict[source][language]||key;
+  const dynamic=window.HalvethPageDynamicTranslations;
+  return language==='de'||typeof dynamic!=='function'?key:dynamic(key,language)||key;
  }
  function text(value){
   const trimmed=value.trim();if(!trimmed)return value;

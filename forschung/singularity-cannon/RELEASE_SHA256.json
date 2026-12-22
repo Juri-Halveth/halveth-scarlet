@@ -22,8 +22,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 62513,
-      "sha256": "0e07c1dd76047cab9e2d9ffac4b72d080cc865bb20df2669ffc5f72344542903"
+      "bytes": 62778,
+      "sha256": "fa4cc00efaac24f2c89b332639356b23416dd59a8519f548aa5f002cb632dd80"
     },
     {
       "path": "singularity-core.mjs",
