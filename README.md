@@ -149,6 +149,6 @@ Kontextseiten wurden privat gesichert. Die JURI-THESIS ist als gezielte
 Git-Historie um.
 
 Projektleitung: **Juri / HALVETH**. Entwicklung mit KI-Unterstützung. [Namenszuordnung](IDENTITY.md).
-[Lizenzen und Herkunft](LICENSES.md) · Kontakt: **security@halveth.de**.
+[Lizenzen und Herkunft](LICENSES.md) · Kontakt: **info@halveth.de**.
 
 [Portal Chess direkt öffnen](https://juri-halveth.github.io/halveth-scarlet/forschung/portal-chess/)

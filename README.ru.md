@@ -11,7 +11,7 @@
 Редакционные изменения не переписывают историю Git.
 
 Руководитель: Юри / HALVETH. Разработка с помощью ИИ.
-[Лицензии](LICENSES.md) · security@halveth.de
+[Лицензии](LICENSES.md) · info@halveth.de
 
 [Portal Chess](https://juri-halveth.github.io/halveth-scarlet/forschung/portal-chess/)
 
