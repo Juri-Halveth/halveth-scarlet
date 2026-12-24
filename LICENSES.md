@@ -40,5 +40,5 @@ are recorded in `assets/portal-artwork.json`, `assets/choice-atelier-artwork.jso
 and their adjacent prompt receipts.
 
 For permission requests, identify the exact paths and commit, intended use and
-required rights, and contact **security@halveth.de**. A request, download or
+required rights, and contact **info@halveth.de**. A request, download or
 attribution alone creates no commercial agreement or payment obligation.

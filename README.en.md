@@ -11,7 +11,7 @@ The City of Brühl and the NRW Ministry of Labour declined support for this requ
 Editorial commits do not rewrite Git history.
 
 Project lead: Juri / HALVETH. AI-assisted development.
-[Licences](LICENSES.md) · security@halveth.de
+[Licences](LICENSES.md) · info@halveth.de
 
 [Portal Chess](https://juri-halveth.github.io/halveth-scarlet/forschung/portal-chess/)
 

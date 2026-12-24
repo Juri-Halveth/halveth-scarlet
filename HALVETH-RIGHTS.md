@@ -44,6 +44,6 @@ overlapping material.
 
 For attribution, cite the specific work, Juri and the commit or version
 used; preserve the notices required by the applicable license. For a commercial
-request, send the paths, revision and proposed use to **security@halveth.de**.
+request, send the paths, revision and proposed use to **info@halveth.de**.
 Compensation, permitted uses and any participation are agreed in writing; this
 notice does not establish a contract or a fee by itself.
