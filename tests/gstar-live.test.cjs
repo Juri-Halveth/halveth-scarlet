@@ -17,11 +17,11 @@ test('the automatic space starts immediately with real public profile IDs', () =
   assert.equal(snapshot.counts.sourceProfiles, profiles.length);
   assert.equal(snapshot.counts.roots, 7);
   assert(snapshot.nodes.some(node => node.id === 'lucinet'));
-  assert(snapshot.nodes.some(node => node.id === 'rachel'));
+  assert(snapshot.nodes.some(node => node.id === 'handoff'));
   for (const node of snapshot.nodes) assert(profiles.some(profile => profile.id === node.profileId && profile.role === node.role));
 });
 test('profile entrance preserves the validated caller order without a named priority tier', () => {
-  const ids = ['timo', 'mira', 'halveth', 'lucinet', 'rachel'];
+  const ids = ['timeview', 'earlysignal', 'halveth', 'lucinet', 'handoff'];
   const subset = ids.map(id => profiles.find(profile => profile.id === id));
   const snapshot = create(subset).snapshot();
   assert.deepEqual(snapshot.nodes.map(node => node.profileId), ids);

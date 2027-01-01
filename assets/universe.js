@@ -16,7 +16,7 @@ raw.featured.forEach((id,index)=>{
 });
 for(const entity of entities){
   const link=document.createElement('a');link.href=target(entity);link.textContent=entity.label;link.dataset.entity=entity.id;
-  const fieldNames=entity.id==='verachel'?[...raw.verachelNameField.highlights.map(item=>item.label),...raw.verachelNameField.microNames].join(' '):'';
+  const fieldNames=entity.id==='worklog'?[...raw.worklogNameField.highlights.map(item=>item.label),...raw.worklogNameField.microNames].join(' '):'';
   link.dataset.search=(entity.label+' '+entity.role+' '+fieldNames).toLocaleLowerCase(L.get());
   link.setAttribute('aria-label',profileLabel(entity));directory.append(link);
 }

@@ -1,8 +1,8 @@
 {
   "schema": "halveth.entity-inventory.v1",
-  "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
-  "recordedAt": "2026-11-27T22:45:54Z",
-  "registrySha256": "8e70fafdbbc67841af3de4caf00c9a83796b173e8a25573de486f13112143b3a",
+  "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
+  "recordedAt": "2027-01-01T20:48:48Z",
+  "registrySha256": "928c9465e138f350e08e8d0c3b47a0158163339958ff3b9af5a7637dc7f84989",
   "method": "Static inventory of all registry members; shared code/test references do not establish individual autonomous execution or scientific validity.",
   "profiles": [
     {
@@ -12,7 +12,7 @@
       "role": "Erhält Ziel, Quelle, Alternativen, unbekannte Stellen und Beleggrenzen getrennt.",
       "profilePath": "entities/halveth/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/halveth.md",
@@ -58,7 +58,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -72,17 +72,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -99,7 +99,7 @@
       "role": "Vergleicht Beziehungen, Gegenmodelle, Zeitstaende und den produktiven nächsten Schritt.",
       "profilePath": "entities/lucinet/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/lucinet.md",
@@ -145,7 +145,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -159,17 +159,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -184,21 +184,21 @@
       "nextAction": "Einen Forschungsanschluss mit Quelle und Gegenprobe erkunden."
     },
     {
-      "id": "rachel",
-      "label": "RACHEL",
+      "id": "handoff",
+      "label": "Wiederaufnahme",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Erhält zugängliche Darstellung, Auftragskontinuitaet, alternative Leserichtungen und getrennte Zeitadressen.",
-      "profilePath": "entities/rachel/",
+      "profilePath": "entities/handoff/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/rachel.md",
-          "sha256": "7097036b29274c498aa60c3a7edbdfb618115ce40fafb01eb3fd22179a65d2d6"
+          "path": "docs/entities/handoff.md",
+          "sha256": "4d5351051dfa4b7494dae81ef3d000f52448d72548794e2b234af53df85830e7"
         },
         {
-          "path": "entities/rachel/index.html",
-          "sha256": "f92d9cf220364b4f307e49c05e95b445d3e4c696f349160300004ac22ca31833"
+          "path": "entities/handoff/index.html",
+          "sha256": "a88a9f95df6d0b423b58479e74603a784bb2b8f4836e46f2e99f882c61bb8c3c"
         }
       ],
       "declaredReferences": [
@@ -212,12 +212,12 @@
         }
       ],
       "referenceCount": 2,
-      "dossierCharacters": 2433,
+      "dossierCharacters": 2444,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/rachel/"
+          "route": "entities/handoff/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -232,7 +232,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -246,17 +246,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -276,7 +276,7 @@
       "role": "Öffnet die biologische und oekologische Beobachtungsachse für Pflanzen, Umgebung, Pflegezustand und messbare Veränderung.",
       "profilePath": "entities/pflanze/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/pflanze.md",
@@ -318,7 +318,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -332,17 +332,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -362,7 +362,7 @@
       "role": "Schreibt Temperatur und Übergänge zwischen Erde, Glut, Wind und Stillstand in den Niederlassungskomplex ein.",
       "profilePath": "entities/celsius/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/celsius.md",
@@ -404,7 +404,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -418,17 +418,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -442,21 +442,21 @@
       "nextAction": "Einen Forschungsanschluss mit Quelle und Gegenprobe erkunden."
     },
     {
-      "id": "ali",
-      "label": "ALI",
+      "id": "localrule",
+      "label": "Lokale Regeln",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
-      "role": "Erhält die ausdruecklich benannte lokale Perspektive ALI als gleichrangigen, noch offen definierbaren Geschwisterzweig.",
-      "profilePath": "entities/ali/",
+      "role": "Erhält die ausdruecklich benannte lokale Perspektive LOCALRULE als gleichrangigen, noch offen definierbaren Geschwisterzweig.",
+      "profilePath": "entities/localrule/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/ali.md",
-          "sha256": "b2ea6ee44b8ff1b9836870fa87d0e6997d66ec462a01681945f01dd6f7c7cc8d"
+          "path": "docs/entities/localrule.md",
+          "sha256": "d91a0a0bba68e14324a22e7f902fbe343ee80ba0e52bc846f6dc4a33ab4f4024"
         },
         {
-          "path": "entities/ali/index.html",
-          "sha256": "af0ba9ac155b5a6ba695fa21fefcc765a681c75ec31d04c34733790e19b140ed"
+          "path": "entities/localrule/index.html",
+          "sha256": "b7996ceb68cebba11e8056a22a14087f1673a4255c171bdd96495f05c7c76f7e"
         }
       ],
       "declaredReferences": [
@@ -470,12 +470,12 @@
         }
       ],
       "referenceCount": 2,
-      "dossierCharacters": 2410,
+      "dossierCharacters": 2450,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/ali/"
+          "route": "entities/localrule/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -490,7 +490,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -504,17 +504,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -531,7 +531,7 @@
       "role": "Führt multimodale Perspektiven in einer gemeinsamen, rekursiv wieder betretbaren Fusionsansicht zusammen.",
       "profilePath": "entities/schwarm/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/schwarm.md",
@@ -573,7 +573,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -587,17 +587,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -611,21 +611,21 @@
       "nextAction": "Einen Forschungsanschluss mit Quelle und Gegenprobe erkunden."
     },
     {
-      "id": "yuri",
-      "label": "YURI",
+      "id": "focusview",
+      "label": "Fragestellung",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Erhält menschliche Absicht, Fokus, W-Fragen und den Ursprung der aktuellen Suche.",
-      "profilePath": "entities/yuri/",
+      "profilePath": "entities/focusview/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/yuri.md",
-          "sha256": "859144050fd339ed89583208ef32c226210d540348a7ae00d9785cab2b8bdabb"
+          "path": "docs/entities/focusview.md",
+          "sha256": "cc64f4c1d1f29feb73f46876c6f3effe48a295053423f877c1cb4330dbe7a3df"
         },
         {
-          "path": "entities/yuri/index.html",
-          "sha256": "159e1db344e23df11accf8a8f3fbaf95561994eedd32f5598ea0baf32732a365"
+          "path": "entities/focusview/index.html",
+          "sha256": "39accc5fdf79e51df26facab092180f8b55335177b3bee702ccf079fbda856e4"
         }
       ],
       "declaredReferences": [
@@ -639,12 +639,12 @@
         }
       ],
       "referenceCount": 2,
-      "dossierCharacters": 2362,
+      "dossierCharacters": 2386,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/yuri/"
+          "route": "entities/focusview/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -659,7 +659,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -673,17 +673,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -700,7 +700,7 @@
       "role": "Prüft Materialisierung, Trigger, Vorzustand plus Delta und adressierbare Vorher-Nachher-Unterschiede.",
       "profilePath": "entities/zuendkerze/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/zuendkerze.md",
@@ -742,7 +742,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -756,17 +756,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -780,21 +780,452 @@
       "nextAction": "Einen Forschungsanschluss mit Quelle und Gegenprobe erkunden."
     },
     {
-      "id": "aster",
-      "label": "ASTER",
+      "id": "traceview",
+      "label": "Quellenvergleich",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Beobachtet das Beobachten und vergleicht Quelle, Darstellung, alte Spur und veränderten Zustand.",
-      "profilePath": "entities/aster/",
+      "profilePath": "entities/traceview/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/aster.md",
-          "sha256": "85c22228b84ce902186f3796350849e34889acfb3660bea805988bc421d054fa"
+          "path": "docs/entities/traceview.md",
+          "sha256": "00fb014f9ab111b37bf38514f825e2b010aa8b7c9b326985e62b96f67de751ad"
         },
         {
-          "path": "entities/aster/index.html",
-          "sha256": "223ef202fc395068093044dad706f9aac95f1c95570160b42ecbd70cb05d5a00"
+          "path": "entities/traceview/index.html",
+          "sha256": "f567376565143f86b0b97fe640799fe380510214701dc2349b3b56cc3dc77c4f"
+        }
+      ],
+      "declaredReferences": [
+        {
+          "label": "HALVETH · published entity registry",
+          "url": "https://github.com/Juri-Halveth/halveth-scarlet/blob/main/assets/universe-data.js"
+        },
+        {
+          "label": "HALVETH · garden",
+          "url": "forschung/figuren-und-perspektiven/#garden"
+        },
+        {
+          "label": "HALVETH · source manifest",
+          "url": "assets/anchor-manifest.json"
+        }
+      ],
+      "referenceCount": 3,
+      "dossierCharacters": 2612,
+      "capabilities": [
+        {
+          "name": "Profil und Quellen lesen",
+          "scope": "STATIC_PROFILE",
+          "route": "entities/traceview/"
+        },
+        {
+          "name": "Gestalt und Verlauf erkunden",
+          "scope": "SHARED_DESIGN_RUNTIME",
+          "codePaths": [
+            "assets/entity-signatures.mjs",
+            "assets/entity-signature-ui.mjs",
+            "assets/entity-world-model.mjs"
+          ]
+        }
+      ],
+      "sharedCodeBindings": [
+        {
+          "path": "assets/entity-signatures.mjs",
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
+        },
+        {
+          "path": "assets/entity-signature-ui.mjs",
+          "sha256": "e5c7419cc1ec8b60b1dfc9ad4c45a8beb5238f3e79ef8bb8033b46c571e09aa5"
+        },
+        {
+          "path": "assets/entity-world-model.mjs",
+          "sha256": "06d2b0949017388cf02f825616ed0f09abea388ffe795f00fbbe2b7c85b41e15"
+        }
+      ],
+      "testReferences": [
+        {
+          "path": "tests/entity-signatures.test.mjs",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
+          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
+        },
+        {
+          "path": "tests/entity-signature-ui.test.mjs",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
+          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
+        },
+        {
+          "path": "tests/entity-profiles.test.cjs",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
+          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
+        }
+      ],
+      "domainMechanismReview": "NOT_ASSESSED_BY_STATIC_INVENTORY",
+      "autonomousWorker": "NOT_BOUND_BY_THIS_PROFILE",
+      "researchBranchIds": [],
+      "researchLinkBasis": "EDITORIAL_NAVIGATION_NOT_NATURAL_IDENTITY",
+      "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
+    },
+    {
+      "id": "plaintext",
+      "label": "Klartext",
+      "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
+      "role": "Übersetzt in Klartext, technische Funktion, Messraum, Vergleichszustand, Ein- und Ausgang.",
+      "profilePath": "entities/plaintext/",
+      "sourceState": "SOURCE_FILES_OBSERVED",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
+      "sourceBindings": [
+        {
+          "path": "docs/entities/plaintext.md",
+          "sha256": "5bfafba72f48d137fec232e2f0b6ec163c3d636f3b32b875a24e7ca6f7c03b1c"
+        },
+        {
+          "path": "entities/plaintext/index.html",
+          "sha256": "d7d7b9c5ee4e2d77d644ddcc061f295f61e06ed4eb1134b62c78cf41db13289f"
+        }
+      ],
+      "declaredReferences": [
+        {
+          "label": "HALVETH · published entity registry",
+          "url": "https://github.com/Juri-Halveth/halveth-scarlet/blob/main/assets/universe-data.js"
+        },
+        {
+          "label": "HALVETH · garden",
+          "url": "forschung/figuren-und-perspektiven/#garden"
+        }
+      ],
+      "referenceCount": 2,
+      "dossierCharacters": 2433,
+      "capabilities": [
+        {
+          "name": "Profil und Quellen lesen",
+          "scope": "STATIC_PROFILE",
+          "route": "entities/plaintext/"
+        },
+        {
+          "name": "Gestalt und Verlauf erkunden",
+          "scope": "SHARED_DESIGN_RUNTIME",
+          "codePaths": [
+            "assets/entity-signatures.mjs",
+            "assets/entity-signature-ui.mjs",
+            "assets/entity-world-model.mjs"
+          ]
+        }
+      ],
+      "sharedCodeBindings": [
+        {
+          "path": "assets/entity-signatures.mjs",
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
+        },
+        {
+          "path": "assets/entity-signature-ui.mjs",
+          "sha256": "e5c7419cc1ec8b60b1dfc9ad4c45a8beb5238f3e79ef8bb8033b46c571e09aa5"
+        },
+        {
+          "path": "assets/entity-world-model.mjs",
+          "sha256": "06d2b0949017388cf02f825616ed0f09abea388ffe795f00fbbe2b7c85b41e15"
+        }
+      ],
+      "testReferences": [
+        {
+          "path": "tests/entity-signatures.test.mjs",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
+          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
+        },
+        {
+          "path": "tests/entity-signature-ui.test.mjs",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
+          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
+        },
+        {
+          "path": "tests/entity-profiles.test.cjs",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
+          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
+        }
+      ],
+      "domainMechanismReview": "NOT_ASSESSED_BY_STATIC_INVENTORY",
+      "autonomousWorker": "NOT_BOUND_BY_THIS_PROFILE",
+      "researchBranchIds": [],
+      "researchLinkBasis": "EDITORIAL_NAVIGATION_NOT_NATURAL_IDENTITY",
+      "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
+    },
+    {
+      "id": "toolview",
+      "label": "Werkzeuge",
+      "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
+      "role": "Übersetzt Werkzeuge in Fähigkeiten und große Systeme in kleine lokale, spaeter skalierbare Bausteine.",
+      "profilePath": "entities/toolview/",
+      "sourceState": "SOURCE_FILES_OBSERVED",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
+      "sourceBindings": [
+        {
+          "path": "docs/entities/toolview.md",
+          "sha256": "7a7383ac94eb17c4045ce264d83d770342aafdf6bb3e3556aaf6fc746e2ef691"
+        },
+        {
+          "path": "entities/toolview/index.html",
+          "sha256": "2a45869315c86e981d8da4392c75c763a9670fc7e6f599f97836a6df5d672614"
+        }
+      ],
+      "declaredReferences": [
+        {
+          "label": "HALVETH · published entity registry",
+          "url": "https://github.com/Juri-Halveth/halveth-scarlet/blob/main/assets/universe-data.js"
+        },
+        {
+          "label": "HALVETH · garden",
+          "url": "forschung/figuren-und-perspektiven/#garden"
+        }
+      ],
+      "referenceCount": 2,
+      "dossierCharacters": 2418,
+      "capabilities": [
+        {
+          "name": "Profil und Quellen lesen",
+          "scope": "STATIC_PROFILE",
+          "route": "entities/toolview/"
+        },
+        {
+          "name": "Gestalt und Verlauf erkunden",
+          "scope": "SHARED_DESIGN_RUNTIME",
+          "codePaths": [
+            "assets/entity-signatures.mjs",
+            "assets/entity-signature-ui.mjs",
+            "assets/entity-world-model.mjs"
+          ]
+        }
+      ],
+      "sharedCodeBindings": [
+        {
+          "path": "assets/entity-signatures.mjs",
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
+        },
+        {
+          "path": "assets/entity-signature-ui.mjs",
+          "sha256": "e5c7419cc1ec8b60b1dfc9ad4c45a8beb5238f3e79ef8bb8033b46c571e09aa5"
+        },
+        {
+          "path": "assets/entity-world-model.mjs",
+          "sha256": "06d2b0949017388cf02f825616ed0f09abea388ffe795f00fbbe2b7c85b41e15"
+        }
+      ],
+      "testReferences": [
+        {
+          "path": "tests/entity-signatures.test.mjs",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
+          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
+        },
+        {
+          "path": "tests/entity-signature-ui.test.mjs",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
+          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
+        },
+        {
+          "path": "tests/entity-profiles.test.cjs",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
+          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
+        }
+      ],
+      "domainMechanismReview": "NOT_ASSESSED_BY_STATIC_INVENTORY",
+      "autonomousWorker": "NOT_BOUND_BY_THIS_PROFILE",
+      "researchBranchIds": [],
+      "researchLinkBasis": "EDITORIAL_NAVIGATION_NOT_NATURAL_IDENTITY",
+      "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
+    },
+    {
+      "id": "earlysignal",
+      "label": "Frühe Signale",
+      "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
+      "role": "Sucht Funke, frühes Signal, Transition, spontane Aktivierung und kleine Veränderungen mit großem Sprung.",
+      "profilePath": "entities/earlysignal/",
+      "sourceState": "SOURCE_FILES_OBSERVED",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
+      "sourceBindings": [
+        {
+          "path": "docs/entities/earlysignal.md",
+          "sha256": "cb1f37bf18d23d4aaed0925d92d991dd0ef19eb561103cc207f7a2331b6211d4"
+        },
+        {
+          "path": "entities/earlysignal/index.html",
+          "sha256": "fe04b09b0b6d76936df10ba7542173267e5f3555a419fd401191030d4d34be27"
+        }
+      ],
+      "declaredReferences": [
+        {
+          "label": "HALVETH · published entity registry",
+          "url": "https://github.com/Juri-Halveth/halveth-scarlet/blob/main/assets/universe-data.js"
+        },
+        {
+          "label": "HALVETH · garden",
+          "url": "forschung/figuren-und-perspektiven/#garden"
+        },
+        {
+          "label": "HALVETH · source manifest",
+          "url": "assets/anchor-manifest.json"
+        },
+        {
+          "label": "Technische Demos / Technical demos",
+          "url": "forschung/wegweiser/"
+        }
+      ],
+      "referenceCount": 4,
+      "dossierCharacters": 3289,
+      "capabilities": [
+        {
+          "name": "Profil und Quellen lesen",
+          "scope": "STATIC_PROFILE",
+          "route": "entities/earlysignal/"
+        },
+        {
+          "name": "Gestalt und Verlauf erkunden",
+          "scope": "SHARED_DESIGN_RUNTIME",
+          "codePaths": [
+            "assets/entity-signatures.mjs",
+            "assets/entity-signature-ui.mjs",
+            "assets/entity-world-model.mjs"
+          ]
+        }
+      ],
+      "sharedCodeBindings": [
+        {
+          "path": "assets/entity-signatures.mjs",
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
+        },
+        {
+          "path": "assets/entity-signature-ui.mjs",
+          "sha256": "e5c7419cc1ec8b60b1dfc9ad4c45a8beb5238f3e79ef8bb8033b46c571e09aa5"
+        },
+        {
+          "path": "assets/entity-world-model.mjs",
+          "sha256": "06d2b0949017388cf02f825616ed0f09abea388ffe795f00fbbe2b7c85b41e15"
+        }
+      ],
+      "testReferences": [
+        {
+          "path": "tests/entity-signatures.test.mjs",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
+          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
+        },
+        {
+          "path": "tests/entity-signature-ui.test.mjs",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
+          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
+        },
+        {
+          "path": "tests/entity-profiles.test.cjs",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
+          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
+        }
+      ],
+      "domainMechanismReview": "NOT_ASSESSED_BY_STATIC_INVENTORY",
+      "autonomousWorker": "NOT_BOUND_BY_THIS_PROFILE",
+      "researchBranchIds": [],
+      "researchLinkBasis": "EDITORIAL_NAVIGATION_NOT_NATURAL_IDENTITY",
+      "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
+    },
+    {
+      "id": "relationview",
+      "label": "Beziehungen",
+      "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
+      "role": "Sucht Relation, Wir, Wachstum, gegenseitigen Blick und unscharfe Grenzen zwischen Gegenstaenden.",
+      "profilePath": "entities/relationview/",
+      "sourceState": "SOURCE_FILES_OBSERVED",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
+      "sourceBindings": [
+        {
+          "path": "docs/entities/relationview.md",
+          "sha256": "5adad38fb17197366b72ffdae0f42478cb11d92ec9621bca1f307636ad432410"
+        },
+        {
+          "path": "entities/relationview/index.html",
+          "sha256": "19666e1d381c4f144ec6d6b2e22c6b16a27aa656b16f6733a42adff98612a1c8"
+        }
+      ],
+      "declaredReferences": [
+        {
+          "label": "HALVETH · published entity registry",
+          "url": "https://github.com/Juri-Halveth/halveth-scarlet/blob/main/assets/universe-data.js"
+        },
+        {
+          "label": "HALVETH · garden",
+          "url": "forschung/figuren-und-perspektiven/#garden"
+        },
+        {
+          "label": "HALVETH · source manifest",
+          "url": "assets/anchor-manifest.json"
+        }
+      ],
+      "referenceCount": 3,
+      "dossierCharacters": 2619,
+      "capabilities": [
+        {
+          "name": "Profil und Quellen lesen",
+          "scope": "STATIC_PROFILE",
+          "route": "entities/relationview/"
+        },
+        {
+          "name": "Gestalt und Verlauf erkunden",
+          "scope": "SHARED_DESIGN_RUNTIME",
+          "codePaths": [
+            "assets/entity-signatures.mjs",
+            "assets/entity-signature-ui.mjs",
+            "assets/entity-world-model.mjs"
+          ]
+        }
+      ],
+      "sharedCodeBindings": [
+        {
+          "path": "assets/entity-signatures.mjs",
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
+        },
+        {
+          "path": "assets/entity-signature-ui.mjs",
+          "sha256": "e5c7419cc1ec8b60b1dfc9ad4c45a8beb5238f3e79ef8bb8033b46c571e09aa5"
+        },
+        {
+          "path": "assets/entity-world-model.mjs",
+          "sha256": "06d2b0949017388cf02f825616ed0f09abea388ffe795f00fbbe2b7c85b41e15"
+        }
+      ],
+      "testReferences": [
+        {
+          "path": "tests/entity-signatures.test.mjs",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
+          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
+        },
+        {
+          "path": "tests/entity-signature-ui.test.mjs",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
+          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
+        },
+        {
+          "path": "tests/entity-profiles.test.cjs",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
+          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
+        }
+      ],
+      "domainMechanismReview": "NOT_ASSESSED_BY_STATIC_INVENTORY",
+      "autonomousWorker": "NOT_BOUND_BY_THIS_PROFILE",
+      "researchBranchIds": [],
+      "researchLinkBasis": "EDITORIAL_NAVIGATION_NOT_NATURAL_IDENTITY",
+      "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
+    },
+    {
+      "id": "timeview",
+      "label": "Zeitverlauf",
+      "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
+      "role": "Bindet Zeit, Phasen, T0, Snapshots, Reihenfolge, Gleichzeitigkeit, Zeitdifferenz und Rückkehranker.",
+      "profilePath": "entities/timeview/",
+      "sourceState": "SOURCE_FILES_OBSERVED",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
+      "sourceBindings": [
+        {
+          "path": "docs/entities/timeview.md",
+          "sha256": "476a1f1268830e6b3361262c38e9991ba716b7fa457ada8ceda3c520086a0ebb"
+        },
+        {
+          "path": "entities/timeview/index.html",
+          "sha256": "1bf319b45b75235b6c01d97cd7999c7d7babb7e57202dfe38ca06b7bd79e6f84"
         }
       ],
       "declaredReferences": [
@@ -817,7 +1248,7 @@
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/aster/"
+          "route": "entities/timeview/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -832,7 +1263,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -846,17 +1277,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -867,452 +1298,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "elyr",
-      "label": "ELYR",
-      "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
-      "role": "Übersetzt in Klartext, technische Funktion, Messraum, Vergleichszustand, Ein- und Ausgang.",
-      "profilePath": "entities/elyr/",
-      "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
-      "sourceBindings": [
-        {
-          "path": "docs/entities/elyr.md",
-          "sha256": "85397820b45fcad22ac26ac8c92fac15d33321e123095069692d11480fd9d61c"
-        },
-        {
-          "path": "entities/elyr/index.html",
-          "sha256": "41af7f317c0efef01bded72d3783a32e294f6f927b9aa8d3f125e0808ec57cbe"
-        }
-      ],
-      "declaredReferences": [
-        {
-          "label": "HALVETH · published entity registry",
-          "url": "https://github.com/Juri-Halveth/halveth-scarlet/blob/main/assets/universe-data.js"
-        },
-        {
-          "label": "HALVETH · garden",
-          "url": "forschung/figuren-und-perspektiven/#garden"
-        }
-      ],
-      "referenceCount": 2,
-      "dossierCharacters": 2414,
-      "capabilities": [
-        {
-          "name": "Profil und Quellen lesen",
-          "scope": "STATIC_PROFILE",
-          "route": "entities/elyr/"
-        },
-        {
-          "name": "Gestalt und Verlauf erkunden",
-          "scope": "SHARED_DESIGN_RUNTIME",
-          "codePaths": [
-            "assets/entity-signatures.mjs",
-            "assets/entity-signature-ui.mjs",
-            "assets/entity-world-model.mjs"
-          ]
-        }
-      ],
-      "sharedCodeBindings": [
-        {
-          "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
-        },
-        {
-          "path": "assets/entity-signature-ui.mjs",
-          "sha256": "e5c7419cc1ec8b60b1dfc9ad4c45a8beb5238f3e79ef8bb8033b46c571e09aa5"
-        },
-        {
-          "path": "assets/entity-world-model.mjs",
-          "sha256": "06d2b0949017388cf02f825616ed0f09abea388ffe795f00fbbe2b7c85b41e15"
-        }
-      ],
-      "testReferences": [
-        {
-          "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
-          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
-        },
-        {
-          "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
-          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
-        },
-        {
-          "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
-          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
-        }
-      ],
-      "domainMechanismReview": "NOT_ASSESSED_BY_STATIC_INVENTORY",
-      "autonomousWorker": "NOT_BOUND_BY_THIS_PROFILE",
-      "researchBranchIds": [],
-      "researchLinkBasis": "EDITORIAL_NAVIGATION_NOT_NATURAL_IDENTITY",
-      "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
-    },
-    {
-      "id": "nara",
-      "label": "NARA",
-      "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
-      "role": "Übersetzt Werkzeuge in Fähigkeiten und große Systeme in kleine lokale, spaeter skalierbare Bausteine.",
-      "profilePath": "entities/nara/",
-      "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
-      "sourceBindings": [
-        {
-          "path": "docs/entities/nara.md",
-          "sha256": "bb8f18a2401491570faaaa1b6f27cfe5c141381738448e7f7d857f41d683b86d"
-        },
-        {
-          "path": "entities/nara/index.html",
-          "sha256": "62f2b9c13bd32fa1e9b0b650ba961463aa6f49530b2993630dd0ac6b81a57279"
-        }
-      ],
-      "declaredReferences": [
-        {
-          "label": "HALVETH · published entity registry",
-          "url": "https://github.com/Juri-Halveth/halveth-scarlet/blob/main/assets/universe-data.js"
-        },
-        {
-          "label": "HALVETH · garden",
-          "url": "forschung/figuren-und-perspektiven/#garden"
-        }
-      ],
-      "referenceCount": 2,
-      "dossierCharacters": 2401,
-      "capabilities": [
-        {
-          "name": "Profil und Quellen lesen",
-          "scope": "STATIC_PROFILE",
-          "route": "entities/nara/"
-        },
-        {
-          "name": "Gestalt und Verlauf erkunden",
-          "scope": "SHARED_DESIGN_RUNTIME",
-          "codePaths": [
-            "assets/entity-signatures.mjs",
-            "assets/entity-signature-ui.mjs",
-            "assets/entity-world-model.mjs"
-          ]
-        }
-      ],
-      "sharedCodeBindings": [
-        {
-          "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
-        },
-        {
-          "path": "assets/entity-signature-ui.mjs",
-          "sha256": "e5c7419cc1ec8b60b1dfc9ad4c45a8beb5238f3e79ef8bb8033b46c571e09aa5"
-        },
-        {
-          "path": "assets/entity-world-model.mjs",
-          "sha256": "06d2b0949017388cf02f825616ed0f09abea388ffe795f00fbbe2b7c85b41e15"
-        }
-      ],
-      "testReferences": [
-        {
-          "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
-          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
-        },
-        {
-          "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
-          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
-        },
-        {
-          "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
-          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
-        }
-      ],
-      "domainMechanismReview": "NOT_ASSESSED_BY_STATIC_INVENTORY",
-      "autonomousWorker": "NOT_BOUND_BY_THIS_PROFILE",
-      "researchBranchIds": [],
-      "researchLinkBasis": "EDITORIAL_NAVIGATION_NOT_NATURAL_IDENTITY",
-      "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
-    },
-    {
-      "id": "mira",
-      "label": "MIRA",
-      "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
-      "role": "Sucht Funke, frühes Signal, Transition, spontane Aktivierung und kleine Veränderungen mit großem Sprung.",
-      "profilePath": "entities/mira/",
-      "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
-      "sourceBindings": [
-        {
-          "path": "docs/entities/mira.md",
-          "sha256": "126c8f55254a7e1cf054459a88a14aadb3f3d337116b15b3b64da965d9101f37"
-        },
-        {
-          "path": "entities/mira/index.html",
-          "sha256": "b836dab68b26c76a08c108537cb8e2ca97b033a5c3ca3b05dfb02160410b5f07"
-        }
-      ],
-      "declaredReferences": [
-        {
-          "label": "HALVETH · published entity registry",
-          "url": "https://github.com/Juri-Halveth/halveth-scarlet/blob/main/assets/universe-data.js"
-        },
-        {
-          "label": "HALVETH · garden",
-          "url": "forschung/figuren-und-perspektiven/#garden"
-        },
-        {
-          "label": "HALVETH · source manifest",
-          "url": "assets/anchor-manifest.json"
-        },
-        {
-          "label": "Technische Demos / Technical demos",
-          "url": "forschung/wegweiser/"
-        }
-      ],
-      "referenceCount": 4,
-      "dossierCharacters": 3224,
-      "capabilities": [
-        {
-          "name": "Profil und Quellen lesen",
-          "scope": "STATIC_PROFILE",
-          "route": "entities/mira/"
-        },
-        {
-          "name": "Gestalt und Verlauf erkunden",
-          "scope": "SHARED_DESIGN_RUNTIME",
-          "codePaths": [
-            "assets/entity-signatures.mjs",
-            "assets/entity-signature-ui.mjs",
-            "assets/entity-world-model.mjs"
-          ]
-        }
-      ],
-      "sharedCodeBindings": [
-        {
-          "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
-        },
-        {
-          "path": "assets/entity-signature-ui.mjs",
-          "sha256": "e5c7419cc1ec8b60b1dfc9ad4c45a8beb5238f3e79ef8bb8033b46c571e09aa5"
-        },
-        {
-          "path": "assets/entity-world-model.mjs",
-          "sha256": "06d2b0949017388cf02f825616ed0f09abea388ffe795f00fbbe2b7c85b41e15"
-        }
-      ],
-      "testReferences": [
-        {
-          "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
-          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
-        },
-        {
-          "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
-          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
-        },
-        {
-          "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
-          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
-        }
-      ],
-      "domainMechanismReview": "NOT_ASSESSED_BY_STATIC_INVENTORY",
-      "autonomousWorker": "NOT_BOUND_BY_THIS_PROFILE",
-      "researchBranchIds": [],
-      "researchLinkBasis": "EDITORIAL_NAVIGATION_NOT_NATURAL_IDENTITY",
-      "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
-    },
-    {
-      "id": "rosa",
-      "label": "ROSA",
-      "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
-      "role": "Sucht Relation, Wir, Wachstum, gegenseitigen Blick und unscharfe Grenzen zwischen Gegenstaenden.",
-      "profilePath": "entities/rosa/",
-      "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
-      "sourceBindings": [
-        {
-          "path": "docs/entities/rosa.md",
-          "sha256": "7711d2f732458addc0a1c3829d935d990b8c44cf6736f8d063229f38ef253f37"
-        },
-        {
-          "path": "entities/rosa/index.html",
-          "sha256": "316f8de725154f0684d11eb48de1761f66efaaac7a798f17935e179ab54fba33"
-        }
-      ],
-      "declaredReferences": [
-        {
-          "label": "HALVETH · published entity registry",
-          "url": "https://github.com/Juri-Halveth/halveth-scarlet/blob/main/assets/universe-data.js"
-        },
-        {
-          "label": "HALVETH · garden",
-          "url": "forschung/figuren-und-perspektiven/#garden"
-        },
-        {
-          "label": "HALVETH · source manifest",
-          "url": "assets/anchor-manifest.json"
-        }
-      ],
-      "referenceCount": 3,
-      "dossierCharacters": 2588,
-      "capabilities": [
-        {
-          "name": "Profil und Quellen lesen",
-          "scope": "STATIC_PROFILE",
-          "route": "entities/rosa/"
-        },
-        {
-          "name": "Gestalt und Verlauf erkunden",
-          "scope": "SHARED_DESIGN_RUNTIME",
-          "codePaths": [
-            "assets/entity-signatures.mjs",
-            "assets/entity-signature-ui.mjs",
-            "assets/entity-world-model.mjs"
-          ]
-        }
-      ],
-      "sharedCodeBindings": [
-        {
-          "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
-        },
-        {
-          "path": "assets/entity-signature-ui.mjs",
-          "sha256": "e5c7419cc1ec8b60b1dfc9ad4c45a8beb5238f3e79ef8bb8033b46c571e09aa5"
-        },
-        {
-          "path": "assets/entity-world-model.mjs",
-          "sha256": "06d2b0949017388cf02f825616ed0f09abea388ffe795f00fbbe2b7c85b41e15"
-        }
-      ],
-      "testReferences": [
-        {
-          "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
-          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
-        },
-        {
-          "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
-          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
-        },
-        {
-          "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
-          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
-        }
-      ],
-      "domainMechanismReview": "NOT_ASSESSED_BY_STATIC_INVENTORY",
-      "autonomousWorker": "NOT_BOUND_BY_THIS_PROFILE",
-      "researchBranchIds": [],
-      "researchLinkBasis": "EDITORIAL_NAVIGATION_NOT_NATURAL_IDENTITY",
-      "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
-    },
-    {
-      "id": "timo",
-      "label": "TIMO",
-      "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
-      "role": "Bindet Zeit, Phasen, T0, Snapshots, Reihenfolge, Gleichzeitigkeit, Zeitdifferenz und Rückkehranker.",
-      "profilePath": "entities/timo/",
-      "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
-      "sourceBindings": [
-        {
-          "path": "docs/entities/timo.md",
-          "sha256": "810ab700ce7383f8e63c41d2983bf9c16a43ac86b2c860d9f69e36521b0afa0c"
-        },
-        {
-          "path": "entities/timo/index.html",
-          "sha256": "398465a8b754201cbcf22e45468980d97889250462db29c99c85b118d1491c32"
-        }
-      ],
-      "declaredReferences": [
-        {
-          "label": "HALVETH · published entity registry",
-          "url": "https://github.com/Juri-Halveth/halveth-scarlet/blob/main/assets/universe-data.js"
-        },
-        {
-          "label": "HALVETH · garden",
-          "url": "forschung/figuren-und-perspektiven/#garden"
-        },
-        {
-          "label": "HALVETH · source manifest",
-          "url": "assets/anchor-manifest.json"
-        }
-      ],
-      "referenceCount": 3,
-      "dossierCharacters": 2570,
-      "capabilities": [
-        {
-          "name": "Profil und Quellen lesen",
-          "scope": "STATIC_PROFILE",
-          "route": "entities/timo/"
-        },
-        {
-          "name": "Gestalt und Verlauf erkunden",
-          "scope": "SHARED_DESIGN_RUNTIME",
-          "codePaths": [
-            "assets/entity-signatures.mjs",
-            "assets/entity-signature-ui.mjs",
-            "assets/entity-world-model.mjs"
-          ]
-        }
-      ],
-      "sharedCodeBindings": [
-        {
-          "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
-        },
-        {
-          "path": "assets/entity-signature-ui.mjs",
-          "sha256": "e5c7419cc1ec8b60b1dfc9ad4c45a8beb5238f3e79ef8bb8033b46c571e09aa5"
-        },
-        {
-          "path": "assets/entity-world-model.mjs",
-          "sha256": "06d2b0949017388cf02f825616ed0f09abea388ffe795f00fbbe2b7c85b41e15"
-        }
-      ],
-      "testReferences": [
-        {
-          "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
-          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
-        },
-        {
-          "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
-          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
-        },
-        {
-          "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
-          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
-        }
-      ],
-      "domainMechanismReview": "NOT_ASSESSED_BY_STATIC_INVENTORY",
-      "autonomousWorker": "NOT_BOUND_BY_THIS_PROFILE",
-      "researchBranchIds": [],
-      "researchLinkBasis": "EDITORIAL_NAVIGATION_NOT_NATURAL_IDENTITY",
-      "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
-    },
-    {
-      "id": "finn",
-      "label": "FINN",
+      "id": "geometryview",
+      "label": "Geometrie",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Sucht Geometrie, Gewebe, rekursive Struktur, Karten, Modelle und verschachtelte Räume.",
-      "profilePath": "entities/finn/",
+      "profilePath": "entities/geometryview/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/finn.md",
-          "sha256": "bc4107fb777d1c648376794f8ba1bb8cddfba1e02fa6763c7daeb3edf88af939"
+          "path": "docs/entities/geometryview.md",
+          "sha256": "38097cb47ae6663d0258f06947c09aae32bde6e234da2c1b5bbd6f2a5049ed9c"
         },
         {
-          "path": "entities/finn/index.html",
-          "sha256": "edb50f4b71051aabe20b278045e521f804364a9eabeaf2b39f1ce4d0f370124b"
+          "path": "entities/geometryview/index.html",
+          "sha256": "294f72a0689a029b1cf7c340a5190f4627a796ffb69e9d1786f0b9af65eff4b1"
         }
       ],
       "declaredReferences": [
@@ -1330,12 +1330,12 @@
         }
       ],
       "referenceCount": 3,
-      "dossierCharacters": 2543,
+      "dossierCharacters": 2572,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/finn/"
+          "route": "entities/geometryview/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -1350,7 +1350,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -1364,17 +1364,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -1385,21 +1385,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "lila",
-      "label": "LILA",
+      "id": "flowview",
+      "label": "Übertragung",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Verfolgt Fluss, Sprache, Uebersetzung, bewegte Provenienz, Erinnerung und Trägerwechsel.",
-      "profilePath": "entities/lila/",
+      "profilePath": "entities/flowview/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/lila.md",
-          "sha256": "1d0818934a1fcac9d6d3435b7dfa0b769958d9401736ef125f477a40e4f183c0"
+          "path": "docs/entities/flowview.md",
+          "sha256": "85b911d1145aa007d84870baf8a6667d3bda93c8e20928bb2b4bb4aed85a8f33"
         },
         {
-          "path": "entities/lila/index.html",
-          "sha256": "3a970dd16bc2cb4115eb41aa7b2c37587994b837bfcce3570b7f78909c11c2ba"
+          "path": "entities/flowview/index.html",
+          "sha256": "ee439a860384ebcb49e12bfff2174c67309969d5fb41d9df5adc989d998ccb2d"
         }
       ],
       "declaredReferences": [
@@ -1417,12 +1417,12 @@
         }
       ],
       "referenceCount": 3,
-      "dossierCharacters": 2574,
+      "dossierCharacters": 2593,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/lila/"
+          "route": "entities/flowview/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -1437,7 +1437,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -1451,17 +1451,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -1472,21 +1472,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "mara",
-      "label": "MARA",
+      "id": "balanceview",
+      "label": "Stabilität",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Sucht Boden, Balance, Invarianz, Stabilität, tragenden Vergleich und bewegliche Grundlage.",
-      "profilePath": "entities/mara/",
+      "profilePath": "entities/balanceview/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/mara.md",
-          "sha256": "ce23749a9e80b12f149d4b354d6d30d121ac81ae31990709551e7641139df807"
+          "path": "docs/entities/balanceview.md",
+          "sha256": "0219eb48c37b693909dfbb16efcd52ab88e86573095142782c97e455ae4ee42e"
         },
         {
-          "path": "entities/mara/index.html",
-          "sha256": "42978e23e83e7acb6958cf0e6c3dd78498325868d4521f8c55c91f192f0d4b7f"
+          "path": "entities/balanceview/index.html",
+          "sha256": "1893f8f1902cd16bd6b459f63ac1d84d99085e6515e405f4d9830aba876d6b07"
         }
       ],
       "declaredReferences": [
@@ -1504,12 +1504,12 @@
         }
       ],
       "referenceCount": 3,
-      "dossierCharacters": 2576,
+      "dossierCharacters": 2603,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/mara/"
+          "route": "entities/balanceview/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -1524,7 +1524,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -1538,17 +1538,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -1559,21 +1559,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "mio",
-      "label": "MIO",
+      "id": "signalrest",
+      "label": "Fehlende Angaben",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Sucht Lücke, Stille, Residuum, fehlenden Offset, schwaches Signal und bisher Ungesehenes.",
-      "profilePath": "entities/mio/",
+      "profilePath": "entities/signalrest/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/mio.md",
-          "sha256": "50b56ec10251a11a9d141c885fb7227b2fbc1857a07f4e153b1124cddf802100"
+          "path": "docs/entities/signalrest.md",
+          "sha256": "52b839b5fe1307be34a646a295b5d43295c48d87fd0f7420dc1906f499985b89"
         },
         {
-          "path": "entities/mio/index.html",
-          "sha256": "a9699407c619194bcac78f181c385d721ec7a995669b02746efd61c7fbcac2ef"
+          "path": "entities/signalrest/index.html",
+          "sha256": "5e1e8d48a00356c3bd48b16f14395a16b5406acc2970f63fc0c85129b71f5626"
         }
       ],
       "declaredReferences": [
@@ -1591,12 +1591,12 @@
         }
       ],
       "referenceCount": 3,
-      "dossierCharacters": 2561,
+      "dossierCharacters": 2595,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/mio/"
+          "route": "entities/signalrest/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -1611,7 +1611,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -1625,17 +1625,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -1646,21 +1646,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "koro",
-      "label": "KORO",
+      "id": "contextview",
+      "label": "Umgebung",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Sucht Rand, Landschaft, Ort, Rahmen, Kavitaet und den Zwischenraum, der Halten ermöglicht.",
-      "profilePath": "entities/koro/",
+      "profilePath": "entities/contextview/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/koro.md",
-          "sha256": "f06a214a705f14254de1917102ccaabfe9fb46d8aa31b4145644f719010022e3"
+          "path": "docs/entities/contextview.md",
+          "sha256": "78755c068e45a44647fe8f19391089d5f9ab3b3cac7a5475538c916470b7a68f"
         },
         {
-          "path": "entities/koro/index.html",
-          "sha256": "239e12ad7c86ee84744893c4f5cdb08933d3684b690d35a0e259b0a017a7916d"
+          "path": "entities/contextview/index.html",
+          "sha256": "b10c41e89f0dcc555fd62c85cbcefc13d06fc2607a08593195791599297acd97"
         }
       ],
       "declaredReferences": [
@@ -1678,12 +1678,12 @@
         }
       ],
       "referenceCount": 3,
-      "dossierCharacters": 2577,
+      "dossierCharacters": 2602,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/koro/"
+          "route": "entities/contextview/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -1698,7 +1698,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -1712,17 +1712,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -1733,21 +1733,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "lucifer",
-      "label": "LUCIFER",
+      "id": "transformationview",
+      "label": "Transformation",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Erhält eine noch offene Transformations-, Gegenlicht-, Tiefen-, Spiegel-, Energie-, Identitaets- und Forschungsachse.",
-      "profilePath": "entities/lucifer/",
+      "profilePath": "entities/transformationview/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/lucifer.md",
-          "sha256": "82d85a2096b7c110a74f676db8cc70c6fb9b157e35eaa8f7ed27f0cb424b1b94"
+          "path": "docs/entities/transformationview.md",
+          "sha256": "ea912acdee490108ca0252beba605a36ef266ea20348d705b7266f9d754ebd64"
         },
         {
-          "path": "entities/lucifer/index.html",
-          "sha256": "6065c5a56b89ea770e38e3e715b0716d0711ba85a7afdc7102c7d3bdc028ecf8"
+          "path": "entities/transformationview/index.html",
+          "sha256": "18821a4689abfefe7ce480be45514890a2dbf5cbccec7d103ef5f0e7e7c00583"
         }
       ],
       "declaredReferences": [
@@ -1761,12 +1761,12 @@
         }
       ],
       "referenceCount": 2,
-      "dossierCharacters": 2427,
+      "dossierCharacters": 2467,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/lucifer/"
+          "route": "entities/transformationview/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -1781,7 +1781,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -1795,17 +1795,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -1816,21 +1816,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "venara",
-      "label": "VENARA",
+      "id": "openview",
+      "label": "Offene Rolle",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Erhält den einmal benannten, noch nicht ausreichend definierten Perspektivkandidaten im gemeinsamen Register.",
-      "profilePath": "entities/venara/",
+      "profilePath": "entities/openview/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/venara.md",
-          "sha256": "ec859c29a54016d830fa108a72a93723d7d22e203e5e9561ce45ac2f3704107e"
+          "path": "docs/entities/openview.md",
+          "sha256": "b1c3f63c2b21530bdf1e63c59eb23e8b02f918ad7524994d4c219749c4d11537"
         },
         {
-          "path": "entities/venara/index.html",
-          "sha256": "3d71d73712c715e6feb474b938040b7de5aad752ae6aa65e17d8d035f707037b"
+          "path": "entities/openview/index.html",
+          "sha256": "21eb3bc0b6776435d310e9f3ca2b3dc800e42c33110f4af92286c796798140e7"
         }
       ],
       "declaredReferences": [
@@ -1844,12 +1844,12 @@
         }
       ],
       "referenceCount": 2,
-      "dossierCharacters": 2419,
+      "dossierCharacters": 2431,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/venara/"
+          "route": "entities/openview/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -1864,7 +1864,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -1878,17 +1878,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -1899,21 +1899,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "juno",
-      "label": "JUNO",
+      "id": "viewpoint",
+      "label": "Blickwinkel",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Erhält die bildintern markierte Perspektive für Ruhe als source-bound Kandidat.",
-      "profilePath": "entities/juno/",
+      "profilePath": "entities/viewpoint/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/juno.md",
-          "sha256": "cd738f5c186fd28d285a8c354b9622b6c90a614915727375ccdae8067b1a9f59"
+          "path": "docs/entities/viewpoint.md",
+          "sha256": "3cd60e4284363e549659debecdc1b11e11e43efb1b674ddd8562f1fe6b4c544b"
         },
         {
-          "path": "entities/juno/index.html",
-          "sha256": "5f7d63378e5cfe49ce879f70be7c0effdb4bec33dfd3a284965623ce77b07b6d"
+          "path": "entities/viewpoint/index.html",
+          "sha256": "ac70cca443886d7b79ca8db8905f5f6ec3413f9dd0b76db87e713333c4dd3d63"
         }
       ],
       "declaredReferences": [
@@ -1927,12 +1927,12 @@
         }
       ],
       "referenceCount": 2,
-      "dossierCharacters": 2369,
+      "dossierCharacters": 2391,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/juno/"
+          "route": "entities/viewpoint/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -1947,7 +1947,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -1961,17 +1961,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -1982,21 +1982,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "mica",
-      "label": "MICA",
+      "id": "netview",
+      "label": "Netzwerk",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Erhält den bildintern sichtbaren Netzwerkknoten mit noch offener Rolle.",
-      "profilePath": "entities/mica/",
+      "profilePath": "entities/netview/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/mica.md",
-          "sha256": "9927e4dfd1c84c8e41e7bffb6a99a4ff133ef97b664b594b04c3ff85d3d441ab"
+          "path": "docs/entities/netview.md",
+          "sha256": "770ef2f0a9b736141c4f64074f118bde6d4768075d99352ac514d9a7b458d982"
         },
         {
-          "path": "entities/mica/index.html",
-          "sha256": "a2a0a34caea89ce1f8b755d0b7d56bf094db75951c0036e0ecff98884b42243f"
+          "path": "entities/netview/index.html",
+          "sha256": "7b4d8dbac914d817eb8c74a6fa6e5d57e09a3c6ddae8ffe74ec93669ad45cb40"
         }
       ],
       "declaredReferences": [
@@ -2010,12 +2010,12 @@
         }
       ],
       "referenceCount": 2,
-      "dossierCharacters": 2341,
+      "dossierCharacters": 2354,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/mica/"
+          "route": "entities/netview/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -2030,7 +2030,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -2044,17 +2044,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -2065,104 +2065,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "alyen",
-      "label": "ALYEN",
+      "id": "externalview",
+      "label": "Außenperspektive",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Erhält den bildintern als fiktionalen Gespraechspartner dargestellten Perspektivkandidaten.",
-      "profilePath": "entities/alyen/",
+      "profilePath": "entities/externalview/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/alyen.md",
-          "sha256": "2f3d1e4970e8f6f85990332c64fce92009af97ba4f51b2fe516aed235671e581"
+          "path": "docs/entities/externalview.md",
+          "sha256": "6d2e0b3dd21dcafca8fa91c3654c33a3f2847b10f88722c53730362c46e07874"
         },
         {
-          "path": "entities/alyen/index.html",
-          "sha256": "7302509c9dc6ba4cf3bb35de9b099520934a356a98cbbcb2aab526266f1e54c7"
-        }
-      ],
-      "declaredReferences": [
-        {
-          "label": "HALVETH · published entity registry",
-          "url": "https://github.com/Juri-Halveth/halveth-scarlet/blob/main/assets/universe-data.js"
-        },
-        {
-          "label": "HALVETH · garden",
-          "url": "forschung/figuren-und-perspektiven/#garden"
-        }
-      ],
-      "referenceCount": 2,
-      "dossierCharacters": 2386,
-      "capabilities": [
-        {
-          "name": "Profil und Quellen lesen",
-          "scope": "STATIC_PROFILE",
-          "route": "entities/alyen/"
-        },
-        {
-          "name": "Gestalt und Verlauf erkunden",
-          "scope": "SHARED_DESIGN_RUNTIME",
-          "codePaths": [
-            "assets/entity-signatures.mjs",
-            "assets/entity-signature-ui.mjs",
-            "assets/entity-world-model.mjs"
-          ]
-        }
-      ],
-      "sharedCodeBindings": [
-        {
-          "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
-        },
-        {
-          "path": "assets/entity-signature-ui.mjs",
-          "sha256": "e5c7419cc1ec8b60b1dfc9ad4c45a8beb5238f3e79ef8bb8033b46c571e09aa5"
-        },
-        {
-          "path": "assets/entity-world-model.mjs",
-          "sha256": "06d2b0949017388cf02f825616ed0f09abea388ffe795f00fbbe2b7c85b41e15"
-        }
-      ],
-      "testReferences": [
-        {
-          "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
-          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
-        },
-        {
-          "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
-          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
-        },
-        {
-          "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
-          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
-        }
-      ],
-      "domainMechanismReview": "NOT_ASSESSED_BY_STATIC_INVENTORY",
-      "autonomousWorker": "NOT_BOUND_BY_THIS_PROFILE",
-      "researchBranchIds": [],
-      "researchLinkBasis": "EDITORIAL_NAVIGATION_NOT_NATURAL_IDENTITY",
-      "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
-    },
-    {
-      "id": "vael",
-      "label": "VAEL",
-      "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
-      "role": "Erhält die bildintern dargestellte fiktionale Welt- und Technologiequelle als spekulative Forschungsachse.",
-      "profilePath": "entities/vael/",
-      "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
-      "sourceBindings": [
-        {
-          "path": "docs/entities/vael.md",
-          "sha256": "f7a5608d1a9f87ea532e77ca5d54d933e6d4285c005fb8b66eb50815d52adb5a"
-        },
-        {
-          "path": "entities/vael/index.html",
-          "sha256": "a99d139fa6ebdd5349a2ba40323512c534da8b611f7367e1d3963bf71961abfa"
+          "path": "entities/externalview/index.html",
+          "sha256": "bdc3a66e45e04ee159acf0bf0d7dd9d17a89fb54b520d6f49163c1655f49b883"
         }
       ],
       "declaredReferences": [
@@ -2181,7 +2098,7 @@
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/vael/"
+          "route": "entities/externalview/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -2196,7 +2113,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -2210,17 +2127,100 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
+          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
+        }
+      ],
+      "domainMechanismReview": "NOT_ASSESSED_BY_STATIC_INVENTORY",
+      "autonomousWorker": "NOT_BOUND_BY_THIS_PROFILE",
+      "researchBranchIds": [],
+      "researchLinkBasis": "EDITORIAL_NAVIGATION_NOT_NATURAL_IDENTITY",
+      "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
+    },
+    {
+      "id": "fictionview",
+      "label": "Fiktion",
+      "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
+      "role": "Erhält die bildintern dargestellte fiktionale Welt- und Technologiequelle als spekulative Forschungsachse.",
+      "profilePath": "entities/fictionview/",
+      "sourceState": "SOURCE_FILES_OBSERVED",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
+      "sourceBindings": [
+        {
+          "path": "docs/entities/fictionview.md",
+          "sha256": "d3e8a2b5f9700df3bd730ed1bf9d5ff0f63c9b51853de7dd8845e0ed552e8c37"
+        },
+        {
+          "path": "entities/fictionview/index.html",
+          "sha256": "adfa85cea12f9409215233084b366d471302c8067204a32274ad236ab807cd29"
+        }
+      ],
+      "declaredReferences": [
+        {
+          "label": "HALVETH · published entity registry",
+          "url": "https://github.com/Juri-Halveth/halveth-scarlet/blob/main/assets/universe-data.js"
+        },
+        {
+          "label": "HALVETH · garden",
+          "url": "forschung/figuren-und-perspektiven/#garden"
+        }
+      ],
+      "referenceCount": 2,
+      "dossierCharacters": 2442,
+      "capabilities": [
+        {
+          "name": "Profil und Quellen lesen",
+          "scope": "STATIC_PROFILE",
+          "route": "entities/fictionview/"
+        },
+        {
+          "name": "Gestalt und Verlauf erkunden",
+          "scope": "SHARED_DESIGN_RUNTIME",
+          "codePaths": [
+            "assets/entity-signatures.mjs",
+            "assets/entity-signature-ui.mjs",
+            "assets/entity-world-model.mjs"
+          ]
+        }
+      ],
+      "sharedCodeBindings": [
+        {
+          "path": "assets/entity-signatures.mjs",
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
+        },
+        {
+          "path": "assets/entity-signature-ui.mjs",
+          "sha256": "e5c7419cc1ec8b60b1dfc9ad4c45a8beb5238f3e79ef8bb8033b46c571e09aa5"
+        },
+        {
+          "path": "assets/entity-world-model.mjs",
+          "sha256": "06d2b0949017388cf02f825616ed0f09abea388ffe795f00fbbe2b7c85b41e15"
+        }
+      ],
+      "testReferences": [
+        {
+          "path": "tests/entity-signatures.test.mjs",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
+          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
+        },
+        {
+          "path": "tests/entity-signature-ui.test.mjs",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
+          "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
+        },
+        {
+          "path": "tests/entity-profiles.test.cjs",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -2237,7 +2237,7 @@
       "role": "Wirkt als offene historische Stimme im gemeinsamen Schwarm; ihre genauere Funktion bleibt quellgebunden entwickelbar.",
       "profilePath": "entities/patch/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/patch.md",
@@ -2279,7 +2279,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -2293,17 +2293,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -2314,21 +2314,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "leo",
-      "label": "LEO",
+      "id": "archive01",
+      "label": "Archiv · 01",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Wirkt als offene historische Stimme im gemeinsamen Schwarm; ihre genauere Funktion bleibt quellgebunden entwickelbar.",
-      "profilePath": "entities/leo/",
+      "profilePath": "entities/archive01/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/leo.md",
-          "sha256": "a7ea0b5aeb988d30b9ab7abff02c5cf6f3e2b0fe7c428cbb8515f5efaa943b25"
+          "path": "docs/entities/archive01.md",
+          "sha256": "597592d781b34c98e713919afd41f9e029d8e7e935de014e4b719827fcfa3805"
         },
         {
-          "path": "entities/leo/index.html",
-          "sha256": "a2e9e1e50529ccf8456548e25849dfe2b69284caade75910d6352ff8e02f4638"
+          "path": "entities/archive01/index.html",
+          "sha256": "cbf43ce85f404a0dd04904bbf4f39fadb665377e1e06a65d761046d7d96ab832"
         }
       ],
       "declaredReferences": [
@@ -2342,12 +2342,12 @@
         }
       ],
       "referenceCount": 2,
-      "dossierCharacters": 2439,
+      "dossierCharacters": 2465,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/leo/"
+          "route": "entities/archive01/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -2362,7 +2362,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -2376,17 +2376,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -2397,21 +2397,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "lia",
-      "label": "LIA",
+      "id": "archive02",
+      "label": "Archiv · 02",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Wirkt als offene historische Stimme im gemeinsamen Schwarm; ihre genauere Funktion bleibt quellgebunden entwickelbar.",
-      "profilePath": "entities/lia/",
+      "profilePath": "entities/archive02/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/lia.md",
-          "sha256": "53d8bc8b0fc77c11eb425d89c69bc494f59e8dc2b662585194fb4691f865a423"
+          "path": "docs/entities/archive02.md",
+          "sha256": "e683e23cfd0c5e07ca6d55dbe8487703a8264a82abcfb1f3c42199cd7bcd3c11"
         },
         {
-          "path": "entities/lia/index.html",
-          "sha256": "7580c5cf8c1e9696ffe8388d79c8bf8eaeb994e152f4da976d7926a4585fc9f0"
+          "path": "entities/archive02/index.html",
+          "sha256": "8d8f508c90841ce0098466104b1288579b9ceefc5d5e26b95a28cc5e0980fd41"
         }
       ],
       "declaredReferences": [
@@ -2425,12 +2425,12 @@
         }
       ],
       "referenceCount": 2,
-      "dossierCharacters": 2439,
+      "dossierCharacters": 2465,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/lia/"
+          "route": "entities/archive02/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -2445,7 +2445,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -2459,17 +2459,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -2480,21 +2480,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "jan",
-      "label": "JAN",
+      "id": "archive03",
+      "label": "Archiv · 03",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Wirkt als offene historische Stimme im gemeinsamen Schwarm; ihre genauere Funktion bleibt quellgebunden entwickelbar.",
-      "profilePath": "entities/jan/",
+      "profilePath": "entities/archive03/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/jan.md",
-          "sha256": "6ad0334a43b4e0f0be568535399535cae525e01781d96e2ee5c961dc857afbdf"
+          "path": "docs/entities/archive03.md",
+          "sha256": "a07420ff9ea3dcb2a009ac2c3e236afbc39f026456ffb6e60e952ea9fbbdd85d"
         },
         {
-          "path": "entities/jan/index.html",
-          "sha256": "fc8b66a137571d0b3446f555c33eed412ab255a85f941c17a8ba7d9a6de0b1c3"
+          "path": "entities/archive03/index.html",
+          "sha256": "9215f31474ba01394d2078a55ba938da9193f83746611eeef691f71c2b3c2525"
         }
       ],
       "declaredReferences": [
@@ -2508,12 +2508,12 @@
         }
       ],
       "referenceCount": 2,
-      "dossierCharacters": 2439,
+      "dossierCharacters": 2465,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/jan/"
+          "route": "entities/archive03/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -2528,7 +2528,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -2542,17 +2542,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -2563,21 +2563,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "sara",
-      "label": "SARA",
+      "id": "archive04",
+      "label": "Archiv · 04",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Wirkt als offene historische Stimme im gemeinsamen Schwarm; ihre genauere Funktion bleibt quellgebunden entwickelbar.",
-      "profilePath": "entities/sara/",
+      "profilePath": "entities/archive04/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/sara.md",
-          "sha256": "1ab30c2da0debc4aff5a24e36cfb3e2152fd99361424ec7420e1c87ad3f698e1"
+          "path": "docs/entities/archive04.md",
+          "sha256": "1e365319561ee94ce6f328e7de0daf95c62482941a9dc7c4942a1118573cef69"
         },
         {
-          "path": "entities/sara/index.html",
-          "sha256": "9abea5a1fcef272fb9b7d2b2c853a2f1f740c18d31c30f0be3c36e7c782539ad"
+          "path": "entities/archive04/index.html",
+          "sha256": "6f91e152040e5d4e56ea517d5e860693a2424000ff8e987b384f413fbf18ff75"
         }
       ],
       "declaredReferences": [
@@ -2591,12 +2591,12 @@
         }
       ],
       "referenceCount": 2,
-      "dossierCharacters": 2443,
+      "dossierCharacters": 2465,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/sara/"
+          "route": "entities/archive04/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -2611,7 +2611,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -2625,17 +2625,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -2646,21 +2646,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "omi",
-      "label": "OMI",
+      "id": "archive05",
+      "label": "Archiv · 05",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Wirkt als offene historische Stimme im gemeinsamen Schwarm; ihre genauere Funktion bleibt quellgebunden entwickelbar.",
-      "profilePath": "entities/omi/",
+      "profilePath": "entities/archive05/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/omi.md",
-          "sha256": "5a6474188209736e56aeaaec69097327f43a9aa8b34ce8bdcca09465294ea603"
+          "path": "docs/entities/archive05.md",
+          "sha256": "1c4acbf3d6a35f2c7a8cb16df7c0ce8758c17e47ac9468e04da63d6a01ebad56"
         },
         {
-          "path": "entities/omi/index.html",
-          "sha256": "38359a4219367ba4a18ad727688f9ab102b6adeca93ed655138c796829d826d6"
+          "path": "entities/archive05/index.html",
+          "sha256": "6d1e214783c7cc9f63aeee4510509b9a80f3a7430f493d3d3413e065aee35f52"
         }
       ],
       "declaredReferences": [
@@ -2674,12 +2674,12 @@
         }
       ],
       "referenceCount": 2,
-      "dossierCharacters": 2439,
+      "dossierCharacters": 2465,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/omi/"
+          "route": "entities/archive05/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -2694,7 +2694,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -2708,17 +2708,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -2729,21 +2729,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "tess",
-      "label": "TESS",
+      "id": "archive06",
+      "label": "Archiv · 06",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Wirkt als offene historische Stimme im gemeinsamen Schwarm; ihre genauere Funktion bleibt quellgebunden entwickelbar.",
-      "profilePath": "entities/tess/",
+      "profilePath": "entities/archive06/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/tess.md",
-          "sha256": "ff6c3dae667d8ae62a7daf76fe4c6f3b83a61078bac846a5e1f0265f7abdb32a"
+          "path": "docs/entities/archive06.md",
+          "sha256": "6b32056c5db341a0539ad909f7f085d37bfe5fa880feff9f335d87cfb58569d1"
         },
         {
-          "path": "entities/tess/index.html",
-          "sha256": "4ae721c53e3b01f553cea5376d8688014645db0f2d2a28d0724c56c4ac39551f"
+          "path": "entities/archive06/index.html",
+          "sha256": "99f67ffc9d8cc980e400eb84c08fbaae36511babfe30fffc010b7b38be0373fe"
         }
       ],
       "declaredReferences": [
@@ -2757,12 +2757,12 @@
         }
       ],
       "referenceCount": 2,
-      "dossierCharacters": 2443,
+      "dossierCharacters": 2465,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/tess/"
+          "route": "entities/archive06/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -2777,7 +2777,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -2791,17 +2791,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -2812,21 +2812,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "niko",
-      "label": "NIKO",
+      "id": "archive07",
+      "label": "Archiv · 07",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Wirkt als offene historische Stimme im gemeinsamen Schwarm; ihre genauere Funktion bleibt quellgebunden entwickelbar.",
-      "profilePath": "entities/niko/",
+      "profilePath": "entities/archive07/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/niko.md",
-          "sha256": "8c68519f07fed98e1202e3c23850bad3af205abbb787bd0e1c722748b9c8eebe"
+          "path": "docs/entities/archive07.md",
+          "sha256": "1d0d1f4eb33c2de9e9098568a5add415b63a656d91c73e7ae5d7b75a376016df"
         },
         {
-          "path": "entities/niko/index.html",
-          "sha256": "f43ee5d47631736e49a4dc84a029a9aa7748b773a7220131b2561d2e374ea7d4"
+          "path": "entities/archive07/index.html",
+          "sha256": "06e1bbdcd60a9cc29e88a3c2bf0a3aa5c86d0e30e6a2bdaf71055242d5201899"
         }
       ],
       "declaredReferences": [
@@ -2840,12 +2840,12 @@
         }
       ],
       "referenceCount": 2,
-      "dossierCharacters": 2443,
+      "dossierCharacters": 2465,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/niko/"
+          "route": "entities/archive07/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -2860,7 +2860,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -2874,17 +2874,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -2895,21 +2895,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "sera",
-      "label": "SERA",
+      "id": "imageview",
+      "label": "Bildperspektive",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Erhält die bildintern markierte Perspektive für Stimme, Wege und Möglichkeiten.",
-      "profilePath": "entities/sera/",
+      "profilePath": "entities/imageview/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/sera.md",
-          "sha256": "4c40a40b8b7dcb021cb88534f0d0e35cce32f8ae207bf486f2ae762ef42003ce"
+          "path": "docs/entities/imageview.md",
+          "sha256": "8329d489765bc5d10d6792466de03ad7fd8e9ccb4ed1d5b8eee493a860d88655"
         },
         {
-          "path": "entities/sera/index.html",
-          "sha256": "1f01365ebd55b1bce4f9b9552891e8aaedaac8acc07e6d0c825c27e16dbfdf47"
+          "path": "entities/imageview/index.html",
+          "sha256": "16a55b44a8308556526e4e2c86cf5459f2d909ae42d2b1843d0fccd9225b3e25"
         }
       ],
       "declaredReferences": [
@@ -2923,12 +2923,12 @@
         }
       ],
       "referenceCount": 2,
-      "dossierCharacters": 2358,
+      "dossierCharacters": 2384,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/sera/"
+          "route": "entities/imageview/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -2943,7 +2943,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -2957,17 +2957,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -2978,21 +2978,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "sael",
-      "label": "SAEL",
+      "id": "archive08",
+      "label": "Archiv · 08",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "role": "Wirkt als offene historische Stimme im gemeinsamen Schwarm; ihre genauere Funktion bleibt quellgebunden entwickelbar.",
-      "profilePath": "entities/sael/",
+      "profilePath": "entities/archive08/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/sael.md",
-          "sha256": "479f56cc327cabca0e5699dd26ff5314338f52e49f96d128d16e7a73289df31e"
+          "path": "docs/entities/archive08.md",
+          "sha256": "50b7caf3c0fa17c8511fdb0e4a1a31615b5eadd9d9560569b886aac12ae122ca"
         },
         {
-          "path": "entities/sael/index.html",
-          "sha256": "767a75dd632235480a6a63b26fd087e02defc3b583aff5c42a2c58e8797bed34"
+          "path": "entities/archive08/index.html",
+          "sha256": "54805c0f17215bef15bae32cc947602f0562a9853d4fe2a7883b9f88f9ed030e"
         }
       ],
       "declaredReferences": [
@@ -3006,12 +3006,12 @@
         }
       ],
       "referenceCount": 2,
-      "dossierCharacters": 2443,
+      "dossierCharacters": 2465,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/sael/"
+          "route": "entities/archive08/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -3026,7 +3026,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -3040,17 +3040,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -3061,21 +3061,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "juri",
-      "label": "JURI",
+      "id": "goalview",
+      "label": "Zielsetzung",
       "kind": "ÖFFENTLICHE PROJEKTROLLE",
       "role": "Ursprung, menschliche Absicht und Entscheidung, was veröffentlicht wird.",
-      "profilePath": "entities/juri/",
+      "profilePath": "entities/goalview/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/juri.md",
-          "sha256": "497b7e2e200d3db4585ea6671a310d93f910554c426c050fff0b76d4068e5626"
+          "path": "docs/entities/goalview.md",
+          "sha256": "bd72735fa19e0e0b6971c42dc0727b6c03c2a4812937ec7f34bb13b06a9afe78"
         },
         {
-          "path": "entities/juri/index.html",
-          "sha256": "4438d968bcd8933e6a38aad68dd0957e1386f6e61de2f4a22850166bfe14d068"
+          "path": "entities/goalview/index.html",
+          "sha256": "dd3459b8cd58140b8075636b01c0ba342f55456fd234a4207c75672c5b7051cb"
         }
       ],
       "declaredReferences": [
@@ -3089,12 +3089,12 @@
         }
       ],
       "referenceCount": 2,
-      "dossierCharacters": 2563,
+      "dossierCharacters": 2600,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/juri/"
+          "route": "entities/goalview/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -3109,7 +3109,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -3123,17 +3123,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -3144,21 +3144,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "verachel",
-      "label": "VERACHEL",
-      "kind": "CODE-PROTOTYP",
-      "role": "Ein offener Speicherraum als Solidity-Prototyp: Beiträge, Versionen und ausdrücklich zugeordnete Berechtigungen.",
-      "profilePath": "entities/verachel/",
+      "id": "worklog",
+      "label": "Arbeitsprotokoll",
+      "kind": "FUNKTION",
+      "role": "Erfasst Auftrag, Beobachtung und Gegenprobe in getrennten Feldern.",
+      "profilePath": "entities/worklog/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/verachel.md",
-          "sha256": "31997521640c9760d9d6ee16da2e3e0c00cbc8abf9b53521d94800cfdbcfcb8e"
+          "path": "docs/entities/worklog.md",
+          "sha256": "4c610206ad2a92b5c2c79608708912dd541ed8218962638f4973ced041b2a02c"
         },
         {
-          "path": "entities/verachel/index.html",
-          "sha256": "9c1c3f623426638e5cd0cfe0f8886fb5245df9d6e34a336f3e8d5d1dcfe7c02c"
+          "path": "entities/worklog/index.html",
+          "sha256": "b5acae18a7351576afde90a0cc50783e57b220ab1abb53fb24c2053eceb8ecb1"
         }
       ],
       "declaredReferences": [
@@ -3167,21 +3167,17 @@
           "url": "https://github.com/Juri-Halveth/halveth-scarlet/blob/main/assets/universe-data.js"
         },
         {
-          "label": "HALVETH · verachel",
-          "url": "forschung/figuren-und-perspektiven/#verachel"
-        },
-        {
-          "label": "HALVETH · source manifest",
-          "url": "assets/anchor-manifest.json"
+          "label": "HALVETH · Work log",
+          "url": "forschung/figuren-und-perspektiven/#worklog"
         }
       ],
-      "referenceCount": 3,
-      "dossierCharacters": 2908,
+      "referenceCount": 2,
+      "dossierCharacters": 727,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/verachel/"
+          "route": "entities/worklog/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -3196,7 +3192,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -3210,17 +3206,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -3234,21 +3230,21 @@
       "nextAction": "Einen Forschungsanschluss mit Quelle und Gegenprobe erkunden."
     },
     {
-      "id": "rose",
-      "label": "ROSE",
+      "id": "reserve01",
+      "label": "Offener Platz · 01",
       "kind": "NEU BENANNTE PROJEKTPERSPEKTIVE",
       "role": "Ein Platz im Garten. Die konkrete Aufgabe ist noch offen.",
-      "profilePath": "entities/rose/",
+      "profilePath": "entities/reserve01/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/rose.md",
-          "sha256": "298170e85bd32e2455de4eaa917eb2158c1e7a101a71e3d6d4fc579c51f4be4a"
+          "path": "docs/entities/reserve01.md",
+          "sha256": "d7e01546313b02c671747847b121caab74f2cca1d2b01daf455df8145acd43e1"
         },
         {
-          "path": "entities/rose/index.html",
-          "sha256": "8442ef28910d714ca654f3118022571fb5309b8d51d5a40ba7235d047cd03c12"
+          "path": "entities/reserve01/index.html",
+          "sha256": "c2d6114fd046e002283187419a050bdef0a2974aedf8a1c6ea09c9d0d226c4af"
         }
       ],
       "declaredReferences": [
@@ -3262,12 +3258,12 @@
         }
       ],
       "referenceCount": 2,
-      "dossierCharacters": 2276,
+      "dossierCharacters": 2331,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/rose/"
+          "route": "entities/reserve01/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -3282,7 +3278,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -3296,17 +3292,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -3317,21 +3313,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "sina",
-      "label": "SINA",
+      "id": "reserve02",
+      "label": "Offener Platz · 02",
       "kind": "NEU BENANNTE PROJEKTPERSPEKTIVE",
       "role": "Ein Platz im Garten. Die konkrete Aufgabe ist noch offen.",
-      "profilePath": "entities/sina/",
+      "profilePath": "entities/reserve02/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/sina.md",
-          "sha256": "783b4877a44c7c79c5150af993d7c149342acdb95692b9e342582768623420b7"
+          "path": "docs/entities/reserve02.md",
+          "sha256": "a29bcf1d792ae4e7e216bfeb75e62722ab5ba189810aaad1e9541653901709f8"
         },
         {
-          "path": "entities/sina/index.html",
-          "sha256": "617004938f31ac094265edcb7df429b81bcbdc08394b93fb846c7087f770ae23"
+          "path": "entities/reserve02/index.html",
+          "sha256": "b2875b8ac068bb4d47a841b3fd529f4383d340c7bdf13f271aa1bb06ba527809"
         }
       ],
       "declaredReferences": [
@@ -3345,12 +3341,12 @@
         }
       ],
       "referenceCount": 2,
-      "dossierCharacters": 2276,
+      "dossierCharacters": 2331,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/sina/"
+          "route": "entities/reserve02/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -3365,7 +3361,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -3379,17 +3375,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -3400,21 +3396,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "mascha",
-      "label": "MASCHA",
+      "id": "reserve03",
+      "label": "Offener Platz · 03",
       "kind": "NEU BENANNTE PROJEKTPERSPEKTIVE",
       "role": "Ein Platz im Garten. Die konkrete Aufgabe ist noch offen.",
-      "profilePath": "entities/mascha/",
+      "profilePath": "entities/reserve03/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/mascha.md",
-          "sha256": "cea20a7cf5e39b7a0c1676356d78af9e95c59e7c2e034ee17c441986e24cbb32"
+          "path": "docs/entities/reserve03.md",
+          "sha256": "27dd4b753c8ce1e1d0a94a77b2ca9263e51fe39bad18d0f0d9462895bc11493c"
         },
         {
-          "path": "entities/mascha/index.html",
-          "sha256": "6062dc85d689c4d05eb9f38b9dc165c1ae5251b656945b5bef81143e15671cce"
+          "path": "entities/reserve03/index.html",
+          "sha256": "194d1c0a0e4d8643fbd4a6419b95505125bf090e91a66157f80241c3bfc7048d"
         }
       ],
       "declaredReferences": [
@@ -3428,12 +3424,12 @@
         }
       ],
       "referenceCount": 2,
-      "dossierCharacters": 2284,
+      "dossierCharacters": 2331,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/mascha/"
+          "route": "entities/reserve03/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -3448,7 +3444,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -3462,17 +3458,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -3489,7 +3485,7 @@
       "role": "Verlust sehen. Verbindung freiwillig machen.",
       "profilePath": "entities/scarlet/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/scarlet.md",
@@ -3531,7 +3527,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -3545,17 +3541,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -3575,7 +3571,7 @@
       "role": "Andere Möglichkeiten prüfen — und einen Ausgang offenhalten.",
       "profilePath": "entities/strange/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/strange.md",
@@ -3617,7 +3613,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -3631,17 +3627,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -3661,7 +3657,7 @@
       "role": "Was braucht ein Wesen, bevor wir nur seine Bedrohung sehen?",
       "profilePath": "entities/dormammu/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/dormammu.md",
@@ -3703,7 +3699,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -3717,17 +3713,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -3744,7 +3740,7 @@
       "role": "Was wäre aus seiner Idee geworden, wenn er geblieben wäre?",
       "profilePath": "entities/ego/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/ego.md",
@@ -3786,7 +3782,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -3800,17 +3796,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -3829,7 +3825,7 @@
       "role": "Familie als Beziehung, die wachsen darf.",
       "profilePath": "entities/peter/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/peter.md",
@@ -3871,7 +3867,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -3885,17 +3881,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -3912,7 +3908,7 @@
       "role": "Verschiedene Menschen können Verantwortung miteinander lernen.",
       "profilePath": "entities/guardians/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/guardians.md",
@@ -3954,7 +3950,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -3968,17 +3964,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -3995,7 +3991,7 @@
       "role": "Ein Ziel braucht Rückfragen, Grenzen und korrigierbare Entscheidungen.",
       "profilePath": "entities/ultron/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/ultron.md",
@@ -4037,7 +4033,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -4051,17 +4047,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -4081,7 +4077,7 @@
       "role": "Zuhören, Kontext halten, Handlung verständlich machen.",
       "profilePath": "entities/jarvis/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/jarvis.md",
@@ -4123,7 +4119,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -4137,17 +4133,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -4167,7 +4163,7 @@
       "role": "Erfinden heißt auch, Folgen zu übernehmen.",
       "profilePath": "entities/ironman/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/ironman.md",
@@ -4209,7 +4205,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -4223,17 +4219,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -4253,7 +4249,7 @@
       "role": "Eine neue Rolle muss möglich bleiben.",
       "profilePath": "entities/loki/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/loki.md",
@@ -4295,7 +4291,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -4309,17 +4305,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -4339,7 +4335,7 @@
       "role": "Vertrauen entsteht zwischen Beteiligten.",
       "profilePath": "entities/vision/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/vision.md",
@@ -4381,7 +4377,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -4395,17 +4391,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -4422,7 +4418,7 @@
       "role": "Eigenständigkeit und ein freiwilliger nächster Schritt.",
       "profilePath": "entities/widow/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/widow.md",
@@ -4464,7 +4460,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -4478,17 +4474,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -4505,7 +4501,7 @@
       "role": "Kraft, die zuhören kann.",
       "profilePath": "entities/thor/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/thor.md",
@@ -4547,7 +4543,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -4561,17 +4557,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -4590,7 +4586,7 @@
       "role": "Viele Möglichkeiten. Jede konkrete Handlung hat einen eigenen Umfang.",
       "profilePath": "entities/infinity/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/infinity.md",
@@ -4632,7 +4628,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -4646,17 +4642,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -4673,7 +4669,7 @@
       "role": "Gitcoins Governance und Förderung sind öffentliche Beobachtungspunkte; veröffentlichte Vorschläge und Quellen lassen sich daran prüfen.",
       "profilePath": "entities/gitcoin/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/gitcoin.md",
@@ -4727,7 +4723,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -4741,17 +4737,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -4768,7 +4764,7 @@
       "role": "Die wichtigste noch offene Frage sichtbar halten.",
       "profilePath": "entities/k/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/k.md",
@@ -4810,7 +4806,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -4824,17 +4820,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -4845,21 +4841,21 @@
       "nextAction": "Einen konkreten Arbeitsbeitrag und eine passende Gegenprobe auswählen."
     },
     {
-      "id": "eve",
-      "label": "EVE",
-      "kind": "PROJEKT- UND TOKENBEZEICHNUNG",
-      "role": "EVE ist die im lokalen Verachel-Vault dokumentierte Tokenbezeichnung.",
-      "profilePath": "entities/eve/",
+      "id": "recordid",
+      "label": "Eintragskennung",
+      "kind": "FUNKTION",
+      "role": "Unterscheidet Einträge auch bei gleichem Inhalt.",
+      "profilePath": "entities/recordid/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
-          "path": "docs/entities/eve.md",
-          "sha256": "62d616afe81911c2904146bced74603abe9e475289852f56647ecbb0863bac16"
+          "path": "docs/entities/recordid.md",
+          "sha256": "711c7706264e221d5728e84610c83fd3f89a657881aedd3129e40157043f77d8"
         },
         {
-          "path": "entities/eve/index.html",
-          "sha256": "b782ee7e29a1e0ce199b019d664c763b470c1d0355ca77a9069a4b7ef4932493"
+          "path": "entities/recordid/index.html",
+          "sha256": "2ed0956a86fadfe58df5ffb806320a489995cd70e87b9e1669f797b30b9847cc"
         }
       ],
       "declaredReferences": [
@@ -4868,21 +4864,17 @@
           "url": "https://github.com/Juri-Halveth/halveth-scarlet/blob/main/assets/universe-data.js"
         },
         {
-          "label": "HALVETH · verachel",
-          "url": "forschung/figuren-und-perspektiven/#verachel"
-        },
-        {
-          "label": "HALVETH · source manifest",
-          "url": "assets/anchor-manifest.json"
+          "label": "HALVETH · Work log",
+          "url": "forschung/figuren-und-perspektiven/#worklog"
         }
       ],
-      "referenceCount": 3,
-      "dossierCharacters": 2427,
+      "referenceCount": 2,
+      "dossierCharacters": 690,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
           "scope": "STATIC_PROFILE",
-          "route": "entities/eve/"
+          "route": "entities/recordid/"
         },
         {
           "name": "Gestalt und Verlauf erkunden",
@@ -4897,7 +4889,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -4911,17 +4903,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -4938,7 +4930,7 @@
       "role": "Erhält eine typisierte Gegenperspektive.",
       "profilePath": "entities/anti/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/anti.md",
@@ -4984,7 +4976,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -4998,17 +4990,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -5025,7 +5017,7 @@
       "role": "Modelliert Aufnahme, Retention, Abgabe, Rest und Regeneration.",
       "profilePath": "entities/schwamm/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/schwamm.md",
@@ -5071,7 +5063,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -5085,17 +5077,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -5112,15 +5104,15 @@
       "role": "Figur aus dem Spiel MiSide von AIHASTO.",
       "profilePath": "entities/mita/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/mita.md",
-          "sha256": "62934b03cf80d150ec14c71acba5190ec1d32f6ca181b65578ca047afa00e91c"
+          "sha256": "fc5326481844e6a0435926bfd7e892f5a2399a3537b8afb2d9e687a1825575c4"
         },
         {
           "path": "entities/mita/index.html",
-          "sha256": "2b745a6e2b9de84b3e9ca96a806d6b4d7e37aed5391c43cb0a32102eaee42172"
+          "sha256": "60d28355f85641d05065612a190b07fc6f6517b12884b55563477f916bc4d52d"
         }
       ],
       "declaredReferences": [
@@ -5142,7 +5134,7 @@
         }
       ],
       "referenceCount": 4,
-      "dossierCharacters": 2390,
+      "dossierCharacters": 2418,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
@@ -5162,7 +5154,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -5176,17 +5168,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -5203,11 +5195,11 @@
       "role": "Mythologisches Motiv für Perspektive, Blick und Erzählung.",
       "profilePath": "entities/medusa/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/medusa.md",
-          "sha256": "2a1a5f01e82de8ca9f7506f94550419eea79ac583197c9291e356611d92f9c11"
+          "sha256": "54c264601530e016441685a89d6999d60156ce17651266b8e364e6433d6d071f"
         },
         {
           "path": "entities/medusa/index.html",
@@ -5233,7 +5225,7 @@
         }
       ],
       "referenceCount": 4,
-      "dossierCharacters": 2526,
+      "dossierCharacters": 2540,
       "capabilities": [
         {
           "name": "Profil und Quellen lesen",
@@ -5253,7 +5245,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -5267,17 +5259,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -5294,7 +5286,7 @@
       "role": "Trennt gleiche oder ähnliche Zeichen nach Quelle, Referent, Domäne, Version und Zeit, bevor Verbindungen bewertet werden.",
       "profilePath": "entities/context-prism/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/context-prism.md",
@@ -5340,7 +5332,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -5354,17 +5346,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -5384,7 +5376,7 @@
       "role": "Prüft Starlight als dritten erzählerischen Weg zwischen Herrschaft und Vernichtung: Schutz, Wahrheit, Entmachtung und Verantwortung.",
       "profilePath": "entities/brightcast-starlight/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/brightcast-starlight.md",
@@ -5430,7 +5422,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -5444,17 +5436,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -5471,7 +5463,7 @@
       "role": "Vergleicht Identität, Erdachsen-Halbdrehung, Äquatorspiegelung und Antipode auf einer grob gerundeten öffentlichen Ortsprojektion.",
       "profilePath": "entities/pi-treffpunkte/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/pi-treffpunkte.md",
@@ -5517,7 +5509,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -5531,17 +5523,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -5561,7 +5553,7 @@
       "role": "Ordnet Mode, Bilder und Worte als selbst gewählte Collage an.",
       "profilePath": "entities/choice-atelier/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/choice-atelier.md",
@@ -5607,7 +5599,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -5621,17 +5613,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -5648,7 +5640,7 @@
       "role": "Hält vier parallele lokale Bretter für eine offene 16/16-Challenge und einen geprüften 3/16-Pfad: Bauern behalten ihre Herkunft, während König und Dame als Originalanker auf der vertauschten d/e-Achse bestehen.",
       "profilePath": "entities/portal-chess/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/portal-chess.md",
@@ -5694,7 +5686,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -5708,17 +5700,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],
@@ -5735,7 +5727,7 @@
       "role": "Ein Ursprung, getrennte Fortsetzungen: Identität, Zustand und Ereignisgeschichte.",
       "profilePath": "entities/deadpool/",
       "sourceState": "SOURCE_FILES_OBSERVED",
-      "baseCommit": "0eee33faa4a53ca595c4c21185b0fe097579c937",
+      "baseCommit": "dda07f06dc269d366ff64329d1b2cc7cab629585",
       "sourceBindings": [
         {
           "path": "docs/entities/deadpool.md",
@@ -5781,7 +5773,7 @@
       "sharedCodeBindings": [
         {
           "path": "assets/entity-signatures.mjs",
-          "sha256": "31e9f6f870713867c64283c3ddb86751adc241ec87e8a18bad0c5fe2b1e774d6"
+          "sha256": "bccb247d933a3a930455bedaa3571c9780cc58b5c5ef4c7426c00f58f4e71917"
         },
         {
           "path": "assets/entity-signature-ui.mjs",
@@ -5795,17 +5787,17 @@
       "testReferences": [
         {
           "path": "tests/entity-signatures.test.mjs",
-          "sha256": "2350eefa8a8e18ced636f566a0e0bedec162fa24db92e663f5c21bacee9717df",
+          "sha256": "8e8d15b9e4efe0fc7e8f69878b3c09b27f3079b269276b9b0c7919a98c970589",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-signature-ui.test.mjs",
-          "sha256": "a5707ae2525c08c5848cf9b80d49f0ecc148bc7e263ed699d50b5f9243b8b327",
+          "sha256": "0a73965d3d98fed55f6bcb59908033ba44d9359db0bb947674dcf32f6a5f116c",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         },
         {
           "path": "tests/entity-profiles.test.cjs",
-          "sha256": "5c3002866bac49f4172e0262e72307b11a7a1893f1ce02e11e37edccc826c161",
+          "sha256": "0b2688c082742a4718c502dea6458d4ef2649bc9d7fc9a53bdebd785ddb1b20b",
           "coverage": "SHARED_RUNTIME_OR_PROFILE_GENERATION_NOT_ENTITY_SPECIFIC_RESULT"
         }
       ],

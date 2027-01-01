@@ -15,26 +15,26 @@ const SKINS = ['#edc6a4', '#c88d69', '#a6694d', '#754b3d', '#e0ac87', '#bc8264']
 // Each tuple is [tailoring, hair, palette, signature].
 const DESIGNS = {
   halveth: ['coat', 'swept', 9, 'compass'], lucinet: ['tech', 'crest', 1, 'antenna'],
-  rachel: ['tech', 'bob', 6, 'headset'], pflanze: ['botanical', 'leaves', 3, 'sprout'],
-  celsius: ['coat', 'swept', 5, 'gauge'], ali: ['tunic', 'crop', 2, 'scarf'],
-  schwarm: ['tech', 'crest', 7, 'array'], yuri: ['jacket', 'crop', 10, 'satchel'],
-  zuendkerze: ['mechanic', 'crest', 7, 'coil'], aster: ['robe', 'bun', 11, 'compass'],
-  elyr: ['coat', 'swept', 10, 'book'], nara: ['mechanic', 'bob', 5, 'tool'],
-  mira: ['jacket', 'sidecut', 1, 'spark'], rosa: ['dress', 'bun', 8, 'flower'],
-  timo: ['coat', 'crop', 7, 'clock'], finn: ['tunic', 'swept', 2, 'compass'],
-  lila: ['robe', 'long', 4, 'scarf'], mara: ['tunic', 'braid', 3, 'shield'],
-  mio: ['coat', 'bob', 11, 'lantern'], koro: ['jacket', 'crop', 5, 'satchel'],
-  lucifer: ['robe', 'swept', 0, 'wings'], venara: ['dress', 'braid', 10, 'flower'],
-  juno: ['robe', 'bun', 6, 'scarf'], mica: ['tech', 'bob', 11, 'array'],
-  alyen: ['suit', 'crest', 10, 'antenna'], vael: ['armor', 'long', 4, 'crystal'],
-  patch: ['mechanic', 'crop', 8, 'tool'], leo: ['jacket', 'swept', 7, 'scarf'],
-  lia: ['dress', 'bob', 2, 'book'], jan: ['coat', 'crop', 3, 'satchel'],
-  sara: ['tunic', 'braid', 0, 'flower'], omi: ['robe', 'bun', 10, 'book'],
-  tess: ['mechanic', 'bun', 1, 'gauge'], niko: ['tech', 'sidecut', 5, 'headset'],
-  sera: ['dress', 'long', 4, 'scarf'], sael: ['armor', 'swept', 11, 'shield'],
-  juri: ['jacket', 'swept', 9, 'book'], verachel: ['tech', 'braid', 8, 'crystal'],
-  rose: ['coat', 'long', 0, 'flower'], sina: ['tunic', 'bob', 1, 'compass'],
-  mascha: ['dress', 'braid', 7, 'satchel'], scarlet: ['sorceress', 'long', 0, 'crown'],
+  handoff: ['tech', 'bob', 6, 'headset'], pflanze: ['botanical', 'leaves', 3, 'sprout'],
+  celsius: ['coat', 'swept', 5, 'gauge'], localrule: ['tunic', 'crop', 2, 'scarf'],
+  schwarm: ['tech', 'crest', 7, 'array'], focusview: ['jacket', 'crop', 10, 'satchel'],
+  zuendkerze: ['mechanic', 'crest', 7, 'coil'], traceview: ['robe', 'bun', 11, 'compass'],
+  plaintext: ['coat', 'swept', 10, 'book'], toolview: ['mechanic', 'bob', 5, 'tool'],
+  earlysignal: ['jacket', 'sidecut', 1, 'spark'], relationview: ['dress', 'bun', 8, 'flower'],
+  timeview: ['coat', 'crop', 7, 'clock'], geometryview: ['tunic', 'swept', 2, 'compass'],
+  flowview: ['robe', 'long', 4, 'scarf'], balanceview: ['tunic', 'braid', 3, 'shield'],
+  signalrest: ['coat', 'bob', 11, 'lantern'], contextview: ['jacket', 'crop', 5, 'satchel'],
+  transformationview: ['robe', 'swept', 0, 'wings'], openview: ['dress', 'braid', 10, 'flower'],
+  viewpoint: ['robe', 'bun', 6, 'scarf'], netview: ['tech', 'bob', 11, 'array'],
+  externalview: ['suit', 'crest', 10, 'antenna'], fictionview: ['armor', 'long', 4, 'crystal'],
+  patch: ['mechanic', 'crop', 8, 'tool'], archive01: ['jacket', 'swept', 7, 'scarf'],
+  archive02: ['dress', 'bob', 2, 'book'], archive03: ['coat', 'crop', 3, 'satchel'],
+  archive04: ['tunic', 'braid', 0, 'flower'], archive05: ['robe', 'bun', 10, 'book'],
+  archive06: ['mechanic', 'bun', 1, 'gauge'], archive07: ['tech', 'sidecut', 5, 'headset'],
+  imageview: ['dress', 'long', 4, 'scarf'], archive08: ['armor', 'swept', 11, 'shield'],
+  goalview: ['jacket', 'swept', 9, 'book'], worklog: ['tech', 'braid', 8, 'crystal'],
+  rose: ['coat', 'long', 0, 'flower'], reserve02: ['tunic', 'bob', 1, 'compass'],
+  reserve03: ['dress', 'braid', 7, 'satchel'], scarlet: ['sorceress', 'long', 0, 'crown'],
   strange: ['sorcerer', 'swept', 2, 'collar'], dormammu: ['flame', 'fire', 4, 'flames'],
   ego: ['guardian', 'swept', 11, 'constellation'], peter: ['jacket', 'swept', 0, 'goggles'],
   guardians: ['armor', 'crest', 10, 'shield'], ultron: ['robot', 'helmet', 9, 'fins'],
@@ -43,7 +43,7 @@ const DESIGNS = {
   widow: ['suit', 'bob', 9, 'batons'], thor: ['armor', 'long', 9, 'hammer'],
   infinity: ['guardian', 'crest', 4, 'constellation'], gitcoin: ['mechanic', 'crop', 10, 'tool'],
   k: ['coat', 'bob', 9, 'compass'],
-  eve: ['android', 'helmet', 6, 'gem'], anti: ['suit', 'sidecut', 11, 'split'],
+  recordid: ['android', 'helmet', 6, 'gem'], anti: ['suit', 'sidecut', 11, 'split'],
   schwamm: ['tunic', 'sponge', 7, 'patches'], mita: ['dress', 'twintails', 0, 'ribbon'],
   medusa: ['robe', 'serpents', 3, 'torque'], 'context-prism': ['guardian', 'crest', 11, 'crystal'],
   'brightcast-starlight': ['armor', 'long', 6, 'star'],
@@ -164,7 +164,7 @@ export function createEntityFigure(T, entity = {}, index = 0) {
   if (fiery) { skin = '#65374d'; primary = '#473752'; accent = '#fc8651'; hairColor = '#f9b746'; }
   if (id === 'ego') hairColor = '#c4bcb0';
   if (id === 'mita') { hairColor = '#39344e'; accent = '#ded6ed'; }
-  if (id === 'mira') hairColor = '#d8e1d6';
+  if (id === 'earlysignal') hairColor = '#d8e1d6';
   if (id === 'widow') hairColor = '#984533';
   if (id === 'thor' || id === 'brightcast-starlight') hairColor = '#d2b36f';
   let pool = POOLS.get(T);

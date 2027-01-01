@@ -18,7 +18,7 @@ if(!COPY[lang])lang='de';
 const t=key=>COPY[lang][key];
 const entities=window.HalvethUniverse.entities;
 const ids=new Set(entities.map(e=>e.id));
-const initial=()=>({schema:'halveth.ashbound.save.v1',version:VERSION,choices:[],region:'haven',party:['scarlet','lucinet','rachel'],books:[],quest:createQuest(),expedition:visitRegion(createExpedition(),'haven')});
+const initial=()=>({schema:'halveth.ashbound.save.v1',version:VERSION,choices:[],region:'haven',party:['scarlet','lucinet','handoff'],books:[],quest:createQuest(),expedition:visitRegion(createExpedition(),'haven')});
 let state=initial(), compiled, current, world, activeTab='world', activeBook=null, mode='pause', audio=null, sound=false;
 let pendingSave=false;
 let storyStatus='loading', recoveryRaw=null, saveProtected=false, sceneUnavailable=false;

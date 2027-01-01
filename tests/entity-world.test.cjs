@@ -74,17 +74,17 @@ test('the actual registry has one unique ID per current entity and preserves cal
   assert.equal(JSON.stringify(registry), snapshot);
 });
 
-test('Mira and Mita retain separate identities, source references and profile destinations', async () => {
+test('Earlysignal and Mita retain separate identities, source references and profile destinations', async () => {
   const { orderedEntities, matchingEntities } = await modelPromise;
   const ordered = orderedEntities(entities);
-  const mira = ordered.find(entity => entity.id === 'mira');
+  const earlysignal = ordered.find(entity => entity.id === 'earlysignal');
   const mita = ordered.find(entity => entity.id === 'mita');
-  assert.ok(mira && mita);
-  assert.notStrictEqual(mira, mita);
-  assert.notDeepEqual(mira.sourceRefs, mita.sourceRefs);
-  assert.notEqual(mira.profilePath, mita.profilePath);
-  assert.notEqual(mira.role, mita.role);
-  assert.ok(matchingEntities(ordered, 'MIRA').includes(mira));
+  assert.ok(earlysignal && mita);
+  assert.notStrictEqual(earlysignal, mita);
+  assert.notDeepEqual(earlysignal.sourceRefs, mita.sourceRefs);
+  assert.notEqual(earlysignal.profilePath, mita.profilePath);
+  assert.notEqual(earlysignal.role, mita.role);
+  assert.ok(matchingEntities(ordered, 'EARLYSIGNAL').includes(earlysignal));
   assert.ok(matchingEntities(ordered, 'MITA').includes(mita));
   assert.equal(JSON.stringify(registry), snapshot);
 });
@@ -93,7 +93,7 @@ test('ordering rejects duplicate IDs and malformed ID tokens without modifying i
   const { orderedEntities } = await modelPromise;
   for (const list of [
     [...entities, entities[0]],
-    ...['', 'MIRA', 'mira mita', '../mira', 'mira/mita', '-mira', 'mira--mita'].map(id => [{ ...entities[0], id }])
+    ...['', 'EARLYSIGNAL', 'earlysignal mita', '../earlysignal', 'earlysignal/mita', '-earlysignal', 'earlysignal--mita'].map(id => [{ ...entities[0], id }])
   ]) {
     const before = JSON.stringify(list);
     assert.throws(() => orderedEntities(list), /Invalid entity registry/);
@@ -108,7 +108,7 @@ test('search supports zero results, all results, whitespace, case and both role 
     assert.deepEqual(entityIds(matchingEntities(ordered, query)), entityIds(ordered));
   }
   assert.deepEqual(entityIds(matchingEntities(ordered, '__no_such_profile_20261002__')), []);
-  assert.deepEqual(entityIds(matchingEntities([], 'mira')), []);
+  assert.deepEqual(entityIds(matchingEntities([], 'earlysignal')), []);
   for (const entity of entities) {
     for (const query of [entity.id, entity.label, entity.role, entity.en.role]) {
       const results = matchingEntities(ordered, query);
@@ -209,14 +209,14 @@ test('the 80-moment bound retains the most recent selections in their original o
 
 test('moments reject unknown profiles, invalid dates and noncanonical browser timestamps', async () => {
   const { appendMoment } = await modelPromise;
-  const previous = freezeDeep([{ entityId: 'mira', recordedAt: iso }]);
+  const previous = freezeDeep([{ entityId: 'earlysignal', recordedAt: iso }]);
   for (const [entityId, recordedAt] of [
-    ['missing-profile', iso], ['MIRA', iso], ['', iso], ['mira', 'not-a-date'],
-    ['mira', '2026-02-30T12:34:56.789Z'], ['mira', '2026-10-02'],
-    ['mira', '2026-10-02T12:34:56Z'], ['mira', '2026-10-02T14:34:56.789+02:00'],
-    ['mira', null], ['mira', Date.parse(iso)]
+    ['missing-profile', iso], ['EARLYSIGNAL', iso], ['', iso], ['earlysignal', 'not-a-date'],
+    ['earlysignal', '2026-02-30T12:34:56.789Z'], ['earlysignal', '2026-10-02'],
+    ['earlysignal', '2026-10-02T12:34:56Z'], ['earlysignal', '2026-10-02T14:34:56.789+02:00'],
+    ['earlysignal', null], ['earlysignal', Date.parse(iso)]
   ]) assert.throws(() => appendMoment(previous, entityId, recordedAt, ids), /Invalid moment/);
-  assert.deepEqual(previous, [{ entityId: 'mira', recordedAt: iso }]);
+  assert.deepEqual(previous, [{ entityId: 'earlysignal', recordedAt: iso }]);
 });
 
 test('malformed stored timelines are INVALID_PRESERVED, never silently normalized', async () => {
@@ -365,7 +365,7 @@ async function controllerRegression() {
     return { nodes, storage, writes, networkCalls, events, sandbox, layout };
   }
 
-  const valid = { entityId: 'mira', recordedAt: '2026-10-02T12:34:56.789Z' };
+  const valid = { entityId: 'earlysignal', recordedAt: '2026-10-02T12:34:56.789Z' };
   for (const raw of ['{broken', 'null', JSON.stringify({ schema: MOMENT_SCHEMA, moments: [{ ...valid, entityId: 'absent' }] }), JSON.stringify({ schema: MOMENT_SCHEMA, moments: Array(MAX_MOMENTS + 1).fill(valid) })]) {
     const run = await load(raw);
     run.nodes.get('moment-save').handlers.click();

@@ -8,7 +8,7 @@ const root = path.resolve(__dirname, '..');
 const context = {window: {}};
 vm.runInNewContext(fs.readFileSync(path.join(root, 'assets/universe-data.js'), 'utf8'), context);
 const entities = context.window.HalvethUniverse.entities;
-const affected = ['juri', 'scarlet', 'strange', 'dormammu', 'loki'];
+const affected = ['goalview', 'scarlet', 'strange', 'dormammu', 'loki'];
 
 test('public profiles do not offer private archives as current source links', () => {
   for (const id of affected) {

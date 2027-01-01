@@ -1,4 +1,4 @@
-# SCARLET · Interactive workspace for states and variants
+# HALVETH · Interactive workspace for states and variants
 
 A browser-local prototype for text states, variants and observation. The entry runs the GStar text ledger and a separate finite GStar Living cell simulation. You can preserve input, derive a variant, take a snapshot, replay and export the records. Native code under `native/` has its own build and measurement scope.
 

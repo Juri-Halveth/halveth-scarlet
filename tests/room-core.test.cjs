@@ -1,6 +1,6 @@
 const test=require('node:test'),assert=require('node:assert/strict'),crypto=require('node:crypto');
 const core=require('../assets/room-core.js');
-const fields={role:'human',entity:'RACHEL',source:'https://github.com/Juri-Halveth/halveth-scarlet/blob/main/README.md',intent:'Build an accessible visitor room.',thanks:'Danke ❤️',gesture:'heart'};
+const fields={role:'human',entity:'HANDOFF',source:'https://github.com/Juri-Halveth/halveth-scarlet/blob/main/README.md',intent:'Build an accessible visitor room.',thanks:'Danke ❤️',gesture:'heart'};
 const at='2026-09-12T14:00:00.000Z';
 test('A voluntary record binds only entered fields and the declared device timestamp',()=>{
  const r=core.prepare(fields,at);assert.equal(r.status,'SELF_DECLARED_DRAFT');assert.equal(r.clock,'VISITOR_DEVICE');

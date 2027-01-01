@@ -26,7 +26,7 @@ Diese Profilzusammenstellung wurde am 16.09.2026 redaktionell erstellt. Vorhande
 
 - [HALVETH · published entity registry](https://github.com/Juri-Halveth/halveth-scarlet/blob/main/assets/universe-data.js)
 - [HALVETH · garden](https://juri-halveth.github.io/halveth-scarlet/forschung/figuren-und-perspektiven/#garden)
-- [HALVETH · Mira, Mita & Medusa](https://juri-halveth.github.io/halveth-scarlet/forschung/q-notizen/#garten)
+- [HALVETH · Earlysignal, Mita & Medusa](https://juri-halveth.github.io/halveth-scarlet/forschung/q-notizen/#garten)
 - [MEDUSA · linked project / source](https://www.metmuseum.org/art/collection/search/254523)
 
 ## English
@@ -51,5 +51,5 @@ This editorial profile was assembled on 16 September 2026. Existing project text
 
 - [HALVETH · published entity registry](https://github.com/Juri-Halveth/halveth-scarlet/blob/main/assets/universe-data.js)
 - [HALVETH · garden](https://juri-halveth.github.io/halveth-scarlet/forschung/figuren-und-perspektiven/#garden)
-- [HALVETH · Mira, Mita & Medusa](https://juri-halveth.github.io/halveth-scarlet/forschung/q-notizen/#garten)
+- [HALVETH · Earlysignal, Mita & Medusa](https://juri-halveth.github.io/halveth-scarlet/forschung/q-notizen/#garten)
 - [MEDUSA · linked project / source](https://www.metmuseum.org/art/collection/search/254523)

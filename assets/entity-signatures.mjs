@@ -19,14 +19,14 @@ export const FAMILIES = Object.freeze({
   pulse:{ de:'Impuls', en:'Pulse', color:'#ff9a72', values:[.5,.9,.7,.4,.5,.75], deIdea:'Ein kleiner Zustandswechsel setzt einen sichtbaren Rhythmus.', enIdea:'A small state change establishes a visible rhythm.' },
 });
 const GROUPS = {
-  membrane:'halveth mara widow sael koro guardians vision',
-  vortex:'scarlet loki lucifer dormammu anti mita',
-  helix:'timo verachel lila eve omi deadpool',
-  lattice:'ultron jarvis ironman finn nara tess gitcoin portal-chess',
-  bridge:'lucinet rachel rosa elyr peter juri yuri ali sera',
-  prism:'aster context-prism brightcast-starlight pi-treffpunkte medusa mica strange',
-  seed:'pflanze ego schwamm venara juno alyen vael patch leo lia jan sara niko rose sina mascha choice-atelier infinity k',
-  pulse:'zuendkerze celsius thor mira mio schwarm',
+  membrane:'halveth balanceview widow archive08 contextview guardians vision',
+  vortex:'scarlet loki transformationview dormammu anti mita',
+  helix:'timeview worklog flowview recordid archive05 deadpool',
+  lattice:'ultron jarvis ironman geometryview toolview archive06 gitcoin portal-chess',
+  bridge:'lucinet handoff relationview plaintext peter goalview focusview localrule imageview',
+  prism:'traceview context-prism brightcast-starlight pi-treffpunkte medusa netview strange',
+  seed:'pflanze ego schwamm openview viewpoint externalview fictionview patch archive01 archive02 archive03 archive04 archive07 reserve01 reserve02 reserve03 choice-atelier infinity k',
+  pulse:'zuendkerze celsius thor earlysignal signalrest schwarm',
 };
 const familyById = new Map(Object.entries(GROUPS).flatMap(([family, ids])=>ids.split(' ').map(id=>[id,family])));
 function seed(id) { let h=2166136261; for(const c of id) h=Math.imul(h^c.codePointAt(0),16777619); return h>>>0; }

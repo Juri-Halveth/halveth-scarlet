@@ -98,7 +98,7 @@ test('physics, contact memory and wave histories are deterministic across elapse
   assert(whole.snapshot().counts.contacts > 0);
 });
 
-test('all current profile roots can send to every other root, including ASTER and RACHEL after full admission', () => {
+test('all current profile roots can send to every other root, including TRACEVIEW and HANDOFF after full admission', () => {
   const engine = create(profiles.length); const profileIds = profiles.map(profile => profile.id);
   let atFull;
   // Two full peer sweeps at <=6 s per pulse, plus 62 s admission, fit within 900 s.
@@ -113,9 +113,9 @@ test('all current profile roots can send to every other root, including ASTER an
   for (const node of roots(view)) for (const id of profileIds) if (id !== node.id) {
     assert(node.memory.peers[id]?.sent > 0, `${node.id} can send to ${id}`);
   }
-  const aster = view.nodes.find(node => node.id === 'aster'), rachel = view.nodes.find(node => node.id === 'rachel');
-  assert(aster.memory.peers.rachel.lastSentAt > atFull);
-  assert(rachel.memory.peers.aster.lastSentAt > atFull);
+  const traceview = view.nodes.find(node => node.id === 'traceview'), handoff = view.nodes.find(node => node.id === 'handoff');
+  assert(traceview.memory.peers.handoff.lastSentAt > atFull);
+  assert(handoff.memory.peers.traceview.lastSentAt > atFull);
   assert(view.counts.channelTransitions.SIGNAL > 0);
 });
 

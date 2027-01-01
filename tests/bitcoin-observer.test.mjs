@@ -73,7 +73,7 @@ test('token profiles retain source separation while the new workspace performs n
   const sitemap=fs.readFileSync(new URL('../sitemap.xml',import.meta.url),'utf8');
   const rights=fs.readFileSync(new URL('../forschung/figuren-und-perspektiven/index.html',import.meta.url),'utf8');
   assert.deepEqual([...html.matchAll(/data-chain="([^"]+)"/g)].map(match=>match[1]),[]);
-  assert.ok(entities.some(entity=>entity.id==='gitcoin'));assert.ok(entities.some(entity=>entity.id==='aster'));
+  assert.ok(entities.some(entity=>entity.id==='gitcoin'));assert.ok(entities.some(entity=>entity.id==='traceview'));
   for(const id of ['manta','aster-chain','rtx'])assert.ok(!entities.some(entity=>entity.id===id),id);
   assert.doesNotMatch(figures,/manta|aster-chain|\brtx\b/i);
   assert.doesNotMatch(sitemap,/\/entities\/(?:manta|aster-chain|rtx)\//);

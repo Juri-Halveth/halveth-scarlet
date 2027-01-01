@@ -56,9 +56,9 @@ test('every legacy entity hash redirects directly with the selected language',()
 test('unknown and malformed hashes are left untouched',()=>{
  for(const hash of ['#unknown','#%E0%A4%A']){const h=harness(hash);h.flush();assert.deepEqual(h.replacements,[]);assert.equal(h.elements['#entity-dialog'].open,false);}
 });
-test('directory search retains the VERACHEL name field search tokens',()=>{
- const h=harness();h.elements['#entity-filter'].emit('input',{target:{value:'Andrea'}});
- const visible=h.elements['#entity-list'].children.filter(link=>!link.hidden);assert.deepEqual(visible.map(link=>link.dataset.entity),['verachel']);
+test('directory search retains the WORKLOG name field search tokens',()=>{
+ const h=harness();h.elements['#entity-filter'].emit('input',{target:{value:'SOURCE-04'}});
+ const visible=h.elements['#entity-list'].children.filter(link=>!link.hidden);assert.deepEqual(visible.map(link=>link.dataset.entity),['worklog']);
  h.elements['#entity-filter'].emit('input',{target:{value:'zz-no-match'}});assert.equal(h.elements['#empty-directory'].hidden,false);
 });
 test('chain references open their own profiles before external documentation',()=>{

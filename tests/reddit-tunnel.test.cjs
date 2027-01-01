@@ -66,7 +66,7 @@ function harness({reducedMotion = false, paused = false} = {}) {
   const heading = overlay.children.find(node => node.tagName === 'h2');
   const targetLink = overlay.children.find(node => node.tagName === 'a');
 
-  function link(label = 'MIRA', options = {}) {
+  function link(label = 'EARLYSIGNAL', options = {}) {
     const element = new Element('a');
     element.href = options.href || destination;
     element.target = options.target || '';
@@ -109,10 +109,10 @@ function harness({reducedMotion = false, paused = false} = {}) {
 
 test('An ordinary click opens the tunnel and navigates in the same window after exactly 720 ms', () => {
   const h = harness();
-  const event = h.click(h.link('MIRA'));
+  const event = h.click(h.link('EARLYSIGNAL'));
   assert.equal(event.defaultPrevented, true);
   assert.equal(h.overlay.open, true);
-  assert.equal(h.heading.textContent, 'MIRA');
+  assert.equal(h.heading.textContent, 'EARLYSIGNAL');
   assert.equal(h.targetLink.href, destination);
   assert.equal(h.timers.size, 1);
   h.advance(719);
@@ -125,15 +125,15 @@ test('An ordinary click opens the tunnel and navigates in the same window after 
 
 test('A queued close from an earlier opening cannot cancel a reopened tunnel', () => {
   const h = harness();
-  h.click(h.link('MIRA'));
+  h.click(h.link('EARLYSIGNAL'));
   h.advance(100);
   h.click(h.cancelButton);
   assert.equal(h.overlay.open, false);
   assert.equal(h.timers.size, 0);
 
-  h.click(h.link('ROSA'));
+  h.click(h.link('RELATIONVIEW'));
   assert.equal(h.overlay.open, true);
-  assert.equal(h.heading.textContent, 'ROSA');
+  assert.equal(h.heading.textContent, 'RELATIONVIEW');
   h.flushCloseEvents();
   assert.equal(h.timers.size, 1, 'The new opening retains its navigation timer');
   h.advance(719);
@@ -184,7 +184,7 @@ test('Modified clicks, middle clicks, existing prevention and new-tab anchors re
     {button: 1}, {button: 1, type: 'auxclick'}, {button: 2},
     {defaultPrevented: true}, {target: '_blank'}
   ]) {
-    const h = harness(), anchor = h.link('MIRA', options);
+    const h = harness(), anchor = h.link('EARLYSIGNAL', options);
     const event = h.click(anchor, options);
     assert.equal(event.defaultPrevented, options.defaultPrevented === true, JSON.stringify(options));
     assert.equal(anchor.href, destination);
@@ -206,7 +206,7 @@ test('pageshow clears a pending tunnel and allows a fresh navigation', () => {
   assert.equal(h.timers.size, 0);
   h.advance(2000);
   assert.deepEqual(h.navigations, []);
-  h.click(h.link('ASTER'));
+  h.click(h.link('TRACEVIEW'));
   h.advance(720);
   assert.deepEqual(h.navigations, [{url: destination, at: 3020}]);
 });
