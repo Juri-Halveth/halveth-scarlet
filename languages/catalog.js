@@ -5061,7 +5061,7 @@ window.HalvethHubTranslations = Object.freeze({
     "ru": "ПЕТЕР · СВОБОДА"
   },
   "PFLANZE": {
-    "en": "PFLANZE",
+    "en": "PLANT",
     "ru": "PFLANZE"
   },
   "PFLANZE · HALVETH": {
@@ -5877,7 +5877,7 @@ window.HalvethHubTranslations = Object.freeze({
     "ru": "Альбом: Connecting"
   },
   "SCHWAMM": {
-    "en": "SCHWAMM",
+    "en": "SPONGE",
     "ru": "SCHWAMM"
   },
   "SCHWAMM · HALVETH": {
@@ -5885,7 +5885,7 @@ window.HalvethHubTranslations = Object.freeze({
     "ru": "СВАМЕ · СВОБОДА"
   },
   "SCHWARM": {
-    "en": "SCHWARM",
+    "en": "SWARM",
     "ru": "SCHWARM"
   },
   "SCHWARM · HALVETH": {
@@ -7761,7 +7761,7 @@ window.HalvethHubTranslations = Object.freeze({
     "ru": "Два источника, два наблюдения."
   },
   "ZÜNDKERZE": {
-    "en": "ZÜNDKERZE",
+    "en": "SPARK PLUG",
     "ru": "ZÜNDKERZE"
   },
   "ZÜNDKERZE · HALVETH": {
@@ -8483,5 +8483,141 @@ window.HalvethHubTranslations = Object.freeze({
   "Portal Chess Challenge öffnen": {
     "en": "Open the Portal Chess challenge",
     "ru": "Открыть задачу «Портальные шахматы»"
+  },
+  "Wiederaufnahme": {
+    "en": "Resume work",
+    "ru": "Возобновление"
+  },
+  "Lokale Regeln": {
+    "en": "Local rules",
+    "ru": "Локальные правила"
+  },
+  "Fragestellung": {
+    "en": "Research question",
+    "ru": "Вопрос исследования"
+  },
+  "Quellenvergleich": {
+    "en": "Source comparison",
+    "ru": "Сравнение источников"
+  },
+  "Klartext": {
+    "en": "Plain language",
+    "ru": "Понятный язык"
+  },
+  "Werkzeuge": {
+    "en": "Tools",
+    "ru": "Инструменты"
+  },
+  "Frühe Signale": {
+    "en": "Early signals",
+    "ru": "Ранние сигналы"
+  },
+  "Beziehungen": {
+    "en": "Relationships",
+    "ru": "Связи"
+  },
+  "Zeitverlauf": {
+    "en": "Timeline",
+    "ru": "Хронология"
+  },
+  "Geometrie": {
+    "en": "Geometry",
+    "ru": "Геометрия"
+  },
+  "Übertragung": {
+    "en": "Transfer",
+    "ru": "Передача"
+  },
+  "Fehlende Angaben": {
+    "en": "Missing information",
+    "ru": "Недостающие сведения"
+  },
+  "Umgebung": {
+    "en": "Context",
+    "ru": "Контекст"
+  },
+  "Transformation": {
+    "en": "Transformation",
+    "ru": "Преобразование"
+  },
+  "Offene Rolle": {
+    "en": "Open role",
+    "ru": "Открытая роль"
+  },
+  "Blickwinkel": {
+    "en": "Viewpoint",
+    "ru": "Точка зрения"
+  },
+  "Netzwerk": {
+    "en": "Network",
+    "ru": "Сеть"
+  },
+  "Außenperspektive": {
+    "en": "Outside view",
+    "ru": "Взгляд извне"
+  },
+  "Fiktion": {
+    "en": "Fiction",
+    "ru": "Вымысел"
+  },
+  "Archiv · 01": {
+    "en": "Archive · 01",
+    "ru": "Архив · 01"
+  },
+  "Archiv · 02": {
+    "en": "Archive · 02",
+    "ru": "Архив · 02"
+  },
+  "Archiv · 03": {
+    "en": "Archive · 03",
+    "ru": "Архив · 03"
+  },
+  "Archiv · 04": {
+    "en": "Archive · 04",
+    "ru": "Архив · 04"
+  },
+  "Archiv · 05": {
+    "en": "Archive · 05",
+    "ru": "Архив · 05"
+  },
+  "Archiv · 06": {
+    "en": "Archive · 06",
+    "ru": "Архив · 06"
+  },
+  "Archiv · 07": {
+    "en": "Archive · 07",
+    "ru": "Архив · 07"
+  },
+  "Bildperspektive": {
+    "en": "Image perspective",
+    "ru": "Перспектива изображения"
+  },
+  "Archiv · 08": {
+    "en": "Archive · 08",
+    "ru": "Архив · 08"
+  },
+  "Zielsetzung": {
+    "en": "Goal setting",
+    "ru": "Постановка цели"
+  },
+  "Arbeitsprotokoll": {
+    "en": "Work log",
+    "ru": "Журнал работы"
+  },
+  "Offener Platz · 01": {
+    "en": "Open slot · 01",
+    "ru": "Свободное место · 01"
+  },
+  "Offener Platz · 02": {
+    "en": "Open slot · 02",
+    "ru": "Свободное место · 02"
+  },
+  "Offener Platz · 03": {
+    "en": "Open slot · 03",
+    "ru": "Свободное место · 03"
+  },
+  "Eintragskennung": {
+    "en": "Record identifier",
+    "ru": "Код записи"
   }
 });

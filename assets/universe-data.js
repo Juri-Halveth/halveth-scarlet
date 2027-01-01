@@ -118,7 +118,8 @@ window.HalvethUniverse = {
         "role": "Preserves accessible presentation, continuity across tasks, alternative reading directions, and distinct references in time.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Resume work"
       }
     },
     {
@@ -200,7 +201,8 @@ window.HalvethUniverse = {
         "role": "Preserves the explicitly named local perspective LOCALRULE as an equal branch whose definition remains open.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Local rules"
       }
     },
     {
@@ -253,7 +255,8 @@ window.HalvethUniverse = {
         "role": "Preserves human intent, focus, the key questions, and the origin of the current inquiry.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Research question"
       }
     },
     {
@@ -310,7 +313,8 @@ window.HalvethUniverse = {
         "role": "Observes the act of observing and compares the source, its presentation, the earlier trace, and the changed state.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Source comparison"
       }
     },
     {
@@ -336,7 +340,8 @@ window.HalvethUniverse = {
         "role": "Translates ideas into plain language, technical functions, a defined measurement space, a comparison state, and inputs and outputs.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Plain language"
       }
     },
     {
@@ -362,7 +367,8 @@ window.HalvethUniverse = {
         "role": "Translates tools into capabilities and large systems into small local building blocks that can scale later.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Tools"
       }
     },
     {
@@ -396,7 +402,8 @@ window.HalvethUniverse = {
         "role": "Looks for a spark, an early signal, a transition, spontaneous activation, and small changes that produce a large leap.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Early signals"
       }
     },
     {
@@ -426,7 +433,8 @@ window.HalvethUniverse = {
         "role": "Looks for relationships, a sense of togetherness, growth, mutual perspectives, and blurred boundaries between things.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Relationships"
       }
     },
     {
@@ -456,7 +464,8 @@ window.HalvethUniverse = {
         "role": "Tracks time, phases, T0, snapshots, sequence, simultaneity, time differences, and return points.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Timeline"
       }
     },
     {
@@ -486,7 +495,8 @@ window.HalvethUniverse = {
         "role": "Looks for geometry, fabric, recursive structures, maps, models, and nested spaces.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Geometry"
       }
     },
     {
@@ -516,7 +526,8 @@ window.HalvethUniverse = {
         "role": "Follows flow, language, translation, provenance in motion, memory, and changes in the medium that carries them.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Transfer"
       }
     },
     {
@@ -546,7 +557,8 @@ window.HalvethUniverse = {
         "role": "Looks for grounding, balance, invariance, stability, a sound basis for comparison, and an adaptable foundation.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Stability"
       }
     },
     {
@@ -576,7 +588,8 @@ window.HalvethUniverse = {
         "role": "Looks for gaps, silence, what remains, missing offsets, weak signals, and what has not yet been seen.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Missing information"
       }
     },
     {
@@ -606,7 +619,8 @@ window.HalvethUniverse = {
         "role": "Looks for edges, landscapes, places, frames, cavities, and the space between things that makes holding possible.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Context"
       }
     },
     {
@@ -632,7 +646,8 @@ window.HalvethUniverse = {
         "role": "Keeps open a perspective on transformation, backlighting, depth, mirrors, energy, identity, and research.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Transformation"
       }
     },
     {
@@ -658,7 +673,8 @@ window.HalvethUniverse = {
         "role": "Keeps a perspective candidate that was named once but is not yet sufficiently defined in the shared register.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Open role"
       }
     },
     {
@@ -684,7 +700,8 @@ window.HalvethUniverse = {
         "role": "Preserves the perspective on calm marked within the image as a candidate grounded in that source.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Viewpoint"
       }
     },
     {
@@ -710,7 +727,8 @@ window.HalvethUniverse = {
         "role": "Preserves the network node visible within the image, whose role remains open.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Network"
       }
     },
     {
@@ -736,7 +754,8 @@ window.HalvethUniverse = {
         "role": "Preserves the perspective candidate depicted within the image as a fictional conversation partner.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Outside view"
       }
     },
     {
@@ -762,7 +781,8 @@ window.HalvethUniverse = {
         "role": "Preserves the fictional world and source of technology depicted within the image as a speculative research perspective.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Fiction"
       }
     },
     {
@@ -814,7 +834,8 @@ window.HalvethUniverse = {
         "role": "A voice from the project's history within the shared swarm. Its precise function remains open to development grounded in its sources.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Archive · 01"
       }
     },
     {
@@ -840,7 +861,8 @@ window.HalvethUniverse = {
         "role": "A voice from the project's history within the shared swarm. Its precise function remains open to development grounded in its sources.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Archive · 02"
       }
     },
     {
@@ -866,7 +888,8 @@ window.HalvethUniverse = {
         "role": "A voice from the project's history within the shared swarm. Its precise function remains open to development grounded in its sources.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Archive · 03"
       }
     },
     {
@@ -892,7 +915,8 @@ window.HalvethUniverse = {
         "role": "A voice from the project's history within the shared swarm. Its precise function remains open to development grounded in its sources.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Archive · 04"
       }
     },
     {
@@ -918,7 +942,8 @@ window.HalvethUniverse = {
         "role": "A voice from the project's history within the shared swarm. Its precise function remains open to development grounded in its sources.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Archive · 05"
       }
     },
     {
@@ -944,7 +969,8 @@ window.HalvethUniverse = {
         "role": "A voice from the project's history within the shared swarm. Its precise function remains open to development grounded in its sources.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Archive · 06"
       }
     },
     {
@@ -970,7 +996,8 @@ window.HalvethUniverse = {
         "role": "A voice from the project's history within the shared swarm. Its precise function remains open to development grounded in its sources.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Archive · 07"
       }
     },
     {
@@ -996,7 +1023,8 @@ window.HalvethUniverse = {
         "role": "Preserves the perspective marked within the image for voice, paths, and possibilities.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Image perspective"
       }
     },
     {
@@ -1022,7 +1050,8 @@ window.HalvethUniverse = {
         "role": "A voice from the project's history within the shared swarm. Its precise function remains open to development grounded in its sources.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Archive · 08"
       }
     },
     {
@@ -1053,7 +1082,8 @@ window.HalvethUniverse = {
         "role": "Origin, human intent, and the decision about what is published.",
         "kind": "PUBLIC PROJECT ROLE",
         "note": "",
-        "sourceLabel": "Public HALVETH garden: GOALVIEW; FOCUSVIEW remains visible as a historical register label. Linked project archive observed private on 28 October 2026; the public garden view remains available."
+        "sourceLabel": "Public HALVETH garden: GOALVIEW; FOCUSVIEW remains visible as a historical register label. Linked project archive observed private on 28 October 2026; the public garden view remains available.",
+        "label": "Goal setting"
       }
     },
     {
@@ -1079,7 +1109,8 @@ window.HalvethUniverse = {
         "role": "Records tasks, observations and cross-checks in separate fields.",
         "kind": "FUNCTION",
         "sourceLabel": "HALVETH · Function directory",
-        "note": "Open questions must remain available after a restart. Identify which observation is still missing."
+        "note": "Open questions must remain available after a restart. Identify which observation is still missing.",
+        "label": "Work log"
       }
     },
     {
@@ -1105,7 +1136,8 @@ window.HalvethUniverse = {
         "role": "A place in the garden. Its specific role is still open.",
         "kind": "NEWLY NAMED PROJECT PERSPECTIVE",
         "note": "This display name was requested for the interface. It does not identify a private individual. RESERVE01 and RELATIONVIEW are separate entries.",
-        "sourceLabel": "HALVETH · editorial definition dated 12.09.2026."
+        "sourceLabel": "HALVETH · editorial definition dated 12.09.2026.",
+        "label": "Open slot · 01"
       }
     },
     {
@@ -1131,7 +1163,8 @@ window.HalvethUniverse = {
         "role": "A place in the garden. Its specific role is still open.",
         "kind": "NEWLY NAMED PROJECT PERSPECTIVE",
         "note": "This display name was requested for the interface. It does not identify a private individual. RESERVE01 and RELATIONVIEW are separate entries.",
-        "sourceLabel": "HALVETH · editorial definition dated 12.09.2026."
+        "sourceLabel": "HALVETH · editorial definition dated 12.09.2026.",
+        "label": "Open slot · 02"
       }
     },
     {
@@ -1157,7 +1190,8 @@ window.HalvethUniverse = {
         "role": "A place in the garden. Its specific role is still open.",
         "kind": "NEWLY NAMED PROJECT PERSPECTIVE",
         "note": "This display name was requested for the interface. It does not identify a private individual. RESERVE01 and RELATIONVIEW are separate entries.",
-        "sourceLabel": "HALVETH · editorial definition dated 12.09.2026."
+        "sourceLabel": "HALVETH · editorial definition dated 12.09.2026.",
+        "label": "Open slot · 03"
       }
     },
     {
@@ -1628,7 +1662,8 @@ window.HalvethUniverse = {
         "role": "Distinguishes records with identical contents.",
         "kind": "FUNCTION",
         "sourceLabel": "HALVETH · Function directory",
-        "note": "Two observations may have the same value. An identifier points to the individual record."
+        "note": "Two observations may have the same value. An identifier points to the individual record.",
+        "label": "Record identifier"
       }
     },
     {

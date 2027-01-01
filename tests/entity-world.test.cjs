@@ -359,7 +359,8 @@ async function controllerRegression() {
     const controller = new vm.SourceTextModule(read('assets/entity-world.mjs'), { context: sandbox });
     const signatures = new vm.SyntheticModule(['bindSignatureUI'],function(){this.setExport('bindSignatureUI',()=>({select(){},refresh(){},current(){return {};},all(){return [];}}));},{context:sandbox});
     const audio = new vm.SyntheticModule(['createWaveAudio'],function(){this.setExport('createWaveAudio',()=>{assert.fail('Audio must wait for a gesture');});},{context:sandbox});
-    const dependencies = { './entity-vendor/runtime.mjs': runtime, './entity-world-scene.mjs': scene, './entity-world-model.mjs': model, './entity-signature-ui.mjs':signatures, './entity-wave-audio.mjs':audio };
+    const previousIds = new vm.SourceTextModule(read('assets/previous-ids.mjs'), { context: sandbox });
+    const dependencies = { './previous-ids.mjs': previousIds, './entity-vendor/runtime.mjs': runtime, './entity-world-scene.mjs': scene, './entity-world-model.mjs': model, './entity-signature-ui.mjs':signatures, './entity-wave-audio.mjs':audio };
     await controller.link(specifier => { assert.ok(dependencies[specifier], specifier); return dependencies[specifier]; });
     await controller.evaluate();
     return { nodes, storage, writes, networkCalls, events, sandbox, layout };
@@ -398,8 +399,8 @@ async function controllerRegression() {
   for (const entity of registry.entities) {
     run.sandbox.location.hash = `#${entity.id}`;
     run.events.hashchange();
-    assert.equal(run.nodes.get('entity-name').textContent, entity.label);
-    assert.equal(run.nodes.get('mobile-selection-name').textContent, entity.label);
+    assert.equal(run.nodes.get('entity-name').textContent, entity.en.label || entity.label);
+    assert.equal(run.nodes.get('mobile-selection-name').textContent, entity.en.label || entity.label);
     assert.equal(run.nodes.get('entity-role').textContent, entity.en.role);
     assert.equal(run.nodes.get('entity-source').textContent, entity.en.sourceLabel);
     assert.equal(run.nodes.get('entity-note').textContent, entity.en.note);

@@ -5,7 +5,10 @@ import { bindSignatureUI } from './entity-signature-ui.mjs';
 import { createWaveAudio } from './entity-wave-audio.mjs';
 
 const $ = id => document.getElementById(id);
-const entities = orderedEntities(window.HalvethUniverse.entities);
+const entities = orderedEntities(window.HalvethUniverse.entities).map(item => ({
+  ...item,
+  get label() { return lang() === 'en' ? (item.en?.label || item.label) : item.label; }
+}));
 const ids = new Set(entities.map(e => e.id));
 const lang = () => window.HalvethLanguage?.get() || 'de';
 const t = (de, en) => lang() === 'en' ? en : de;

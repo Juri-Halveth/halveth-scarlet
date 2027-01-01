@@ -16,7 +16,10 @@ const langParam=new URLSearchParams(location.search).get('lang');
 let lang=['de','en'].includes(langParam)?langParam:(safeStorage.get('ashbound-language')|| (navigator.language.startsWith('de')?'de':'en'));
 if(!COPY[lang])lang='de';
 const t=key=>COPY[lang][key];
-const entities=window.HalvethUniverse.entities;
+const entities=window.HalvethUniverse.entities.map(item=>({
+  ...item,
+  get label(){return lang==='en'?(item.en?.label||item.label):item.label;}
+}));
 const ids=new Set(entities.map(e=>e.id));
 const initial=()=>({schema:'halveth.ashbound.save.v1',version:VERSION,choices:[],region:'haven',party:['scarlet','lucinet','handoff'],books:[],quest:createQuest(),expedition:visitRegion(createExpedition(),'haven')});
 let state=initial(), compiled, current, world, activeTab='world', activeBook=null, mode='pause', audio=null, sound=false;

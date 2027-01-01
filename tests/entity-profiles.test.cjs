@@ -24,7 +24,11 @@ test('all entities have a distinct static bilingual profile, editable dossier an
     assert.ok(html.includes(`<nav class="profile-bottom"><a href="../#${entity.id}">`), entity.id);
     const dossier = read(`docs/entities/${entity.id}.md`);
     assert.ok(html.includes(`data-entity-id="${entity.id}"`));
-    assert.ok(decode(html).includes(`<h1>${entity.label}</h1>`));
+    const heading = decode(html).match(/<h1>(.*?)<\/h1>/)[1];
+    if (entity.en.label && entity.en.label !== entity.label) {
+      assert.equal(heading, '<span data-lang="de">'+entity.label+'</span><span data-lang="en">'+entity.en.label+'</span>');
+      assert.equal(JSON.parse(read('languages/catalog.json')).strings[entity.label].en, entity.en.label);
+    } else assert.equal(heading, entity.label);
     assert.match(html, /<div data-lang="de" lang="de">/);
     assert.match(html, /<div data-lang="en" lang="en">/);
     assert.ok(decode(html).includes(entity.role));
