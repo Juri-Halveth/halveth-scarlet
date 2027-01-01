@@ -65,3 +65,12 @@ test('WORKLOG name field keeps ten readable signals and an open non-ranking micr
   assert.equal(field.microNames.filter(id=>/^[A-Z]+-[0-9]{2}$/.test(id)).length,100);
   for(const language of ['de','en'])for(const key of ['eyebrow','title','description','doorLabel','microLabel','listLabel','sourceNote'])assert(field[language][key].length,language+'.'+key);
 });
+
+test('work log switches headings, descriptions and navigation together',()=>{
+  const text=fs.readFileSync(path.join(__dirname,'../forschung/figuren-und-perspektiven/index.html'),'utf8');
+  const section=text.match(/<section id="worklog">([\s\S]+?)<\/section>/)[1];
+  for(const lang of ['de','en']){
+    assert.equal(section.split('data-lang="'+lang+'" lang="'+lang+'"').length-1,3);
+  }
+  assert.doesNotMatch(section,/<(?:span|p) lang=/);
+});
