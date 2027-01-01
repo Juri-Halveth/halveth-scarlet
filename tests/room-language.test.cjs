@@ -50,7 +50,7 @@ function setup({initial='de',inPlace=true,clipboard,fetcher}={}){
   window.history={state:{keep:true},replaceState(state,unused,url){replaced.push({state,url});window.location.href=url;}};
   const context={window,document,URL,NodeFilter:{SHOW_TEXT:4},CustomEvent:class{constructor(type,options){this.type=type;this.detail=options.detail;}},
     localStorage:{getItem:()=>null,setItem:(key,value)=>writes.push([key,value])},navigator:{language:'de-DE',clipboard:{writeText:clipboard??(async()=>{})}},
-    FormData:class{*[Symbol.iterator](){yield*Object.entries({role:'human',entity:'RACHEL',source:'',intent:'Hallo, this stays literal.',thanks:'Danke'});}},
+    FormData:class{*[Symbol.iterator](){yield*Object.entries({role:'human',entity:'HANDOFF',source:'',intent:'Hallo, this stays literal.',thanks:'Danke'});}},
     TextEncoder,Intl,Date,AbortController,setTimeout,clearTimeout,
     crypto:{subtle:{digest(...args){calls.digest++;return crypto.webcrypto.subtle.digest(...args);}}},
     async fetch(...args){calls.fetch++;return fetcher?fetcher(...args):{ok:true,json:async()=>[{id:123,body:'Danke',user:{login:'visitor'},created_at:'2026-09-12T14:00:00Z',updated_at:'2026-09-12T14:01:00Z',html_url:core.issueUrl+'#issuecomment-123'}]};}};

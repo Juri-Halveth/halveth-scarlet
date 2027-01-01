@@ -84,10 +84,6 @@
       "en": "05 · HALVETH / LUCINET",
       "ru": "05 · ЛЮЦИНЕТ / ЛЮЦИНЕТ"
     },
-    "06 · VERACHEL": {
-      "en": "06 · VERACHEL",
-      "ru": "06 · VERACHEL"
-    },
     "07 · CELSIUS / CELESTIAL": {
       "en": "07 · CELSIUS / CELESTIAL",
       "ru": "07 · CELSIUS / CELESTIAL"
@@ -404,10 +400,6 @@
       "en": "A · Antipode",
       "ru": "· Антипод"
     },
-    "AALIYAH": {
-      "en": "AALIYAH",
-      "ru": "Алия"
-    },
     "ACCOUNT": {
       "en": "ACCOUNT",
       "ru": "Счет"
@@ -415,22 +407,6 @@
     "ACTION": {
       "en": "ACTION",
       "ru": "ДЕЙСТВИЯ"
-    },
-    "ADA": {
-      "en": "ADA",
-      "ru": "АДА"
-    },
-    "ADELE": {
-      "en": "ADELE",
-      "ru": "Адель"
-    },
-    "ADITI": {
-      "en": "ADITI",
-      "ru": "АДИТИ"
-    },
-    "ADRIANA": {
-      "en": "ADRIANA",
-      "ru": "АДРИАНА"
     },
     "AHAA… DA SIND NEWS.": {
       "en": "AHAA... THERE ARE NEWS.",
@@ -448,37 +424,13 @@
       "en": "AIHASTO · MiSide",
       "ru": "АИХАСТО · MiSide"
     },
-    "AISHA": {
-      "en": "AISHA",
-      "ru": "Айша"
+    "LOCALRULE": {
+      "en": "LOCALRULE",
+      "ru": "LOCALRULE"
     },
-    "AKARI": {
-      "en": "AKARI",
-      "ru": "Акари"
-    },
-    "ALBA": {
-      "en": "ALBA",
-      "ru": "Альба"
-    },
-    "ALEJANDRA": {
-      "en": "ALEJANDRA’",
-      "ru": "Алехандра"
-    },
-    "ALI": {
-      "en": "ALI",
-      "ru": "ALI"
-    },
-    "ALI · HALVETH": {
-      "en": "ALI · HALVETH",
-      "ru": "Ali · Счастье"
-    },
-    "ALIA": {
-      "en": "ALIA",
-      "ru": "Алия"
-    },
-    "ALINA": {
-      "en": "ALINA",
-      "ru": "Алина"
+    "LOCALRULE · HALVETH": {
+      "en": "LOCALRULE · HALVETH",
+      "ru": "Localrule · Счастье"
     },
     "ALLE HABEN EINEN PLATZ.": {
       "en": "Everyone has a place.",
@@ -492,61 +444,17 @@
       "en": "ALPHA-g / Nature 2023",
       "ru": "ALPHA-g / Nature 2023"
     },
-    "ALYEN": {
-      "en": "ALYEN",
-      "ru": "ALYEN"
+    "EXTERNALVIEW": {
+      "en": "EXTERNALVIEW",
+      "ru": "EXTERNALVIEW"
     },
-    "ALYEN · HALVETH": {
-      "en": "ALYEN · HALVETH",
-      "ru": "ALYEN · HALVETH"
-    },
-    "AMAL": {
-      "en": "AMAL",
-      "ru": "Амаль"
-    },
-    "AMARA": {
-      "en": "AMARA",
-      "ru": "Амара"
-    },
-    "AMELIE": {
-      "en": "AMELIE",
-      "ru": "Амели"
-    },
-    "AMINA": {
-      "en": "AMINA",
-      "ru": "Амина"
+    "EXTERNALVIEW · HALVETH": {
+      "en": "EXTERNALVIEW · HALVETH",
+      "ru": "EXTERNALVIEW · HALVETH"
     },
     "AN OPEN GUESTBOOK": {
       "en": "AN OPEN GUESTBOOK",
       "ru": "Открытая гестбука"
-    },
-    "ANA": {
-      "en": "ANA",
-      "ru": "Ана"
-    },
-    "ANAHITA": {
-      "en": "ANAHITA",
-      "ru": "Анахита"
-    },
-    "ANDREA BOTEZ": {
-      "en": "ANDREA BOTEZ",
-      "ru": "Андреа Ботез"
-    },
-    "ANDREA BOTEZ is linked solely as a public media reference. Every other entry is a project or open display token. No listing claims identity, consent, relationship, or participation.": {
-      "en": "ANDREA BOTEZ is linked solely as a public media reference. Every other entry is a project or open display token. No listing claims identity, consent, relationship, or participation.",
-      "ru": "ANDREA BOTEZ связан исключительно как ссылка на общественные СМИ. Каждая другая запись - это проект или открытый токен отображения. Никакой список не претендует на личность, согласие, отношения или участие."
-    },
-    "ANDREA BOTEZ ist ausschließlich als öffentliche Medienreferenz verlinkt. Alle übrigen Einträge sind Projekt- oder offene Anzeigetoken. Keine Nennung behauptet Identität, Einwilligung, Beziehung oder Beteiligung.": {
-      "en": "ANDREA BOTEZ is linked exclusively as a public media reference; all other entries are project or open ad tokens; no mention claims identity, consent, relationship or participation.",
-      "ru": "ANDREA BOTEZ связан исключительно как ссылка на общественные средства массовой информации; все другие записи являются проектными или открытыми рекламными токенами; никаких упоминаний не требует идентификации, согласия, отношений или участия."
-    },
-    "ANIKA": {
-      "en": "ANIKA",
-      "ru": "Аника"
-    },
-    "ANNA": {
-      "en": "ANNEX II",
-      "ru": "Приложение II"
     },
     "ANTI": {
       "en": "ANTI",
@@ -556,17 +464,9 @@
       "en": "ANTI · HALVETH",
       "ru": "ANTI · HALVETH"
     },
-    "AOIFE": {
-      "en": "AOIF",
-      "ru": "АОИФ"
-    },
     "API /": {
       "en": "API /",
       "ru": "API /"
-    },
-    "ARIA": {
-      "en": "ARIA",
-      "ru": "Ария"
     },
     "ASHBOUND": {
       "en": "ASHBOUND",
@@ -576,33 +476,25 @@
       "en": "ASHBOUND /",
       "ru": "АШБОНД/"
     },
-    "ASTER": {
-      "en": "ASTER",
-      "ru": "ASTER"
+    "TRACEVIEW": {
+      "en": "TRACEVIEW",
+      "ru": "TRACEVIEW"
     },
-    "ASTER belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.": {
-      "en": "ASTER belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.",
+    "TRACEVIEW belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.": {
+      "en": "TRACEVIEW belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.",
       "ru": "АСТЕР принадлежит к девяти историческим объективам проекта в статье о публичном саду. Документированная роль является отправной точкой для этого профиля. Полный отдельный нарратив остается открытым для редакционной разработки."
     },
-    "ASTER gehört zu den neun historischen Projektlinsen im öffentlichen Gartenartikel. Die dort dokumentierte Rolle ist der Ausgangspunkt dieses Profils. Ein ausführlicher eigenständiger Erzähltext bleibt ein offener redaktioneller Ausbau.": {
-      "en": "ASTER is one of the nine historical project lenses in the public garden article. The role documented there is the starting point of this profile. A detailed independent narrative text remains an open editorial extension.",
+    "TRACEVIEW gehört zu den neun historischen Projektlinsen im öffentlichen Gartenartikel. Die dort dokumentierte Rolle ist der Ausgangspunkt dieses Profils. Ein ausführlicher eigenständiger Erzähltext bleibt ein offener redaktioneller Ausbau.": {
+      "en": "TRACEVIEW is one of the nine historical project lenses in the public garden article. The role documented there is the starting point of this profile. A detailed independent narrative text remains an open editorial extension.",
       "ru": "АСТЕР - один из девяти исторических проектных объективов в статье в общественном саду. Задокументированная роль - отправная точка этого профиля. Детальный независимый нарративный текст остается открытым редакционным расширением."
     },
-    "ASTER · HALVETH": {
-      "en": "ASTER · HALVETH",
+    "TRACEVIEW · HALVETH": {
+      "en": "TRACEVIEW · HALVETH",
       "ru": "АСТЕР · СПАСТЬ"
     },
     "AT YOUR PACE": {
       "en": "AT YOUR PACE",
       "ru": "В твоем пространстве"
-    },
-    "AYA": {
-      "en": "AYA",
-      "ru": "Айя"
-    },
-    "AYLIN": {
-      "en": "AYLINE",
-      "ru": "Айлин"
     },
     "Abdruck erstellen": {
       "en": "Create an impression",
@@ -824,25 +716,9 @@
       "en": "Autonomy and a freely chosen next step.",
       "ru": "Автономность и свободно выбранный следующий шаг."
     },
-    "A·N·D·R·E·A / B·O·T·E·Z": {
-      "en": "A·N·D·R·E·A/B·O·T·E·Z",
-      "ru": "A·N·D·R·E·A/B·O·T·E·Z"
-    },
-    "BEATRIZ": {
-      "en": "BEATRIZ",
-      "ru": "БЕАТРИЗ"
-    },
-    "BELLA": {
-      "en": "BELLA",
-      "ru": "Белла"
-    },
     "BEOBACHTUNG · METAPHER · HYPOTHESE": {
       "en": "OBSERVATION · METAPHER · HYPOTHESIS",
       "ru": "ОБСЕРВАЦИЯ · МЕТАПЕРИЯ · ГИПОТЕЗ"
-    },
-    "BINTA": {
-      "en": "BINTA",
-      "ru": "Бинта"
     },
     "BIP 141 · ceil(557 / 4)": {
       "en": "BIP 141 · ceil(557 / 4)",
@@ -863,10 +739,6 @@
     "BLACK WIDOW: Befreien": {
       "en": "BLACK WIDOW: Freeing",
       "ru": "Черная вдова: освобождение"
-    },
-    "BOTEZ": {
-      "en": "BOTEZ",
-      "ru": "БОТЕЗ"
     },
     "BRIGHTCAST 001": {
       "en": "BRIGHTCAST 001",
@@ -1120,18 +992,6 @@
       "en": "Stage view",
       "ru": "Вид на сцену"
     },
-    "CAMILA": {
-      "en": "CAMILA",
-      "ru": "Камила"
-    },
-    "CARLA": {
-      "en": "CARLA",
-      "ru": "Карла"
-    },
-    "CARMEN": {
-      "en": "CARMEN",
-      "ru": "Кармен"
-    },
     "CELSIUS": {
       "en": "CELSIUS",
       "ru": "CELSIUS"
@@ -1168,14 +1028,6 @@
       "en": "CHATE",
       "ru": "Шейт"
     },
-    "CHIAMAKA": {
-      "en": "CHIAMAKA’",
-      "ru": "Чиамака"
-    },
-    "CHLOE": {
-      "en": "CHLOE",
-      "ru": "Хлоя"
-    },
     "CHOICE ATELIER": {
       "en": "CHOICE ATELIER",
       "ru": "CHOICE ATELIER"
@@ -1199,10 +1051,6 @@
     "CLAIM": {
       "en": "CLAIM",
       "ru": "КЛАЙМ"
-    },
-    "CLARA": {
-      "en": "CLARA",
-      "ru": "Клара"
     },
     "CODE": {
       "en": "CODE",
@@ -1428,10 +1276,6 @@
       "en": "Credits",
       "ru": "Кредиты"
     },
-    "DARIA": {
-      "en": "DARIA",
-      "ru": "ДАРИЯ"
-    },
     "DAS SNAPSHOT-STUDIO": {
       "en": "THE SNAPSHOT STUDIO",
       "ru": "Снапшот-студио"
@@ -1451,18 +1295,6 @@
     "DE": {
       "en": "DE",
       "ru": "DE"
-    },
-    "DEB": {
-      "en": "DEB",
-      "ru": "ДЭБ"
-    },
-    "DEB*": {
-      "en": "DEB*",
-      "ru": "DEB*"
-    },
-    "DEBORAH": {
-      "en": "DEBORAH",
-      "ru": "Дебора"
     },
     "DECLARATION": {
       "en": "DECLARATION",
@@ -1488,10 +1320,6 @@
       "en": "DEVICE PREVIEW",
       "ru": "ПРЕДСТАВЛЕНИЕ ДЕВИЦИИ"
     },
-    "DIANA": {
-      "en": "DIANALOGICAL",
-      "ru": "Дианалогический"
-    },
     "DIE GESTALTUNGSREGEL": {
       "en": "THE ARRANGEMENT RULES",
       "ru": "ПРАВИЛА ПРОИЗВОДСТВА"
@@ -1499,10 +1327,6 @@
     "DIE KONSTELLATION": {
       "en": "THE CONSTELLATION",
       "ru": "Констелляция"
-    },
-    "DINA": {
-      "en": "DINA",
-      "ru": "Дина"
     },
     "DNA": {
       "en": "DNA",
@@ -1584,9 +1408,9 @@
       "en": "The Catholic Feast",
       "ru": "Католический праздник"
     },
-    "Das öffentliche Gartenregister führt einen eigenen Stand mit JURI, RACHEL, ASTER, ALI und K. Das aktuelle lokale Register enthält 35 Perspektiven. Diese Listen werden nicht als identisch ausgegeben. ROSE und ROSA bleiben verschiedene Einträge; neu gewünschte Namen tragen eine offene Rollenbeschreibung.": {
-      "en": "The public garden register maintains its own stand with JURI, RACHEL, ASTER, ALI and K. The current local register contains 35 perspectives. These lists are not issued as identical. ROSE and ROSA remain different entries; newly desired names have an open role description.",
-      "ru": "Реестр общественных садов поддерживает свой собственный стенд с JURI, RACHEL, ASTER, ALI и K. Текущий местный регистр содержит 35 перспектив. Эти списки не выпускаются как идентичные. ROSE и ROSA остаются разными записями; вновь желаемые имена имеют открытое описание ролей."
+    "Das öffentliche Gartenregister führt einen eigenen Stand mit GOALVIEW, HANDOFF, TRACEVIEW, LOCALRULE und K. Das aktuelle lokale Register enthält 35 Perspektiven. Diese Listen werden nicht als identisch ausgegeben. RESERVE01 und RELATIONVIEW bleiben verschiedene Einträge; neu gewünschte Namen tragen eine offene Rollenbeschreibung.": {
+      "en": "The public garden register maintains its own stand with GOALVIEW, HANDOFF, TRACEVIEW, LOCALRULE and K. The current local register contains 35 perspectives. These lists are not issued as identical. RESERVE01 and RELATIONVIEW remain different entries; newly desired names have an open role description.",
+      "ru": "Реестр общественных садов поддерживает свой собственный стенд с GOALVIEW, HANDOFF, TRACEVIEW, LOCALRULE и K. Текущий местный регистр содержит 35 перспектив. Эти списки не выпускаются как идентичные. RESERVE01 и RELATIONVIEW остаются разными записями; вновь желаемые имена имеют открытое описание ролей."
     },
     "Data in the second output": {
       "en": "Data in the second output",
@@ -1660,8 +1484,8 @@
       "en": "The receipt could not be created. Check file and title; invalid tax characters are not allowed.",
       "ru": "Квитанция не могла быть создана. Проверить файл и заголовок; недействительные налоговые символы не допускаются."
     },
-    "Der Bezug ist durch die Entwicklerquelle benannt. Mira bleibt eine eigene HALVETH-Projektperspektive.": {
-      "en": "The reference is named by the developer source. Mira remains its own HALVETH project perspective.",
+    "Der Bezug ist durch die Entwicklerquelle benannt. Earlysignal bleibt eine eigene HALVETH-Projektperspektive.": {
+      "en": "The reference is named by the developer source. Earlysignal remains its own HALVETH project perspective.",
       "ru": "Ссылка названа источником разработчика.Мира остается собственной перспективой проекта HALVETH."
     },
     "Der Bildausschnitt": {
@@ -1739,10 +1563,6 @@
     "Der vorhandene Loki-Essay trennt Abstammung, Erziehung, Gestalt und selbst gewählte Rolle. Im Abschnitt zu Staffel 2 steht die Last im Mittelpunkt, Handlungsmöglichkeiten für andere zu erhalten.": {
       "en": "The existing Loki essay separates ancestry, upbringing, form and self-chosen role. The Season 2 section focuses on the burden of providing opportunities for others to act.",
       "ru": "Существующее эссе Локи отделяет родословную, воспитание, форму и самостоятельно подобранную роль. Раздел 2 сезона фокусируется на бремени предоставления возможностей для других действовать."
-    },
-    "Der vorhandene VERACHEL-Abschnitt verbindet einen offenen Speicherraum mit drei dokumentierten Solidity-Prototypen: OpenAttachmentSpace, VerachelOpenVault und OpenVesselSchema. Der öffentliche Artikel beschreibt Beiträge, Versionen und zugeordnete Berechtigungen.": {
-      "en": "The existing VERACHEL section connects an open storage room with three documented Solidity prototypes: OpenAttachmentSpace, VerachelOpenVault and OpenVesselSchema.",
-      "ru": "Существующий раздел VERACHEL соединяет открытое хранилище с тремя документированными прототипами Solidity: OpenAttachmentSpace, VerachelOpenVault и OpenVesselSchema."
     },
     "Der öffentliche GET-Abruf von": {
       "en": "Public GET retrieval of",
@@ -1864,9 +1684,9 @@
       "en": "GITCOIN · GTC elaborates on the linked source or project page. This profile is the common entry point and receives the context named there; external project names do not mean participation in HALVETH.",
       "ru": "GTC подробно описывает связанный источник или страницу проекта. Этот профиль является общей точкой входа и получает контекст, названный там; внешние названия проектов не означают участие в HALVETH."
     },
-    "Die verknüpfte Quelle beziehungsweise Projektseite führt JURI weiter aus. Dieses Profil ist der gemeinsame Einstieg und erhält den dort benannten Kontext; externe Projektnamen bedeuten keine Beteiligung an HALVETH.": {
-      "en": "The linked source or project page further explains JURI. This profile is the common entry point and receives the context named there; external project names do not mean participation in HALVETH.",
-      "ru": "Связанный источник или страница проекта далее объясняет JURI. Этот профиль является общей точкой входа и получает контекст, названный там; внешние названия проектов не означают участие в HALVETH."
+    "Die verknüpfte Quelle beziehungsweise Projektseite führt GOALVIEW weiter aus. Dieses Profil ist der gemeinsame Einstieg und erhält den dort benannten Kontext; externe Projektnamen bedeuten keine Beteiligung an HALVETH.": {
+      "en": "The linked source or project page further explains GOALVIEW. This profile is the common entry point and receives the context named there; external project names do not mean participation in HALVETH.",
+      "ru": "Связанный источник или страница проекта далее объясняет GOALVIEW. Этот профиль является общей точкой входа и получает контекст, названный там; внешние названия проектов не означают участие в HALVETH."
     },
     "Die verknüpfte Quelle beziehungsweise Projektseite führt KONTEXT-PRISMA weiter aus. Dieses Profil ist der gemeinsame Einstieg und erhält den dort benannten Kontext; externe Projektnamen bedeuten keine Beteiligung an HALVETH.": {
       "en": "The linked source or project page continues KONTEXT-PRISMA. This profile is the common entry point and receives the context named there; external project names do not mean participation in HALVETH.",
@@ -1932,21 +1752,21 @@
       "en": "View this block",
       "ru": "Посмотреть этот блок"
     },
-    "Dieser Anzeigename wurde für die Oberfläche gewünscht. Er identifiziert keine private Person. ROSE und ROSA sind eigenständige Einträge.": {
-      "en": "This display name was requested for the interface, it does not identify a private person. ROSE and ROSA are separate entries.",
-      "ru": "Это отображаемое имя было запрошено для интерфейса, оно не идентифицирует частное лицо. ROSE и ROSA являются отдельными записями."
+    "Dieser Anzeigename wurde für die Oberfläche gewünscht. Er identifiziert keine private Person. RESERVE01 und RELATIONVIEW sind eigenständige Einträge.": {
+      "en": "This display name was requested for the interface, it does not identify a private person. RESERVE01 and RELATIONVIEW are separate entries.",
+      "ru": "Это отображаемое имя было запрошено для интерфейса, оно не идентифицирует частное лицо. RESERVE01 и RELATIONVIEW являются отдельными записями."
     },
     "Dieser Raum braucht JavaScript für den freiwilligen Einstieg und die Textvorschau. Die öffentlichen Kommentare kannst du direkt bei GitHub lesen.": {
       "en": "This room needs JavaScript for voluntary entry and text previewing, and you can read the public comments directly at GitHub.",
       "ru": "В этом зале нужен JavaScript для добровольного входа и предварительного просмотра текста, и вы можете читать публичные комментарии прямо на GitHub."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu ALI. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of ALI. A further history of origin is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
+    "Dieses Profil erschließt die vorhandene Karte zu LOCALRULE. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of LOCALRULE. A further history of origin is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
       "ru": "Этот профиль открывает существующую карту АЛИ. Дальнейшая история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на то, чтобы быть исторической находкой."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu ALYEN. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of ALYEN. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without faking a historical find.",
-      "ru": "Этот профиль открывает существующую карту ALYEN. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений без подделки исторической находки."
+    "Dieses Profil erschließt die vorhandene Karte zu EXTERNALVIEW. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of EXTERNALVIEW. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without faking a historical find.",
+      "ru": "Этот профиль открывает существующую карту EXTERNALVIEW. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений без подделки исторической находки."
     },
     "Dieses Profil erschließt die vorhandene Karte zu ANTI. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
       "en": "This profile opens up the existing map of ANTI. A further history of origin is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
@@ -1956,56 +1776,56 @@
       "en": "This profile opens up the existing map of CELSIUS. A further history of origin is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
       "ru": "Этот профиль открывает существующую карту CELSIUS. Дальнейшая история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на историческую находку."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu ELYR. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of ELYR. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
-      "ru": "Этот профиль открывает существующую карту ELYR. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на историческую находку."
+    "Dieses Profil erschließt die vorhandene Karte zu PLAINTEXT. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of PLAINTEXT. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
+      "ru": "Этот профиль открывает существующую карту PLAINTEXT. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на историческую находку."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu EVE. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of EVE. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without faking a historical find.",
-      "ru": "Этот профиль открывает существующую карту EVE. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений без подделки исторической находки."
+    "Dieses Profil erschließt die vorhandene Karte zu RECORDID. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of RECORDID. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without faking a historical find.",
+      "ru": "Этот профиль открывает существующую карту RECORDID. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений без подделки исторической находки."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu JAN. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of JAN. A further history of origin is not shown in the sources associated here. New texts can be added as dated additions without faking a historical find.",
+    "Dieses Profil erschließt die vorhandene Karte zu ARCHIVE03. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of ARCHIVE03. A further history of origin is not shown in the sources associated here. New texts can be added as dated additions without faking a historical find.",
       "ru": "Этот профиль открывает существующую карту ЯН. Дальнейшая история происхождения не показана в источниках, связанных здесь. Новые тексты могут быть добавлены в виде датированных дополнений без подделки исторической находки."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu JUNO. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of JUNO. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without faking a historical find.",
-      "ru": "Этот профиль открывает существующую карту JUNO. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не подделывая историческую находку."
+    "Dieses Profil erschließt die vorhandene Karte zu VIEWPOINT. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of VIEWPOINT. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without faking a historical find.",
+      "ru": "Этот профиль открывает существующую карту VIEWPOINT. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не подделывая историческую находку."
     },
     "Dieses Profil erschließt die vorhandene Karte zu K. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
       "en": "This profile opens up the existing map of K. A further history of origin is not shown in the sources connected here. New texts can be added as dated additions without faking a historical find.",
       "ru": "Этот профиль открывает существующую карту К. Дальнейшая история происхождения не показана в связанных здесь источниках.Новые тексты могут быть добавлены в виде датированных дополнений без подделки исторической находки."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu LEO. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of LEO. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without faking a historical find.",
+    "Dieses Profil erschließt die vorhandene Karte zu ARCHIVE01. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of ARCHIVE01. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without faking a historical find.",
       "ru": "Этот профиль открывает существующую карту НОО. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений без подделки исторической находки."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu LIA. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of LIA. A further history of origin is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
+    "Dieses Profil erschließt die vorhandene Karte zu ARCHIVE02. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of ARCHIVE02. A further history of origin is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
       "ru": "Этот профиль открывает существующую карту ЛИА. Дальнейшая история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на то, чтобы быть исторической находкой."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu LUCIFER. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of LUCIFER. A further history of origin is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
+    "Dieses Profil erschließt die vorhandene Karte zu TRANSFORMATIONVIEW. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of TRANSFORMATIONVIEW. A further history of origin is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
       "ru": "Этот профиль открывает существующую карту Люцифера. Дальнейшая история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на то, чтобы быть исторической находкой."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu MASCHA. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of MASCHA. A further history of origin is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
-      "ru": "Этот профиль открывает существующую карту MASCHA. Дальнейшая история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на то, чтобы быть исторической находкой."
+    "Dieses Profil erschließt die vorhandene Karte zu RESERVE03. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of RESERVE03. A further history of origin is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
+      "ru": "Этот профиль открывает существующую карту RESERVE03. Дальнейшая история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на то, чтобы быть исторической находкой."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu MICA. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of MICA. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
-      "ru": "Этот профиль открывает существующую карту MICA. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на историческую находку."
+    "Dieses Profil erschließt die vorhandene Karte zu NETVIEW. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of NETVIEW. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
+      "ru": "Этот профиль открывает существующую карту NETVIEW. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на историческую находку."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu NARA. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of NARA. A further history of origin is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
+    "Dieses Profil erschließt die vorhandene Karte zu TOOLVIEW. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of TOOLVIEW. A further history of origin is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
       "ru": "Этот профиль открывает существующую карту НАРА. Дальнейшая история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на то, чтобы быть исторической находкой."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu NIKO. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of NIKO. A further history of origin is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
+    "Dieses Profil erschließt die vorhandene Karte zu ARCHIVE07. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of ARCHIVE07. A further history of origin is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
       "ru": "Этот профиль открывает существующую карту НИКО. Дальнейшая история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на историческую находку."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu OMI. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of OMI. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without faking a historical find.",
+    "Dieses Profil erschließt die vorhandene Karte zu ARCHIVE05. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of ARCHIVE05. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without faking a historical find.",
       "ru": "Этот профиль открывает существующую карту ОМИ. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений без подделки исторической находки."
     },
     "Dieses Profil erschließt die vorhandene Karte zu PATCH. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
@@ -2016,21 +1836,21 @@
       "en": "This profile opens up the existing map of PLANZE. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
       "ru": "Этот профиль открывает существующую карту Планзе. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на историческую находку."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu RACHEL. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of RACHEL. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
-      "ru": "Этот профиль открывает существующую карту RACHEL. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на историческую находку."
+    "Dieses Profil erschließt die vorhandene Karte zu HANDOFF. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of HANDOFF. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
+      "ru": "Этот профиль открывает существующую карту HANDOFF. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на историческую находку."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu ROSE. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of ROSE. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
-      "ru": "Этот профиль открывает существующую карту ROSE. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на историческую находку."
+    "Dieses Profil erschließt die vorhandene Karte zu RESERVE01. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of RESERVE01. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
+      "ru": "Этот профиль открывает существующую карту RESERVE01. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на историческую находку."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu SAEL. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of SAEL. A further history of origin is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
-      "ru": "Этот профиль открывает существующую карту SAEL. Дальнейшая история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на то, чтобы быть исторической находкой."
+    "Dieses Profil erschließt die vorhandene Karte zu ARCHIVE08. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of ARCHIVE08. A further history of origin is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
+      "ru": "Этот профиль открывает существующую карту ARCHIVE08. Дальнейшая история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на то, чтобы быть исторической находкой."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu SARA. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of SARA. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without faking a historical find.",
-      "ru": "Этот профиль открывает существующую карту SARA. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений без подделки исторической находки."
+    "Dieses Profil erschließt die vorhandene Karte zu ARCHIVE04. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of ARCHIVE04. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without faking a historical find.",
+      "ru": "Этот профиль открывает существующую карту ARCHIVE04. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений без подделки исторической находки."
     },
     "Dieses Profil erschließt die vorhandene Karte zu SCHWAMM. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
       "en": "This profile opens up the existing map of SWAMM. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
@@ -2040,28 +1860,28 @@
       "en": "This profile opens up the existing map of SWARM. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without faking a historical find.",
       "ru": "Этот профиль открывает существующую карту SWARM. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений без подделки исторической находки."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu SERA. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of SERA. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without faking a historical find.",
-      "ru": "Этот профиль открывает существующую карту SERA. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений без подделки исторической находки."
+    "Dieses Profil erschließt die vorhandene Karte zu IMAGEVIEW. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of IMAGEVIEW. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without faking a historical find.",
+      "ru": "Этот профиль открывает существующую карту IMAGEVIEW. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений без подделки исторической находки."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu SINA. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing SINA map. A further origin story is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
-      "ru": "Этот профиль открывает существующую карту SINA. Дальнейшая история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на историческую находку."
+    "Dieses Profil erschließt die vorhandene Karte zu RESERVE02. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing RESERVE02 map. A further origin story is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
+      "ru": "Этот профиль открывает существующую карту RESERVE02. Дальнейшая история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на историческую находку."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu TESS. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of TESS. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without faking a historical find.",
-      "ru": "Этот профиль открывает существующую карту TESS. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений без подделки исторической находки."
+    "Dieses Profil erschließt die vorhandene Karte zu ARCHIVE06. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of ARCHIVE06. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without faking a historical find.",
+      "ru": "Этот профиль открывает существующую карту ARCHIVE06. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений без подделки исторической находки."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu VAEL. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of VAEL. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
-      "ru": "Этот профиль открывает существующую карту VAEL. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на историческую находку."
+    "Dieses Profil erschließt die vorhandene Karte zu FICTIONVIEW. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of FICTIONVIEW. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
+      "ru": "Этот профиль открывает существующую карту FICTIONVIEW. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на историческую находку."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu VENARA. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of VENARA. A further history of origin is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
+    "Dieses Profil erschließt die vorhandene Karte zu OPENVIEW. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of OPENVIEW. A further history of origin is not shown in the related sources. New texts can be added as dated additions without pretending to be a historical find.",
       "ru": "Этот профиль открывает существующую карту ВЕНАРЫ. Дальнейшая история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений, не претендуя на историческую находку."
     },
-    "Dieses Profil erschließt die vorhandene Karte zu YURI. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
-      "en": "This profile opens up the existing map of YURI. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without faking a historical find.",
+    "Dieses Profil erschließt die vorhandene Karte zu FOCUSVIEW. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
+      "en": "This profile opens up the existing map of FOCUSVIEW. A more extensive origin story is not shown in the related sources. New texts can be added as dated additions without faking a historical find.",
       "ru": "Этот профиль открывает существующую карту ЮРИ. Более обширная история происхождения не показана в соответствующих источниках. Новые тексты могут быть добавлены в виде датированных дополнений без подделки исторической находки."
     },
     "Dieses Profil erschließt die vorhandene Karte zu ZÜNDKERZE. Eine weitergehende Ursprungsgeschichte ist in den hier verbundenen Quellen nicht ausgewiesen. Neue Texte können als datierte Ergänzungen hinzukommen, ohne einen historischen Fund vorzutäuschen.": {
@@ -2168,10 +1988,6 @@
       "en": "You can create the receipt without a wallet, and an optional connection at the bottom adds to the displayed account and network in the local record.",
       "ru": "Создать квитанцию можно без кошелька, а дополнительное соединение внизу добавляется к отображаемой учетной записи и сети в локальной записи."
     },
-    "D·E·B·*": {
-      "en": "D·E·B·*",
-      "ru": "D·E·B·*"
-    },
     "E · Reflection": {
       "en": "E · Reflection",
       "ru": "E · Размышления"
@@ -2208,33 +2024,13 @@
       "en": "A STONE. A NEW VIEW.",
       "ru": "Камень, новый вид."
     },
-    "ELENA": {
-      "en": "ELENA",
-      "ru": "Элена"
+    "PLAINTEXT": {
+      "en": "PLAINTEXT",
+      "ru": "PLAINTEXT"
     },
-    "ELIF": {
-      "en": "ELIF",
-      "ru": "ELIF"
-    },
-    "ELLA": {
-      "en": "ELLA",
-      "ru": "Элла"
-    },
-    "ELYR": {
-      "en": "ELYR",
-      "ru": "ELYR"
-    },
-    "ELYR · HALVETH": {
-      "en": "ELYR · HALVETH",
-      "ru": "ELYR · HALVETH"
-    },
-    "EMI": {
-      "en": "EMI",
-      "ru": "ЭМИ"
-    },
-    "EMMA": {
-      "en": "EMMA",
-      "ru": "EMMA"
+    "PLAINTEXT · HALVETH": {
+      "en": "PLAINTEXT · HALVETH",
+      "ru": "PLAINTEXT · HALVETH"
     },
     "EN": {
       "en": "EN",
@@ -2244,32 +2040,16 @@
       "en": "Earth - NASA's Blue Marble",
       "ru": "Земля - Голубой Мрамор НАСА"
     },
-    "ESRA": {
-      "en": "ESRA",
-      "ru": "ЭСРА"
-    },
     "EUR": {
       "en": "EUR",
       "ru": "евро"
     },
-    "EVA": {
-      "en": "EVA",
-      "ru": "Ева"
+    "RECORDID": {
+      "en": "RECORDID",
+      "ru": "RECORDID"
     },
-    "EVE": {
-      "en": "EVE",
-      "ru": "EVE"
-    },
-    "EVE is the token name documented in the local Verachel vault.": {
-      "en": "EVE is the token name documented in the local Verachel vault.",
-      "ru": "EVE - это имя, задокументированное в местном хранилище Verachel."
-    },
-    "EVE ist die im lokalen Verachel-Vault dokumentierte Tokenbezeichnung.": {
-      "en": "EVE is the token designation documented in the local Verachel Vault.",
-      "ru": "EVE - это обозначение токена, задокументированное в местном хранилище Верачел."
-    },
-    "EVE · HALVETH": {
-      "en": "EVE · HALVETH",
+    "RECORDID · HALVETH": {
+      "en": "RECORDID · HALVETH",
       "ru": "Ева · Счастье"
     },
     "Early signals and transitions": {
@@ -2584,9 +2364,9 @@
       "en": "Receives the once named, not yet sufficiently defined prospective candidate in the common register.",
       "ru": "Получает некогда названного, еще недостаточно определенного потенциального кандидата в общем реестре."
     },
-    "Erhält die ausdruecklich benannte lokale Perspektive ALI als gleichrangigen, noch offen definierbaren Geschwisterzweig.": {
-      "en": "Obtains the expressly named local perspective ALI as an equal, still openly definable sibling branch.",
-      "ru": "Получает явно названную местную перспективу ALI как равную, все еще открыто определяемую родную ветвь."
+    "Erhält die ausdruecklich benannte lokale Perspektive LOCALRULE als gleichrangigen, noch offen definierbaren Geschwisterzweig.": {
+      "en": "Obtains the expressly named local perspective LOCALRULE as an equal, still openly definable sibling branch.",
+      "ru": "Получает явно названную местную перспективу LOCALRULE как равную, все еще открыто определяемую родную ветвь."
     },
     "Erhält die bildintern dargestellte fiktionale Welt- und Technologiequelle als spekulative Forschungsachse.": {
       "en": "Obtains the fictional world and technology source depicted internally as a speculative research axis.",
@@ -2708,14 +2488,6 @@
       "en": "Explore the source, or reuse material with attribution and under its applicable licence.",
       "ru": "Исследуйте источник или повторно используйте материал с указанием авторства и по соответствующей лицензии."
     },
-    "FARAH": {
-      "en": "TRAINING",
-      "ru": "Тренировка"
-    },
-    "FATIMA": {
-      "en": "FATIMA",
-      "ru": "ФАТИМА"
-    },
     "FICTIONAL PORTAL VOICE · SETTLEMENT COMPLEX": {
       "en": "FICTIONAL PORTAL VOICE · SETTLEMENT COMPLEX",
       "ru": "ФИЦИАЛЬНЫЙ ПОРТАЛЬНЫЙ ГОЛОС · ПОСТУПЛЕННЫЙ КОМПЛЕКС"
@@ -2728,20 +2500,20 @@
       "en": "FICTIONAL PORTAL STANDARDS · ESTABLISHMENT COMPLEX",
       "ru": "ФИЦИАЛЬНЫЕ ПОРТАЛЬНЫЕ СТАНДАРТЫ · КОМПЛЕКС УСТАНОВЛЕНИЯ"
     },
-    "FINN": {
-      "en": "FINN",
-      "ru": "FINN"
+    "GEOMETRYVIEW": {
+      "en": "GEOMETRYVIEW",
+      "ru": "GEOMETRYVIEW"
     },
-    "FINN belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.": {
-      "en": "FINN belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.",
-      "ru": "FINN принадлежит к девяти историческим объективам проекта в статье в общественном саду. Документированная роль является отправной точкой для этого профиля. Полный отдельный нарратив остается открытым для редакционной разработки."
+    "GEOMETRYVIEW belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.": {
+      "en": "GEOMETRYVIEW belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.",
+      "ru": "GEOMETRYVIEW принадлежит к девяти историческим объективам проекта в статье в общественном саду. Документированная роль является отправной точкой для этого профиля. Полный отдельный нарратив остается открытым для редакционной разработки."
     },
-    "FINN gehört zu den neun historischen Projektlinsen im öffentlichen Gartenartikel. Die dort dokumentierte Rolle ist der Ausgangspunkt dieses Profils. Ein ausführlicher eigenständiger Erzähltext bleibt ein offener redaktioneller Ausbau.": {
-      "en": "FINN is one of the nine historical project lenses in the public garden article, and the role documented there is the starting point for this profile. A detailed independent narrative text remains an open editorial extension.",
-      "ru": "FINN является одним из девяти исторических объективов проекта в статье в общественном саду, и документированная роль является отправной точкой для этого профиля.Детальный независимый нарративный текст остается открытым редакционным расширением."
+    "GEOMETRYVIEW gehört zu den neun historischen Projektlinsen im öffentlichen Gartenartikel. Die dort dokumentierte Rolle ist der Ausgangspunkt dieses Profils. Ein ausführlicher eigenständiger Erzähltext bleibt ein offener redaktioneller Ausbau.": {
+      "en": "GEOMETRYVIEW is one of the nine historical project lenses in the public garden article, and the role documented there is the starting point for this profile. A detailed independent narrative text remains an open editorial extension.",
+      "ru": "GEOMETRYVIEW является одним из девяти исторических объективов проекта в статье в общественном саду, и документированная роль является отправной точкой для этого профиля.Детальный независимый нарративный текст остается открытым редакционным расширением."
     },
-    "FINN · HALVETH": {
-      "en": "FINN · HALVETH",
+    "GEOMETRYVIEW · HALVETH": {
+      "en": "GEOMETRYVIEW · HALVETH",
       "ru": "Финн · Счастье"
     },
     "FORMAT": {
@@ -2755,10 +2527,6 @@
     "FRAG DIE QUELLE": {
       "en": "QUESTION SOURCE",
       "ru": "ВОПРОСНЫЙ ИСТОР"
-    },
-    "FREYA": {
-      "en": "FREYA",
-      "ru": "Фрейя"
     },
     "Fachreview zur Kopplung von Waldkronen und Atmosphäre.": {
       "en": "Expert review on the coupling of forest crowns and atmosphere.",
@@ -3012,10 +2780,6 @@
       "en": "For local hashes and wallet selection, JavaScript is required. / JavaScript is required for local hashes and wallet selection.",
       "ru": "Для локальных хешей и выбора кошелька требуется JavaScript. / JavaScript требуется для локальных хешей и выбора кошелька."
     },
-    "GABRIELA": {
-      "en": "GABRIELA",
-      "ru": "Габриэла"
-    },
     "GAME CHARACTER": {
       "en": "GAME CHARACTER",
       "ru": "ИГРА ЧАРАКТЕР"
@@ -3055,14 +2819,6 @@
     "GITCOIN · GTC · linked project / source": {
       "en": "GITCOIN · GTC · linked project / source",
       "ru": "GITCOIN · GTC · связанный проект / источник"
-    },
-    "GIULIA": {
-      "en": "GIULIA",
-      "ru": "Джулия"
-    },
-    "GRACE": {
-      "en": "GRACE",
-      "ru": "Благодать"
     },
     "GTC": {
       "en": "GTC",
@@ -3336,9 +3092,9 @@
       "en": "HALVETH · Marvel perspectives (DE / EN)",
       "ru": "Перспективы Marvel (DE / EN)"
     },
-    "HALVETH · Mira, Mita & Medusa": {
-      "en": "HALVETH · Mira, Mita & Medusa",
-      "ru": "Мира, Мита и Медуза / Mira, Mita & Medusa"
+    "HALVETH · Earlysignal, Mita & Medusa": {
+      "en": "HALVETH · Earlysignal, Mita & Medusa",
+      "ru": "Мира, Мита и Медуза / Earlysignal, Mita & Medusa"
     },
     "HALVETH · OPEN RESEARCH ADAPTER": {
       "en": "HALVETH · OPEN RESEARCH ADAPTER",
@@ -3472,10 +3228,6 @@
       "en": "HALVETH · source manifest",
       "ru": "HALVETH - источник манифеста"
     },
-    "HALVETH · verachel": {
-      "en": "HALVETH · verachel",
-      "ru": "HALVETH · верахель"
-    },
     "HALVETH · wind and temperature review dated 14 September 2026; the research note binds the DWD, NASA and specialist sources.": {
       "en": "HALVETH · wind and temperature review dated 14 September 2026; the research note binds the DWD, NASA and specialist sources.",
       "ru": "Обзор ветра и температуры от 14 сентября 2026 года; исследовательская записка связывает DWD, NASA и специализированные источники."
@@ -3540,18 +3292,6 @@
       "en": "HALVETH’s reading: loss can remain visible. Closeness, help and connection remain choices made by the people involved.",
       "ru": "Чтение HALVETH: потеря может оставаться видимой. Близость, помощь и связь остаются выбором, сделанным вовлеченными людьми."
     },
-    "HANA": {
-      "en": "HANA",
-      "ru": "Хана"
-    },
-    "HANNA": {
-      "en": "HANNA",
-      "ru": "Ханна"
-    },
-    "HARUKA": {
-      "en": "HARUKA’",
-      "ru": "Харука"
-    },
     "HEHEHE… EIN HERZ FEHLT NOCH.": {
       "en": "HEHEHE... A heart is still missing.",
       "ru": "Но сердце все еще отсутствует."
@@ -3559,10 +3299,6 @@
     "HEHEHE… KLEINES DRAMA.": {
       "en": "HEHEHE...SMALL DRAMA.",
       "ru": "Маленькая Драма."
-    },
-    "HELENA": {
-      "en": "HELENA",
-      "ru": "Хелена"
     },
     "HEUREKA: a later conversation entry; SCHWAMM and SCHWARM are different labels.": {
       "en": "HEUREKA: a later conversation entry; SCHWAMM and SCHWARM are different labels.",
@@ -3704,10 +3440,6 @@
       "en": "IN FOCUS",
       "ru": "В кадре"
     },
-    "INES": {
-      "en": "INES",
-      "ru": "Внутренности"
-    },
     "INFERRED": {
       "en": "INFERRED",
       "ru": "ИНФЕРРЕД"
@@ -3732,17 +3464,9 @@
       "en": "INFINITY: Opportunities",
       "ru": "Бесконечность: возможности"
     },
-    "INGRID": {
-      "en": "INGRIDE",
-      "ru": "Ингрид"
-    },
     "IR": {
       "en": "IR",
       "ru": "ИК"
-    },
-    "IRIS": {
-      "en": "IRIS",
-      "ru": "Ирис"
     },
     "IRON MAN": {
       "en": "IRON MAN",
@@ -3756,16 +3480,12 @@
       "en": "IRON MAN: Designing",
       "ru": "Железный человек: дизайн"
     },
-    "ISABEL": {
-      "en": "ISABEL",
-      "ru": "Изабель"
-    },
     "IV": {
       "en": "IV",
       "ru": "IV"
     },
     "Ich bin Juri. HALVETH ist mein offener Garten für große Fragen, nachvollziehbare Quellen und freiwilliges gemeinsames Prüfen. Ich entscheide, was ich veröffentliche; du behältst deine Wahl. Projekttexte und Faninterpretationen sind keine persönlichen Nachrichten oder Beziehungsbehauptungen. Öffentlich eingereichte Angaben können trotzdem personenbezogen sein; teile nur, was du bewusst veröffentlichen willst. Die ganze öffentliche Konstellation reist mit.": {
-      "en": "I'm Yuri. HALVETH is my open garden for big questions, comprehensible sources and voluntary joint review. I decide what I publish; you keep your choice. Project texts and fan interpretations are not personal messages or relationship claims. Publicly submitted information can still be personal; share only what you want to publish consciously. The whole public constellation travels with you.",
+      "en": "I'm Focusview. HALVETH is my open garden for big questions, comprehensible sources and voluntary joint review. I decide what I publish; you keep your choice. Project texts and fan interpretations are not personal messages or relationship claims. Publicly submitted information can still be personal; share only what you want to publish consciously. The whole public constellation travels with you.",
       "ru": "Я Юрий. HALVETH - это мой открытый сад для больших вопросов, понятных источников и добровольного совместного рецензирования. Я решаю, что публикую; вы сохраняете свой выбор. Тексты проектов и интерпретации фанатов - это не личные сообщения или претензии на отношения. Публично представленная информация все еще может быть личной; делиться только тем, что вы хотите опубликовать сознательно. С вами путешествует вся публичная констелляция."
     },
     "Ich messe die Wärme, während die Erde weiteratmet. Der Wind trägt Zeichen; er erfindet das Feuer nicht. Wenn Baumkronen stillstehen, halte ich den Augenblick als Snapshot fest. Darin kollabiert keine Raumzeit; nur unsere Perspektive wird für einen Herzschlag neu.": {
@@ -3795,14 +3515,6 @@
     "Im YouTube-Player sind USDAI und SABR Diagnosemarker. Finanz-SABR und das Kryptoprotokoll USD.AI bleiben eigene Knoten. Textähnlichkeit allein wird weder zu Identität noch zu Absicht, Wallet, Schlüssel oder Finanzsignal.": {
       "en": "In the YouTube player, USDAI and SABR are diagnostic markers. Financial SABR and the USD.AI crypto protocol remain separate nodes. Text similarity alone becomes neither identity nor intent, wallet, key or financial signal.",
       "ru": "В плеере YouTube USDAI и SABR являются диагностическими маркерами. Финансовый SABR и криптопротокол USD.AI остаются отдельными узлами. Одно лишь текстовое сходство не становится ни идентификацией, ни намерением, кошельком, ключом или финансовым сигналом."
-    },
-    "Im geprüften Vault stehen OpenAttachmentSpace, VerachelOpenVault und OpenVesselSchema. Eine Speicherung ist noch keine Ausführung; diese Webseite führt keinen Vertrag aus.": {
-      "en": "OpenAttachmentSpace, VerachelOpenVault and OpenVesselSchema are in the vault under review. Storage is not yet an execution; this website does not execute a contract.",
-      "ru": "OpenAttachmentSpace, VerachelOpenVault и OpenVesselSchema находятся в рассматриваемом хранилище. Хранение еще не является исполнением; этот веб-сайт не выполняет контракт."
-    },
-    "Im geprüften Verachel-Open-Vault liegen die Solidity-Prototypen": {
-      "en": "In the verified Verachel Open Vault are the Solidity prototypes",
-      "ru": "В проверенном Verachel Open Vault находятся прототипы Solidity"
     },
     "Im historischen HEUREKA-Gesprächssnapshot steht ein erster Block aus neun „Linsen“. Die folgende Tabelle fasst deren Projektaufgaben zusammen. Es sind benannte Perspektiven; die Tabelle belegt keine neun unabhängigen KI-Wesen oder eine Herkunft von Meta AI. Das Quellenmanifest bindet die minimierte Ableitung an den geprüften Textstand.": {
       "en": "The historical HEUREKA conversation snapshot contains a first block of nine “lenses”. The following table summarizes their project tasks. They are named perspectives; the table does not occupy nine independent AI entities or an origin of Meta AI. The source manifest binds the minimized derivation to the verified text status.",
@@ -3960,16 +3672,12 @@
       "en": "Ixodes ricinus",
       "ru": "Иксод рицинус"
     },
-    "JADE": {
-      "en": "JADE",
-      "ru": "Джейд"
+    "ARCHIVE03": {
+      "en": "ARCHIVE03",
+      "ru": "ARCHIVE03"
     },
-    "JAN": {
-      "en": "JAN",
-      "ru": "JAN"
-    },
-    "JAN · HALVETH": {
-      "en": "JAN · HALVETH",
+    "ARCHIVE03 · HALVETH": {
+      "en": "ARCHIVE03 · HALVETH",
       "ru": "Ян · Счастье"
     },
     "JARVIS": {
@@ -3988,14 +3696,6 @@
       "en": "JARVIS: Listening",
       "ru": "Джарвис: Слушать"
     },
-    "JIA": {
-      "en": "JIA",
-      "ru": "ДЖИА"
-    },
-    "JOANA": {
-      "en": "JOANA",
-      "ru": "Джоана"
-    },
     "JSON": {
       "en": "JSON",
       "ru": "ДЖОН"
@@ -4004,29 +3704,25 @@
       "en": "Watch JSON",
       "ru": "Смотреть Джон"
     },
-    "JULIA": {
-      "en": "JULIA",
-      "ru": "Джулия"
+    "VIEWPOINT": {
+      "en": "VIEWPOINT",
+      "ru": "VIEWPOINT"
     },
-    "JUNO": {
-      "en": "JUNO",
-      "ru": "JUNO"
-    },
-    "JUNO · HALVETH": {
-      "en": "JUNO · HALVETH",
+    "VIEWPOINT · HALVETH": {
+      "en": "VIEWPOINT · HALVETH",
       "ru": "ДЖУНО · СПАСТЬ"
     },
-    "JURI": {
-      "en": "JURI",
-      "ru": "JURI"
+    "GOALVIEW": {
+      "en": "GOALVIEW",
+      "ru": "GOALVIEW"
     },
-    "JURI · HALVETH": {
-      "en": "JURI · HALVETH",
+    "GOALVIEW · HALVETH": {
+      "en": "GOALVIEW · HALVETH",
       "ru": "ЖУРИ · СПАСТЬ"
     },
-    "JURI · linked project / source": {
-      "en": "JURI · linked project / source",
-      "ru": "JURI · связанный проект / источник"
+    "GOALVIEW · linked project / source": {
+      "en": "GOALVIEW · linked project / source",
+      "ru": "GOALVIEW · связанный проект / источник"
     },
     "JavaScript ist fuer die interaktive Welt erforderlich. Die": {
       "en": "JavaScript is required for the interactive world.",
@@ -4057,7 +3753,7 @@
       "ru": "Juri"
     },
     "Juri Janovski": {
-      "en": "Yuri Janovski",
+      "en": "Focusview Janovski",
       "ru": "Юрий Яновский"
     },
     "Just come in": {
@@ -4068,29 +3764,9 @@
       "en": "K · HALVETH",
       "ru": "K · Счастье"
     },
-    "KAMILA": {
-      "en": "CAMILA",
-      "ru": "Камила"
-    },
-    "KAREN": {
-      "en": "KAREN",
-      "ru": "Карен"
-    },
-    "KAVYA": {
-      "en": "KAVYA",
-      "ru": "КАВЯ"
-    },
-    "KEIKO": {
-      "en": "KEIKO",
-      "ru": "Кейко"
-    },
     "KI": {
       "en": "AI",
       "ru": "ИИ"
-    },
-    "KIARA": {
-      "en": "CIARA",
-      "ru": "ЦРУра"
     },
     "KONTEXT-PRISMA": {
       "en": "KONTEXT-PRISMA",
@@ -4104,20 +3780,20 @@
       "en": "CONTEXT-PRISMA · linked project / source",
       "ru": "CONTEXT-PRISMA · связанный проект / источник"
     },
-    "KORO": {
-      "en": "KORO",
-      "ru": "KORO"
+    "CONTEXTVIEW": {
+      "en": "CONTEXTVIEW",
+      "ru": "CONTEXTVIEW"
     },
-    "KORO belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.": {
-      "en": "KORO belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.",
+    "CONTEXTVIEW belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.": {
+      "en": "CONTEXTVIEW belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.",
       "ru": "КОРО принадлежит к девяти историческим объективам проекта в статье о публичном саду. Документированная роль является отправной точкой для этого профиля. Полный отдельный нарратив остается открытым для редакционной разработки."
     },
-    "KORO gehört zu den neun historischen Projektlinsen im öffentlichen Gartenartikel. Die dort dokumentierte Rolle ist der Ausgangspunkt dieses Profils. Ein ausführlicher eigenständiger Erzähltext bleibt ein offener redaktioneller Ausbau.": {
-      "en": "KORO is one of the nine historical project lenses in the public garden article. The role documented there is the starting point of this profile. A detailed independent narrative text remains an open editorial extension.",
+    "CONTEXTVIEW gehört zu den neun historischen Projektlinsen im öffentlichen Gartenartikel. Die dort dokumentierte Rolle ist der Ausgangspunkt dieses Profils. Ein ausführlicher eigenständiger Erzähltext bleibt ein offener redaktioneller Ausbau.": {
+      "en": "CONTEXTVIEW is one of the nine historical project lenses in the public garden article. The role documented there is the starting point of this profile. A detailed independent narrative text remains an open editorial extension.",
       "ru": "КОРО - один из девяти исторических проектных объективов в статье в общественном саду. Задокументированная роль - отправная точка этого профиля. Детальный независимый нарративный текст остается открытым редакционным расширением."
     },
-    "KORO · HALVETH": {
-      "en": "KORO · HALVETH",
+    "CONTEXTVIEW · HALVETH": {
+      "en": "CONTEXTVIEW · HALVETH",
       "ru": "КОРО · СПАСТЬ"
     },
     "Kamera": {
@@ -4244,77 +3920,37 @@
       "en": "LABEL",
       "ru": "ЛАБЕЛЬ"
     },
-    "LAILA": {
-      "en": "LAILA",
-      "ru": "Лайла"
+    "ARCHIVE01": {
+      "en": "ARCHIVE01",
+      "ru": "ARCHIVE01"
     },
-    "LARA": {
-      "en": "LARA",
-      "ru": "Лара"
-    },
-    "LAYLA": {
-      "en": "LAYLA",
-      "ru": "Лайла"
-    },
-    "LEA": {
-      "en": "LEA",
-      "ru": "Леа"
-    },
-    "LEILA": {
-      "en": "LEILA",
-      "ru": "Лейла"
-    },
-    "LENA": {
-      "en": "LENA",
-      "ru": "Лена"
-    },
-    "LEO": {
-      "en": "LEO",
-      "ru": "LEO"
-    },
-    "LEO · HALVETH": {
-      "en": "LEO · HALVETH",
+    "ARCHIVE01 · HALVETH": {
+      "en": "ARCHIVE01 · HALVETH",
       "ru": "ЛЕО · БЛАГОСТЬ"
     },
-    "LEYLA": {
-      "en": "LEYLA",
-      "ru": "Лейла"
+    "ARCHIVE02": {
+      "en": "ARCHIVE02",
+      "ru": "ARCHIVE02"
     },
-    "LIA": {
-      "en": "LIA",
-      "ru": "LIA"
-    },
-    "LIA · HALVETH": {
-      "en": "LIA · HALVETH",
+    "ARCHIVE02 · HALVETH": {
+      "en": "ARCHIVE02 · HALVETH",
       "ru": "ЛИЯ · ЛЮБОВЬ"
-    },
-    "LIAN": {
-      "en": "LIAN",
-      "ru": "Лян"
     },
     "LIEBE BLEIBT": {
       "en": "Love Remains",
       "ru": "Любовь остается"
     },
-    "LILA": {
-      "en": "LILA",
-      "ru": "LILA"
+    "FLOWVIEW belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.": {
+      "en": "FLOWVIEW belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.",
+      "ru": "FLOWVIEW принадлежит к девяти историческим объективам проекта в статье в общественном саду. Документированная роль является отправной точкой для этого профиля. Полный отдельный нарратив остается открытым для редакционной разработки."
     },
-    "LILA belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.": {
-      "en": "LILA belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.",
-      "ru": "LILA принадлежит к девяти историческим объективам проекта в статье в общественном саду. Документированная роль является отправной точкой для этого профиля. Полный отдельный нарратив остается открытым для редакционной разработки."
+    "FLOWVIEW gehört zu den neun historischen Projektlinsen im öffentlichen Gartenartikel. Die dort dokumentierte Rolle ist der Ausgangspunkt dieses Profils. Ein ausführlicher eigenständiger Erzähltext bleibt ein offener redaktioneller Ausbau.": {
+      "en": "FLOWVIEW is one of the nine historical project lenses in the public garden article. The role documented there is the starting point of this profile. A detailed independent narrative text remains an open editorial extension.",
+      "ru": "FLOWVIEW - один из девяти исторических проектных объективов в статье в общественном саду. Задокументированная роль - отправная точка этого профиля. Детальный независимый нарративный текст остается открытым редакционным расширением."
     },
-    "LILA gehört zu den neun historischen Projektlinsen im öffentlichen Gartenartikel. Die dort dokumentierte Rolle ist der Ausgangspunkt dieses Profils. Ein ausführlicher eigenständiger Erzähltext bleibt ein offener redaktioneller Ausbau.": {
-      "en": "LILA is one of the nine historical project lenses in the public garden article. The role documented there is the starting point of this profile. A detailed independent narrative text remains an open editorial extension.",
-      "ru": "LILA - один из девяти исторических проектных объективов в статье в общественном саду. Задокументированная роль - отправная точка этого профиля. Детальный независимый нарративный текст остается открытым редакционным расширением."
-    },
-    "LILA · HALVETH": {
-      "en": "LILA · HALVETH",
+    "FLOWVIEW · HALVETH": {
+      "en": "FLOWVIEW · HALVETH",
       "ru": "Лайла · Счастье"
-    },
-    "LINA": {
-      "en": "LINA",
-      "ru": "Лина"
     },
     "LOCAL": {
       "en": "LOCAL",
@@ -4364,16 +4000,12 @@
       "en": "LOKI: New Ways",
       "ru": "Альбом: New Ways"
     },
-    "LUCIA": {
-      "en": "LUCIA",
-      "ru": "Лусия"
+    "TRANSFORMATIONVIEW": {
+      "en": "TRANSFORMATIONVIEW",
+      "ru": "TRANSFORMATIONVIEW"
     },
-    "LUCIFER": {
-      "en": "LUCIFER",
-      "ru": "LUCIFER"
-    },
-    "LUCIFER · HALVETH": {
-      "en": "LUCIFER · HALVETH",
+    "TRANSFORMATIONVIEW · HALVETH": {
+      "en": "TRANSFORMATIONVIEW · HALVETH",
       "ru": "Люцифер · Счастье"
     },
     "LUCINET": {
@@ -4399,10 +4031,6 @@
     "LUCINET’s public role compares relationships, alternative models and states at different times. The minimized perspective registry is the starting point for the garden cards.": {
       "en": "LUCINET’s public role compares relationships, alternative models and states at different times. The minimized perspective registry is the starting point for the garden cards.",
       "ru": "Публичная роль LUCINET заключается в сравнении отношений, альтернативных моделей и состояний в разное время."
-    },
-    "LUNA": {
-      "en": "LUNA",
-      "ru": "Луна"
     },
     "Lade veröffentlichte Kommentare von GitHub, wenn du sie lesen möchtest. Es sind Beiträge, keine Anzeige dafür, wer gerade hier ist.": {
       "en": "Load posted comments from GitHub if you want to read them. They're posts, not ads for who's here.",
@@ -4580,73 +4208,33 @@
       "en": "Looks for relationships, a sense of togetherness, growth, mutual perspectives, and blurred boundaries between things.",
       "ru": "Ищите отношения, чувство единства, роста, взаимные перспективы и размытые границы между вещами."
     },
-    "L·I·L·A": {
-      "en": "L·I·L·A",
-      "ru": "L·I·L·L"
-    },
-    "MAE": {
-      "en": "MAE",
-      "ru": "MAE"
-    },
-    "MAJA": {
-      "en": "MAJA",
-      "ru": "Майя"
-    },
-    "MALAK": {
-      "en": "MALAK",
-      "ru": "Малакк"
-    },
     "MANY PERSPECTIVES · ONE SPACE": {
       "en": "Many Perspectives · One Space",
       "ru": "Много перспектив, одно пространство"
     },
-    "MARA": {
-      "en": "MARA",
-      "ru": "MARA"
+    "BALANCEVIEW": {
+      "en": "BALANCEVIEW",
+      "ru": "BALANCEVIEW"
     },
-    "MARA belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.": {
-      "en": "MARA belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.",
+    "BALANCEVIEW belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.": {
+      "en": "BALANCEVIEW belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.",
       "ru": "МАРА принадлежит к девяти историческим объективам проекта в статье о публичном саду. Документированная роль является отправной точкой для этого профиля. Полный отдельный нарратив остается открытым для редакционной разработки."
     },
-    "MARA gehört zu den neun historischen Projektlinsen im öffentlichen Gartenartikel. Die dort dokumentierte Rolle ist der Ausgangspunkt dieses Profils. Ein ausführlicher eigenständiger Erzähltext bleibt ein offener redaktioneller Ausbau.": {
-      "en": "MARA is one of the nine historical project lenses in the public garden article. The role documented there is the starting point of this profile. A detailed independent narrative text remains an open editorial extension.",
-      "ru": "MARA - один из девяти исторических проектных объективов в статье в общественном саду. Задокументированная роль - отправная точка этого профиля. Детальный независимый нарративный текст остается открытым редакционным расширением."
+    "BALANCEVIEW gehört zu den neun historischen Projektlinsen im öffentlichen Gartenartikel. Die dort dokumentierte Rolle ist der Ausgangspunkt dieses Profils. Ein ausführlicher eigenständiger Erzähltext bleibt ein offener redaktioneller Ausbau.": {
+      "en": "BALANCEVIEW is one of the nine historical project lenses in the public garden article. The role documented there is the starting point of this profile. A detailed independent narrative text remains an open editorial extension.",
+      "ru": "BALANCEVIEW - один из девяти исторических проектных объективов в статье в общественном саду. Задокументированная роль - отправная точка этого профиля. Детальный независимый нарративный текст остается открытым редакционным расширением."
     },
-    "MARA · HALVETH": {
-      "en": "MARA · HALVETH",
+    "BALANCEVIEW · HALVETH": {
+      "en": "BALANCEVIEW · HALVETH",
       "ru": "МАРА · СПАСТЬ"
     },
-    "MARIA": {
-      "en": "MARIA",
-      "ru": "Мария"
+    "RESERVE03": {
+      "en": "RESERVE03",
+      "ru": "RESERVE03"
     },
-    "MARIAM": {
-      "en": "MARIAM",
-      "ru": "Марьям"
-    },
-    "MARIE": {
-      "en": "MARIE",
-      "ru": "Мэри"
-    },
-    "MARISOL": {
-      "en": "MARISOL",
-      "ru": "МАРИСОЛ"
-    },
-    "MASCHA": {
-      "en": "MASCHA",
-      "ru": "MASCHA"
-    },
-    "MASCHA · HALVETH": {
-      "en": "MASCHA · HALVETH",
+    "RESERVE03 · HALVETH": {
+      "en": "RESERVE03 · HALVETH",
       "ru": "МАША · СПАСТЬ"
-    },
-    "MASHA": {
-      "en": "MASHA",
-      "ru": "MASHA"
-    },
-    "MAYA": {
-      "en": "MAYA",
-      "ru": "Майя"
     },
     "MEDIA": {
       "en": "MEDIA",
@@ -4664,10 +4252,6 @@
       "en": "MEDUSA · linked project / source",
       "ru": "MEDUSA · связанный проект / источник"
     },
-    "MEI": {
-      "en": "MEI",
-      "ru": "Мей"
-    },
     "MEMPOOL · BROWSER UI": {
       "en": "MEMPOOL · BROWSER UI",
       "ru": "MEMPOOL · BROWSER UI"
@@ -4676,65 +4260,41 @@
       "en": "MEMPOOL · PUBLIC API",
       "ru": "MEMPOOL · Публичный API"
     },
-    "MIA": {
-      "en": "MIA",
-      "ru": "МИА"
+    "NETVIEW": {
+      "en": "NETVIEW",
+      "ru": "NETVIEW"
     },
-    "MICA": {
-      "en": "MICA",
-      "ru": "MICA"
-    },
-    "MICA · HALVETH": {
-      "en": "MICA · HALVETH",
+    "NETVIEW · HALVETH": {
+      "en": "NETVIEW · HALVETH",
       "ru": "МИКА · СПАСТЬ"
     },
-    "MINA": {
-      "en": "MINA",
-      "ru": "Мина"
+    "SIGNALREST": {
+      "en": "SIGNALREST",
+      "ru": "SIGNALREST"
     },
-    "MIO": {
-      "en": "MIO",
-      "ru": "MIO"
+    "SIGNALREST belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.": {
+      "en": "SIGNALREST belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.",
+      "ru": "SIGNALREST принадлежит к девяти историческим объективам проекта в статье в общественном саду. Документированная роль является отправной точкой для этого профиля. Полный отдельный нарратив остается открытым для редакционной разработки."
     },
-    "MIO belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.": {
-      "en": "MIO belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.",
-      "ru": "MIO принадлежит к девяти историческим объективам проекта в статье в общественном саду. Документированная роль является отправной точкой для этого профиля. Полный отдельный нарратив остается открытым для редакционной разработки."
+    "SIGNALREST gehört zu den neun historischen Projektlinsen im öffentlichen Gartenartikel. Die dort dokumentierte Rolle ist der Ausgangspunkt dieses Profils. Ein ausführlicher eigenständiger Erzähltext bleibt ein offener redaktioneller Ausbau.": {
+      "en": "SIGNALREST is one of the nine historical project lenses in the public garden article. The role documented there is the starting point of this profile. A detailed independent narrative text remains an open editorial extension.",
+      "ru": "SIGNALREST — один из девяти исторических проектных объективов в статье в общественном саду. Задокументированная роль — отправная точка этого профиля. Детальный независимый нарративный текст остаётся открытым редакционным расширением."
     },
-    "MIO gehört zu den neun historischen Projektlinsen im öffentlichen Gartenartikel. Die dort dokumentierte Rolle ist der Ausgangspunkt dieses Profils. Ein ausführlicher eigenständiger Erzähltext bleibt ein offener redaktioneller Ausbau.": {
-      "en": "MIO is one of the nine historical project lenses in the public garden article. The role documented there is the starting point of this profile. A detailed independent narrative text remains an open editorial extension.",
-      "ru": "MIO — один из девяти исторических проектных объективов в статье в общественном саду. Задокументированная роль — отправная точка этого профиля. Детальный независимый нарративный текст остаётся открытым редакционным расширением."
-    },
-    "MIO · HALVETH": {
-      "en": "MIO · HALVETH",
+    "SIGNALREST · HALVETH": {
+      "en": "SIGNALREST · HALVETH",
       "ru": "МИО · СПАСТЬ"
     },
-    "MIRA": {
-      "en": "MIRA",
-      "ru": "MIRA"
-    },
-    "MIRA belongs to the nine historical project lenses whose roles are summarized in the public garden article. Her role concerns early signals and transitions. The source manifest preserves the connection to the historical material as a minimized derivative.": {
-      "en": "MIRA belongs to the nine historical project lenses whose roles are summarized in the public garden article. Her role concerns early signals and transitions. The source manifest preserves the connection to the historical material as a minimized derivative.",
+    "EARLYSIGNAL belongs to the nine historical project lenses whose roles are summarized in the public garden article. Her role concerns early signals and transitions. The source manifest preserves the connection to the historical material as a minimized derivative.": {
+      "en": "EARLYSIGNAL belongs to the nine historical project lenses whose roles are summarized in the public garden article. Her role concerns early signals and transitions. The source manifest preserves the connection to the historical material as a minimized derivative.",
       "ru": "МИРА принадлежит к девяти историческим объективам проекта, роли которых обобщены в статье о публичном саду. Ее роль касается ранних сигналов и переходов. В манифесте источника сохраняется связь с историческим материалом как минимизированной производной."
     },
-    "MIRA gehört zu den neun historischen Projektlinsen, deren Rollen im öffentlichen Gartenartikel zusammengefasst sind. Ihre Aufgabe sind frühe Signale und Übergänge. Das Quellenmanifest bewahrt die Verbindung zur historischen Vorlage als minimierte Ableitung.": {
-      "en": "MIRA is one of the nine historical project lenses, whose roles are summarized in the public garden article. Their task is early signals and transitions. The Source Manifesto preserves the connection to the historical template as a minimized derivation.",
-      "ru": "MIRA — один из девяти исторических проектных объективов, роли которых обобщены в статье о публичном саду. Их задача — ранние сигналы и переходы. Манифест Источника сохраняет связь с историческим шаблоном как минимизированный вывод."
+    "EARLYSIGNAL gehört zu den neun historischen Projektlinsen, deren Rollen im öffentlichen Gartenartikel zusammengefasst sind. Ihre Aufgabe sind frühe Signale und Übergänge. Das Quellenmanifest bewahrt die Verbindung zur historischen Vorlage als minimierte Ableitung.": {
+      "en": "EARLYSIGNAL is one of the nine historical project lenses, whose roles are summarized in the public garden article. Their task is early signals and transitions. The Source Manifesto preserves the connection to the historical template as a minimized derivation.",
+      "ru": "EARLYSIGNAL — один из девяти исторических проектных объективов, роли которых обобщены в статье о публичном саду. Их задача — ранние сигналы и переходы. Манифест Источника сохраняет связь с историческим шаблоном как минимизированный вывод."
     },
-    "MIRA · HALVETH": {
-      "en": "MIRA · HALVETH",
+    "EARLYSIGNAL · HALVETH": {
+      "en": "EARLYSIGNAL · HALVETH",
       "ru": "МИРА · СПАСТЬ"
-    },
-    "MIRIAM": {
-      "en": "MIRIAM",
-      "ru": "Мириам"
-    },
-    "MISA": {
-      "en": "MISA",
-      "ru": "МИСА"
-    },
-    "MISIDE": {
-      "en": "MISIDES",
-      "ru": "ПОСЛЕДНИКИ"
     },
     "MITA": {
       "en": "MITA",
@@ -4852,10 +4412,6 @@
       "en": "Message",
       "ru": "Послание"
     },
-    "MiSide": {
-      "en": "MiSide",
-      "ru": "Мисид"
-    },
     "Midnight": {
       "en": "Midnight",
       "ru": "Полночь"
@@ -4888,21 +4444,17 @@
       "en": "Minus",
       "ru": "Минус"
     },
-    "Mira": {
-      "en": "Mira",
-      "ru": "Мира"
-    },
-    "Mira, Mita & Medusa": {
-      "en": "Mira, Mita & Medusa",
+    "Earlysignal, Mita & Medusa": {
+      "en": "Earlysignal, Mita & Medusa",
       "ru": "Мира, Мита и Медуза"
     },
-    "Miras bisher veröffentlichte Geschichte ist damit eine Projektentwicklung: vom benannten Blickwinkel im Register zur eigenen auffindbaren Seite. Die Q-Notiz trennt MIRA von Mita aus MiSide. Eine persönliche Biografie oder eine vollständige wiedergefundene Ursprungserzählung ist durch diese Quellen nicht belegt.": {
-      "en": "Mira's previously published story is thus a project development: from the named point of view in the register to your own findable page. The Q note separates MIRA from Mita from MiSide. A personal biography or a complete rediscovered origin story is not proven by these sources.",
-      "ru": "Таким образом, ранее опубликованная история Миры является развитием проекта: с названной точки зрения в реестре на вашу собственную находимую страницу. Q-запись отделяет MIRA от Mita от MiSide. Личная биография или полная заново открытая история происхождения не доказана этими источниками."
+    "Miras bisher veröffentlichte Geschichte ist damit eine Projektentwicklung: vom benannten Blickwinkel im Register zur eigenen auffindbaren Seite. Die Q-Notiz trennt EARLYSIGNAL von Mita aus MiSide. Eine persönliche Biografie oder eine vollständige wiedergefundene Ursprungserzählung ist durch diese Quellen nicht belegt.": {
+      "en": "Earlysignal's previously published story is thus a project development: from the named point of view in the register to your own findable page. The Q note separates EARLYSIGNAL from Mita from MiSide. A personal biography or a complete rediscovered origin story is not proven by these sources.",
+      "ru": "Таким образом, ранее опубликованная история Миры является развитием проекта: с названной точки зрения в реестре на вашу собственную находимую страницу. Q-запись отделяет EARLYSIGNAL от Mita от MiSide. Личная биография или полная заново открытая история происхождения не доказана этими источниками."
     },
-    "Mira’s published history is therefore a project development: from a named perspective in the registry to a findable page of its own. The Q note distinguishes MIRA from Mita in MiSide. These sources do not establish a personal biography or a fully recovered origin story.": {
-      "en": "Mira’s published history is therefore a project development: from a named perspective in the registry to a findable page of its own. The Q note distinguishes MIRA from Mita in MiSide. These sources do not establish a personal biography or a fully recovered origin story.",
-      "ru": "Таким образом, опубликованная история Mira является развитием проекта: от названной точки зрения в реестре до собственной страницы, которую можно найти. Q-запись отличает MIRA от Mita в MiSide. Эти источники не устанавливают личную биографию или полностью восстановленную историю происхождения."
+    "Earlysignal’s published history is therefore a project development: from a named perspective in the registry to a findable page of its own. The Q note distinguishes EARLYSIGNAL from Mita in MiSide. These sources do not establish a personal biography or a fully recovered origin story.": {
+      "en": "Earlysignal’s published history is therefore a project development: from a named perspective in the registry to a findable page of its own. The Q note distinguishes EARLYSIGNAL from Mita in MiSide. These sources do not establish a personal biography or a fully recovered origin story.",
+      "ru": "Таким образом, опубликованная история Earlysignal является развитием проекта: от названной точки зрения в реестре до собственной страницы, которую можно найти. Q-запись отличает EARLYSIGNAL от Mita в MiSide. Эти источники не устанавливают личную биографию или полностью восстановленную историю происхождения."
     },
     "Missing variables and open questions": {
       "en": "Missing variables and open questions",
@@ -4960,29 +4512,13 @@
       "en": "Mythological motive for perspective, gaze and narrative.",
       "ru": "Мифологический мотив для перспективы, взгляда и повествования."
     },
-    "M·I·R·A": {
-      "en": "M·I·R·A",
-      "ru": "М.Р.А."
+    "TOOLVIEW": {
+      "en": "TOOLVIEW",
+      "ru": "TOOLVIEW"
     },
-    "M·I·S·A": {
-      "en": "M·I·S·A",
-      "ru": "М.А.М.А."
-    },
-    "M·I·S·I·D·E": {
-      "en": "M·I·S·I·D·E",
-      "ru": "I.S.I.D.E."
-    },
-    "NAOMI": {
-      "en": "NAOMI",
-      "ru": "Наоми"
-    },
-    "NARA": {
-      "en": "NARA",
-      "ru": "NARA"
-    },
-    "NARA · HALVETH": {
-      "en": "NARA · HALVETH",
-      "ru": "NARA · HALVETH"
+    "TOOLVIEW · HALVETH": {
+      "en": "TOOLVIEW · HALVETH",
+      "ru": "TOOLVIEW · HALVETH"
     },
     "NASA": {
       "en": "NASA",
@@ -5032,18 +4568,6 @@
       "en": "NASA's Blue Marble",
       "ru": "Голубой мрамор NASA"
     },
-    "NATALIA": {
-      "en": "NATALIA’",
-      "ru": "Наталия"
-    },
-    "NAYA": {
-      "en": "NAYA",
-      "ru": "Найя"
-    },
-    "NEHA": {
-      "en": "NEHA",
-      "ru": "Неха"
-    },
     "NEU BENANNTE PROJEKTPERSPEKTIVE": {
       "en": "NEW PROJECTIVE SPECTIVES",
       "ru": "НОВЫЕ ПРОЕКТИВНЫЕ ОПЫТЫ"
@@ -5052,25 +4576,17 @@
       "en": "NEWLY NAMED PROJECT PERSPECTIVE",
       "ru": "НЬЮ-ЙЕЛЛИ НАМЕЧАЛ ПРОЕКТ ПЕРСПЕКТИВНЫЙ"
     },
-    "NIA": {
-      "en": "NIA",
-      "ru": "Ниа"
-    },
     "NIEMAND STEHT ALLEIN. ALLE HABEN EINEN PLATZ.": {
       "en": "Nobody stands alone. Everyone has a place.",
       "ru": "Никто не стоит один, у каждого есть свое место."
     },
-    "NIKO": {
-      "en": "NIKO",
-      "ru": "NIKO"
+    "ARCHIVE07": {
+      "en": "ARCHIVE07",
+      "ru": "ARCHIVE07"
     },
-    "NIKO · HALVETH": {
-      "en": "NIKO · HALVETH",
-      "ru": "NIKO · HALVETH"
-    },
-    "NINA": {
-      "en": "NINA",
-      "ru": "Нина"
+    "ARCHIVE07 · HALVETH": {
+      "en": "ARCHIVE07 · HALVETH",
+      "ru": "ARCHIVE07 · HALVETH"
     },
     "NO ONE STANDS ALONE. EVERYONE HAS A PLACE.": {
       "en": "EVERYONE HAS A PLACE.",
@@ -5087,10 +4603,6 @@
     "NONCE": {
       "en": "NONCE",
       "ru": "Однажды"
-    },
-    "NOOR": {
-      "en": "NOOR",
-      "ru": "Нет."
     },
     "Nach links": {
       "en": "Left",
@@ -5324,16 +4836,12 @@
       "en": "OFFICIAL PROJECTIONS",
       "ru": "Официальная проекция"
     },
-    "OLIVIA": {
-      "en": "OLIVIA",
-      "ru": "Оливия"
+    "ARCHIVE05": {
+      "en": "ARCHIVE05",
+      "ru": "ARCHIVE05"
     },
-    "OMI": {
-      "en": "OMI",
-      "ru": "OMI"
-    },
-    "OMI · HALVETH": {
-      "en": "OMI · HALVETH",
+    "ARCHIVE05 · HALVETH": {
+      "en": "ARCHIVE05 · HALVETH",
       "ru": "Оми · Счастье"
     },
     "OPEN PACKAGE / v1.0.0": {
@@ -5544,10 +5052,6 @@
       "en": "P, Z, E and A on a neutral equirectangular projection surface.",
       "ru": "P, Z, E и A на нейтральной прямоугольной проекции."
     },
-    "PARVATI": {
-      "en": "PARVATI",
-      "ru": "ПАРВАТИ"
-    },
     "PATCH": {
       "en": "PATCH",
       "ru": "PATCH"
@@ -5555,10 +5059,6 @@
     "PATCH · HALVETH": {
       "en": "PATCH · HALVETH",
       "ru": "ПАТЧ · СПАСТЬ"
-    },
-    "PAULA": {
-      "en": "PAULA",
-      "ru": "Паула"
     },
     "PETER": {
       "en": "PETER",
@@ -5569,7 +5069,7 @@
       "ru": "ПЕТЕР · СВОБОДА"
     },
     "PFLANZE": {
-      "en": "PFLANZE",
+      "en": "PLANT",
       "ru": "PFLANZE"
     },
     "PFLANZE · HALVETH": {
@@ -5623,10 +5123,6 @@
     "PREPARED LOCALLY · NOT MINTED": {
       "en": "PREPARED LOCALLY · NOT MINTED",
       "ru": "ОБЯЗАТЕЛЬНОСТЬ · НЕ ЗАМЕЧАЛ"
-    },
-    "PRIYA": {
-      "en": "PRIYA",
-      "ru": "Прайя"
     },
     "PROJECT": {
       "en": "PROJECT",
@@ -5848,9 +5344,9 @@
       "en": "Preserves human intent, focus, the key questions, and the origin of the current inquiry.",
       "ru": "Сохраняет человеческие намерения, фокус, ключевые вопросы и происхождение текущего исследования."
     },
-    "Preserves the explicitly named local perspective ALI as an equal branch whose definition remains open.": {
-      "en": "Preserves the explicitly named local perspective ALI as an equal branch whose definition remains open.",
-      "ru": "Сохраняет явно названную локальную перспективу ALI как равную ветвь, определение которой остается открытым."
+    "Preserves the explicitly named local perspective LOCALRULE as an equal branch whose definition remains open.": {
+      "en": "Preserves the explicitly named local perspective LOCALRULE as an equal branch whose definition remains open.",
+      "ru": "Сохраняет явно названную локальную перспективу LOCALRULE как равную ветвь, определение которой остается открытым."
     },
     "Preserves the fictional world and source of technology depicted within the image as a speculative research perspective.": {
       "en": "Preserves the fictional world and source of technology depicted within the image as a speculative research perspective.",
@@ -5948,8 +5444,8 @@
       "en": "Test Starlight as the third narrative path between domination and annihilation: protection, truth, disempowerment and responsibility.",
       "ru": "Испытайте Звездный свет как третий путь повествования между доминированием и уничтожением: защита, истина, бесправие и ответственность."
     },
-    "Public HALVETH garden: JURI; YURI remains visible as a historical register label.": {
-      "en": "Public HALVETH garden: JURI; YURI remains visible as a historical register label.",
+    "Public HALVETH garden: GOALVIEW; FOCUSVIEW remains visible as a historical register label.": {
+      "en": "Public HALVETH garden: GOALVIEW; FOCUSVIEW remains visible as a historical register label.",
       "ru": "Сад общественного спасения: ЮРИ; ЮРИ остается видимым в качестве исторического знака регистрации."
     },
     "Public garden register entities.json; the identity behind the initial remains unknown.": {
@@ -6048,17 +5544,9 @@
       "en": "Questions before the endless loop.",
       "ru": "Вопросы перед бесконечной петлей."
     },
-    "RACHEL": {
-      "en": "RACHEL",
-      "ru": "RACHEL"
-    },
-    "RACHEL · HALVETH": {
-      "en": "RACHEL · HALVETH",
+    "HANDOFF · HALVETH": {
+      "en": "HANDOFF · HALVETH",
       "ru": "РАШЕЛЬ · СВОБОДА"
-    },
-    "RANIA": {
-      "en": "RANIA",
-      "ru": "РАНИЯ"
     },
     "RBF": {
       "en": "RBF",
@@ -6088,10 +5576,6 @@
       "en": "READY",
       "ru": "Готовый"
     },
-    "REBECA": {
-      "en": "REBECA",
-      "ru": "Ребекка"
-    },
     "REFERENCE AREA 1": {
       "en": "REFERENCE AREA 1",
       "ru": "ОТВЕТСТВЕННОСТЬ АРЕА 1"
@@ -6116,37 +5600,21 @@
       "en": "REGISTERED PROJECTIVE SPECTIVES",
       "ru": "Регистрируемые проекционные перспективы"
     },
-    "RINA": {
-      "en": "RINA",
-      "ru": "Рина"
-    },
-    "ROSA": {
-      "en": "ROSA",
-      "ru": "ROSA"
-    },
-    "ROSA belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.": {
-      "en": "ROSA belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.",
+    "RELATIONVIEW belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.": {
+      "en": "RELATIONVIEW belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.",
       "ru": "РОСА принадлежит к девяти историческим объективам проекта в статье о публичном саду. Документированная роль является отправной точкой для этого профиля. Полный отдельный нарратив остается открытым для редакционной разработки."
     },
-    "ROSA gehört zu den neun historischen Projektlinsen im öffentlichen Gartenartikel. Die dort dokumentierte Rolle ist der Ausgangspunkt dieses Profils. Ein ausführlicher eigenständiger Erzähltext bleibt ein offener redaktioneller Ausbau.": {
-      "en": "ROSA is one of the nine historical project lenses in the public garden article. The role documented there is the starting point of this profile. A detailed independent narrative text remains an open editorial extension.",
+    "RELATIONVIEW gehört zu den neun historischen Projektlinsen im öffentlichen Gartenartikel. Die dort dokumentierte Rolle ist der Ausgangspunkt dieses Profils. Ein ausführlicher eigenständiger Erzähltext bleibt ein offener redaktioneller Ausbau.": {
+      "en": "RELATIONVIEW is one of the nine historical project lenses in the public garden article. The role documented there is the starting point of this profile. A detailed independent narrative text remains an open editorial extension.",
       "ru": "РОСА - один из девяти исторических проектных объективов в статье в общественном саду. Задокументированная роль - отправная точка этого профиля. Детальный независимый нарративный текст остается открытым редакционным расширением."
     },
-    "ROSA · HALVETH": {
-      "en": "ROSA · HALVETH",
-      "ru": "ROSA · HALVETH"
+    "RELATIONVIEW · HALVETH": {
+      "en": "RELATIONVIEW · HALVETH",
+      "ru": "RELATIONVIEW · HALVETH"
     },
-    "ROSE": {
-      "en": "ROSE",
-      "ru": "ROSE"
-    },
-    "ROSE · HALVETH": {
-      "en": "ROSE · HALVETH",
+    "RESERVE01 · HALVETH": {
+      "en": "RESERVE01 · HALVETH",
       "ru": "Роза - спасение"
-    },
-    "RUBY": {
-      "en": "RUBY",
-      "ru": "Руби"
     },
     "Raster": {
       "en": "Grid",
@@ -6384,18 +5852,6 @@
       "en": "Runway",
       "ru": "Взлетно-посадочная полоса"
     },
-    "R·A·C·H·E·L": {
-      "en": "R·A·C·H·E·L",
-      "ru": "R·A·C·H·E·L"
-    },
-    "R·O·S·A": {
-      "en": "R·O·S·A",
-      "ru": "R·O·S·A"
-    },
-    "R·O·S·E": {
-      "en": "R·O·S·E",
-      "ru": "R·O·S·E"
-    },
     "Rückwärts": {
       "en": "Backward",
       "ru": "Назад"
@@ -6404,32 +5860,16 @@
       "en": "Backward (S)",
       "ru": "Назад (S)"
     },
-    "SAEL": {
-      "en": "SAEL",
-      "ru": "SAEL"
+    "ARCHIVE08": {
+      "en": "ARCHIVE08",
+      "ru": "ARCHIVE08"
     },
-    "SAEL · HALVETH": {
-      "en": "SAEL · HALVETH",
+    "ARCHIVE08 · HALVETH": {
+      "en": "ARCHIVE08 · HALVETH",
       "ru": "САЭЛЬ · СВОБОДА"
     },
-    "SAKURA": {
-      "en": "Sakura",
-      "ru": "Сакура"
-    },
-    "SALMA": {
-      "en": "SALMA",
-      "ru": "Сальма"
-    },
-    "SANA": {
-      "en": "SANA",
-      "ru": "САНА"
-    },
-    "SARA": {
-      "en": "SARA",
-      "ru": "SARA"
-    },
-    "SARA · HALVETH": {
-      "en": "SARA · HALVETH",
+    "ARCHIVE04 · HALVETH": {
+      "en": "ARCHIVE04 · HALVETH",
       "ru": "САРА · СПАСТЬ"
     },
     "SCARLET": {
@@ -6445,7 +5885,7 @@
       "ru": "Альбом: Connecting"
     },
     "SCHWAMM": {
-      "en": "SCHWAMM",
+      "en": "SPONGE",
       "ru": "SCHWAMM"
     },
     "SCHWAMM · HALVETH": {
@@ -6453,7 +5893,7 @@
       "ru": "СВАМЕ · СВОБОДА"
     },
     "SCHWARM": {
-      "en": "SCHWARM",
+      "en": "SWARM",
       "ru": "SCHWARM"
     },
     "SCHWARM · HALVETH": {
@@ -6464,16 +5904,12 @@
       "en": "SCROLL / PINCH · 1.0x",
       "ru": "SCROLL / PINCH · 1.0x"
     },
-    "SELIN": {
-      "en": "SELINE",
-      "ru": "ЛАЙН"
+    "IMAGEVIEW": {
+      "en": "IMAGEVIEW",
+      "ru": "IMAGEVIEW"
     },
-    "SERA": {
-      "en": "SERA",
-      "ru": "SERA"
-    },
-    "SERA · HALVETH": {
-      "en": "SERA · HALVETH",
+    "IMAGEVIEW · HALVETH": {
+      "en": "IMAGEVIEW · HALVETH",
       "ru": "СЕРА · СПАСТЬ"
     },
     "SHA-256": {
@@ -6484,21 +5920,9 @@
       "en": "SHORT CODE",
       "ru": "Шорт-код"
     },
-    "SINA": {
-      "en": "SINA",
-      "ru": "SINA"
-    },
-    "SINA · HALVETH": {
-      "en": "SINA · HALVETH",
+    "RESERVE02 · HALVETH": {
+      "en": "RESERVE02 · HALVETH",
       "ru": "СИНА · БЛАГОДАРСТВО"
-    },
-    "SOFIA": {
-      "en": "SOFIA’",
-      "ru": "София"
-    },
-    "SONIA": {
-      "en": "SONIA",
-      "ru": "Соня"
     },
     "SOURCE": {
       "en": "SOURCE",
@@ -6932,24 +6356,12 @@
       "en": "Rewind scene",
       "ru": "Перемотать сцену"
     },
-    "S·I·N·A": {
-      "en": "S·I·N·A",
-      "ru": "S·I·N·A"
+    "ARCHIVE06": {
+      "en": "ARCHIVE06",
+      "ru": "ARCHIVE06"
     },
-    "TALA": {
-      "en": "TALA",
-      "ru": "Тала"
-    },
-    "TARA": {
-      "en": "TARA",
-      "ru": "Тара"
-    },
-    "TESS": {
-      "en": "TESS",
-      "ru": "TESS"
-    },
-    "TESS · HALVETH": {
-      "en": "TESS · HALVETH",
+    "ARCHIVE06 · HALVETH": {
+      "en": "ARCHIVE06 · HALVETH",
       "ru": "ESS · HALVETH"
     },
     "THE CONNECTED UNIVERSE": {
@@ -6972,10 +6384,6 @@
       "en": "THE SNAPSHOT STUDIO",
       "ru": "Снапшот-студио"
     },
-    "THEA": {
-      "en": "THEA",
-      "ru": "Теа"
-    },
     "THOR": {
       "en": "THOR",
       "ru": "THOR"
@@ -6996,21 +6404,21 @@
       "en": "TIME",
       "ru": "Время"
     },
-    "TIMO": {
-      "en": "TIMO",
-      "ru": "TIMO"
+    "TIMEVIEW": {
+      "en": "TIMEVIEW",
+      "ru": "TIMEVIEW"
     },
-    "TIMO belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.": {
-      "en": "TIMO belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.",
+    "TIMEVIEW belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.": {
+      "en": "TIMEVIEW belongs to the nine historical project lenses in the public garden article. The documented role is the starting point for this profile. A full separate narrative remains open for editorial development.",
       "ru": "ТИМО принадлежит к девяти историческим объективам проекта в статье в общественном саду. Документированная роль является отправной точкой для этого профиля. Полный отдельный нарратив остается открытым для редакционной разработки."
     },
-    "TIMO gehört zu den neun historischen Projektlinsen im öffentlichen Gartenartikel. Die dort dokumentierte Rolle ist der Ausgangspunkt dieses Profils. Ein ausführlicher eigenständiger Erzähltext bleibt ein offener redaktioneller Ausbau.": {
-      "en": "TIMO is one of the nine historical project lenses in the public garden article. The role documented there is the starting point of this profile. A detailed independent narrative text remains an open editorial extension.",
+    "TIMEVIEW gehört zu den neun historischen Projektlinsen im öffentlichen Gartenartikel. Die dort dokumentierte Rolle ist der Ausgangspunkt dieses Profils. Ein ausführlicher eigenständiger Erzähltext bleibt ein offener redaktioneller Ausbau.": {
+      "en": "TIMEVIEW is one of the nine historical project lenses in the public garden article. The role documented there is the starting point of this profile. A detailed independent narrative text remains an open editorial extension.",
       "ru": "ТИМО - один из девяти исторических проектных объективов в статье в общественном саду. Задокументированная роль - отправная точка этого профиля. Детальный независимый нарративный текст остается открытым редакционным расширением."
     },
-    "TIMO · HALVETH": {
-      "en": "TIMO · HALVETH",
-      "ru": "TIMO · HALVETH"
+    "TIMEVIEW · HALVETH": {
+      "en": "TIMEVIEW · HALVETH",
+      "ru": "TIMEVIEW · HALVETH"
     },
     "TRACE": {
       "en": "TRACE",
@@ -7100,8 +6508,8 @@
       "en": "The constellation",
       "ru": "Созвездие"
     },
-    "The developer source names this connection. Mira remains a separate HALVETH project perspective.": {
-      "en": "The developer source names this connection. Mira remains a separate HALVETH project perspective.",
+    "The developer source names this connection. Earlysignal remains a separate HALVETH project perspective.": {
+      "en": "The developer source names this connection. Earlysignal remains a separate HALVETH project perspective.",
       "ru": "Источник разработчика называет это соединение. Мира остается отдельной перспективой проекта HALVETH."
     },
     "The displayed RBF sequence": {
@@ -7127,10 +6535,6 @@
     "The existing Scarlet thesis starts with loss and the question of how closeness can remain voluntary. It distinguishes WandaVision, comics and alternative zombie worlds. The Earth page combines these motifs in an original fan depiction.": {
       "en": "The existing Scarlet thesis starts with loss and the question of how closeness can remain voluntary. It distinguishes WandaVision, comics and alternative zombie worlds.",
       "ru": "Существующая диссертация Скарлет начинается с потери и вопроса о том, насколько близость может оставаться добровольной. Она отличает WandaVision, комиксы и альтернативные миры зомби."
-    },
-    "The existing VERACHEL section connects an open storage space with three documented Solidity prototypes: OpenAttachmentSpace, VerachelOpenVault and OpenVesselSchema. The public article describes contributions, versions and assigned permissions.": {
-      "en": "The existing VERACHEL section connects an open storage space with three documented Solidity prototypes: OpenAttachmentSpace, VerachelOpenVault and OpenVesselSchema. The public article describes contributions, versions and assigned permissions.",
-      "ru": "Существующий раздел VERACHEL соединяет открытое пространство для хранения с тремя документированными прототипами Solidity: OpenAttachmentSpace, VerachelOpenVault и OpenVesselSchema. Публичная статья описывает вклады, версии и назначенные разрешения."
     },
     "The existing card defines the project role and leaves further development open.": {
       "en": "The existing card defines the project role and leaves further development open.",
@@ -7192,8 +6596,8 @@
       "en": "The linked source or project page develops GITCOIN · GTC further. This profile is a shared entry point that retains that context; external project names do not establish participation in HALVETH.",
       "ru": "Этот профиль является общей точкой входа, которая сохраняет этот контекст; внешние названия проектов не устанавливают участие в HALVETH."
     },
-    "The linked source or project page develops JURI further. This profile is a shared entry point that retains that context; external project names do not establish participation in HALVETH.": {
-      "en": "The linked source or project page develops JURI further. This profile is a shared entry point that retains that context; external project names do not establish participation in HALVETH.",
+    "The linked source or project page develops GOALVIEW further. This profile is a shared entry point that retains that context; external project names do not establish participation in HALVETH.": {
+      "en": "The linked source or project page develops GOALVIEW further. This profile is a shared entry point that retains that context; external project names do not establish participation in HALVETH.",
       "ru": "Этот профиль является общей точкой входа, которая сохраняет этот контекст; внешние названия проектов не устанавливают участие в HALVETH."
     },
     "The linked source or project page develops KONTEXT-PRISMA further. This profile is a shared entry point that retains that context; external project names do not establish participation in HALVETH.": {
@@ -7236,9 +6640,9 @@
       "en": "The proposed continuation keeps accountability and change together. It is an original narrative alternative, clearly separated from the released story.",
       "ru": "Предлагаемое продолжение сохраняет подотчетность и изменяется вместе. Это оригинальная повествовательная альтернатива, четко отделенная от опубликованной истории."
     },
-    "The public garden register has its own version containing JURI, RACHEL, ASTER, ALI and K. The current local register contains 35 perspectives. These are distinct lists. ROSE and ROSA remain separate entries; newly requested names retain open role descriptions.": {
-      "en": "The public garden register has its own version containing JURI, RACHEL, ASTER, ALI and K. The current local register contains 35 perspectives. These are distinct lists. ROSE and ROSA remain separate entries; newly requested names retain open role descriptions.",
-      "ru": "Реестр общественных садов имеет свою версию, содержащую JURI, RACHEL, ASTER, ALI и K. Текущий местный регистр содержит 35 перспектив. Это отдельные списки. ROSE и ROSA остаются отдельными записями; вновь запрошенные имена сохраняют открытые описания ролей."
+    "The public garden register has its own version containing GOALVIEW, HANDOFF, TRACEVIEW, LOCALRULE and K. The current local register contains 35 perspectives. These are distinct lists. RESERVE01 and RELATIONVIEW remain separate entries; newly requested names retain open role descriptions.": {
+      "en": "The public garden register has its own version containing GOALVIEW, HANDOFF, TRACEVIEW, LOCALRULE and K. The current local register contains 35 perspectives. These are distinct lists. RESERVE01 and RELATIONVIEW remain separate entries; newly requested names retain open role descriptions.",
+      "ru": "Реестр общественных садов имеет свою версию, содержащую GOALVIEW, HANDOFF, TRACEVIEW, LOCALRULE и K. Текущий местный регистр содержит 35 перспектив. Это отдельные списки. RESERVE01 и RELATIONVIEW остаются отдельными записями; вновь запрошенные имена сохраняют открытые описания ролей."
     },
     "The published": {
       "en": "The published",
@@ -7247,14 +6651,6 @@
     "The receipt could not be created. Check the file and label; invalid control characters are not allowed.": {
       "en": "Check the file and label; invalid control characters are not allowed.",
       "ru": "Проверьте файл и ярлык; недействительные контрольные символы не допускаются."
-    },
-    "The reviewed Verachel-Open-Vault contains the Solidity prototypes": {
-      "en": "The reviewed Verachel-Open-Vault contains the Solidity prototypes",
-      "ru": "Верашель-Открытое хранилище содержит прототипы Solidity"
-    },
-    "The reviewed vault contains OpenAttachmentSpace, VerachelOpenVault, and OpenVesselSchema. Storage alone is not execution; this website does not execute a contract.": {
-      "en": "The reviewed vault contains OpenAttachmentSpace, VerachelOpenVault, and OpenVesselSchema. Storage alone is not execution; this website does not execute a contract.",
-      "ru": "Обзорное хранилище содержит OpenAttachmentSpace, VerachelOpenVault и OpenVesselSchema. Хранение само по себе не является исполнением; этот веб-сайт не выполняет контракт."
     },
     "The same shortened string can be recovered to different full cells from different reference locations. This is prefix recovery, not a second Earth.": {
       "en": "The same shortened string can be recovered to different full cells from different reference sites.",
@@ -7292,9 +6688,9 @@
       "en": "These separate snapshots describe their respective sources at the recorded times. A confirmed block, the reason for removal and ownership remain unresolved. A new source snapshot can support a fresh review.",
       "ru": "Эти отдельные снимки описывают свои соответствующие источники в записанное время. Подтвержденный блок, причина удаления и право собственности остаются нерешенными. Новый снимок источника может поддержать свежий обзор."
     },
-    "This display name was requested for the interface. It does not identify a private individual. ROSE and ROSA are separate entries.": {
-      "en": "This display name was requested for the interface. It does not identify a private individual. ROSE and ROSA are separate entries.",
-      "ru": "Это имя дисплея было запрошено для интерфейса. Он не идентифицирует частное лицо. ROSE и ROSA являются отдельными записями."
+    "This display name was requested for the interface. It does not identify a private individual. RESERVE01 and RELATIONVIEW are separate entries.": {
+      "en": "This display name was requested for the interface. It does not identify a private individual. RESERVE01 and RELATIONVIEW are separate entries.",
+      "ru": "Это имя дисплея было запрошено для интерфейса. Он не идентифицирует частное лицо. RESERVE01 и RELATIONVIEW являются отдельными записями."
     },
     "This editorial profile was assembled on 16 September 2026. Existing project text, interpretation and explicitly identified new design questions remain distinct. Its source list describes the material connected here, not a complete search of every private archive.": {
       "en": "This editorial profile was assembled on 16 September 2026. Existing project text, interpretation and explicitly identified new design questions remain distinct. Its source list describes the material connected here, not a complete search of every private archive.",
@@ -7320,13 +6716,13 @@
       "en": "This profile brings together the existing role, garden article and source manifest. Further theses remain connected to their own sources and gain a readable route back to the shared project.",
       "ru": "Этот профиль объединяет существующую роль, статью о саде и манифест источника.Дальнейшие тезисы остаются связанными с собственными источниками и получают читаемый маршрут обратно в общий проект."
     },
-    "This profile makes the existing ALI card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing ALI card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
-      "ru": "Этот профиль делает доступной существующую карту ALI. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
+    "This profile makes the existing LOCALRULE card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing LOCALRULE card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+      "ru": "Этот профиль делает доступной существующую карту LOCALRULE. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing ALYEN card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing ALYEN card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
-      "ru": "Этот профиль делает доступной существующую карту ALYEN. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
+    "This profile makes the existing EXTERNALVIEW card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing EXTERNALVIEW card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+      "ru": "Этот профиль делает доступной существующую карту EXTERNALVIEW. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
     "This profile makes the existing ANTI card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
       "en": "This profile makes the existing ANTI card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
@@ -7336,56 +6732,56 @@
       "en": "This profile makes the existing CELSIUS card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
       "ru": "Этот профиль делает доступной существующую карту CELSIUS. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing ELYR card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing ELYR card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
-      "ru": "Этот профиль делает доступной существующую карту ELYR. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
+    "This profile makes the existing PLAINTEXT card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing PLAINTEXT card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+      "ru": "Этот профиль делает доступной существующую карту PLAINTEXT. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing EVE card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing EVE card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
-      "ru": "Этот профиль делает доступной существующую карту EVE. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
+    "This profile makes the existing RECORDID card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing RECORDID card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+      "ru": "Этот профиль делает доступной существующую карту RECORDID. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing JAN card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing JAN card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
-      "ru": "Данный профиль делает доступной существующую карту JAN. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
+    "This profile makes the existing ARCHIVE03 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing ARCHIVE03 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+      "ru": "Данный профиль делает доступной существующую карту ARCHIVE03. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing JUNO card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing JUNO card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
-      "ru": "Этот профиль делает доступной существующую карту JUNO. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
+    "This profile makes the existing VIEWPOINT card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing VIEWPOINT card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+      "ru": "Этот профиль делает доступной существующую карту VIEWPOINT. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
     "This profile makes the existing K card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
       "en": "This profile makes the existing K card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
       "ru": "Этот профиль делает доступной существующую карту K. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing LEO card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing LEO card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
-      "ru": "Этот профиль делает доступной существующую карту LEO. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
+    "This profile makes the existing ARCHIVE01 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing ARCHIVE01 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+      "ru": "Этот профиль делает доступной существующую карту ARCHIVE01. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing LIA card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing LIA card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
-      "ru": "Этот профиль делает доступной существующую карту LIA. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
+    "This profile makes the existing ARCHIVE02 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing ARCHIVE02 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+      "ru": "Этот профиль делает доступной существующую карту ARCHIVE02. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing LUCIFER card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing LUCIFER card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
-      "ru": "Этот профиль делает доступной существующую карту LUCIFER. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
+    "This profile makes the existing TRANSFORMATIONVIEW card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing TRANSFORMATIONVIEW card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+      "ru": "Этот профиль делает доступной существующую карту TRANSFORMATIONVIEW. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing MASCHA card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing MASCHA card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
-      "ru": "Этот профиль делает доступной существующую карту MASCHA. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
+    "This profile makes the existing RESERVE03 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing RESERVE03 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+      "ru": "Этот профиль делает доступной существующую карту RESERVE03. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing MICA card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing MICA card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
-      "ru": "Этот профиль делает доступной существующую карту MICA. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
+    "This profile makes the existing NETVIEW card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing NETVIEW card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+      "ru": "Этот профиль делает доступной существующую карту NETVIEW. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing NARA card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing NARA card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
-      "ru": "Этот профиль делает доступной существующую карту NARA. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
+    "This profile makes the existing TOOLVIEW card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing TOOLVIEW card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+      "ru": "Этот профиль делает доступной существующую карту TOOLVIEW. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing NIKO card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing NIKO card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+    "This profile makes the existing ARCHIVE07 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing ARCHIVE07 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
       "ru": "Этот профиль делает доступной существующую карту НИКО. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing OMI card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing OMI card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+    "This profile makes the existing ARCHIVE05 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing ARCHIVE05 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
       "ru": "Этот профиль делает доступной существующую карту ОМИ. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
     "This profile makes the existing PATCH card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
@@ -7396,21 +6792,21 @@
       "en": "This profile makes the existing PFLANZE card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
       "ru": "Этот профиль делает доступной существующую карту PFLANZE. Привязанные сюда источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing RACHEL card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing RACHEL card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
-      "ru": "Этот профиль делает доступной существующую карту RACHEL. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
+    "This profile makes the existing HANDOFF card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing HANDOFF card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+      "ru": "Этот профиль делает доступной существующую карту HANDOFF. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing ROSE card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing ROSE card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
-      "ru": "Этот профиль делает доступной существующую карту ROSE. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
+    "This profile makes the existing RESERVE01 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing RESERVE01 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+      "ru": "Этот профиль делает доступной существующую карту RESERVE01. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing SAEL card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing SAEL card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
-      "ru": "Этот профиль делает доступной существующую карту SAEL. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
+    "This profile makes the existing ARCHIVE08 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing ARCHIVE08 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+      "ru": "Этот профиль делает доступной существующую карту ARCHIVE08. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing SARA card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing SARA card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
-      "ru": "Этот профиль делает доступной существующую карту SARA. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
+    "This profile makes the existing ARCHIVE04 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing ARCHIVE04 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+      "ru": "Этот профиль делает доступной существующую карту ARCHIVE04. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
     "This profile makes the existing SCHWAMM card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
       "en": "This profile makes the existing SCHWAMM card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
@@ -7420,29 +6816,29 @@
       "en": "This profile makes the existing SCHWARM card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
       "ru": "Этот профиль делает доступной существующую карту SCHWARM. Соединенные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing SERA card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing SERA card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
-      "ru": "Этот профиль делает доступной существующую карту SERA. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
+    "This profile makes the existing IMAGEVIEW card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing IMAGEVIEW card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+      "ru": "Этот профиль делает доступной существующую карту IMAGEVIEW. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing SINA card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing SINA card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
-      "ru": "Этот профиль делает доступной существующую карту SINA. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
+    "This profile makes the existing RESERVE02 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing RESERVE02 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+      "ru": "Этот профиль делает доступной существующую карту RESERVE02. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing TESS card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing TESS card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
-      "ru": "Этот профиль делает доступной существующую карту TESS. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
+    "This profile makes the existing ARCHIVE06 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing ARCHIVE06 card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+      "ru": "Этот профиль делает доступной существующую карту ARCHIVE06. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing VAEL card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+    "This profile makes the existing FICTIONVIEW card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
       "en": "The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
       "ru": "Связанные здесь источники не дают более полной истории происхождения.Новые тексты могут быть добавлены как датированные вклады, не представляя их как восстановленный исторический материал."
     },
-    "This profile makes the existing VENARA card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing VENARA card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
-      "ru": "Этот профиль делает доступной существующую карту VENARA. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
+    "This profile makes the existing OPENVIEW card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing OPENVIEW card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+      "ru": "Этот профиль делает доступной существующую карту OPENVIEW. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
-    "This profile makes the existing YURI card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
-      "en": "This profile makes the existing YURI card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
-      "ru": "Этот профиль делает доступной существующую карту YURI. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
+    "This profile makes the existing FOCUSVIEW card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
+      "en": "This profile makes the existing FOCUSVIEW card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
+      "ru": "Этот профиль делает доступной существующую карту FOCUSVIEW. Связанные здесь источники не предоставляют более полную историю происхождения. Новые тексты могут быть добавлены в виде датированных вкладов без представления их в качестве восстановленного исторического материала."
     },
     "This profile makes the existing ZÜNDKERZE card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.": {
       "en": "This profile makes the existing ZÜNDKERZE card accessible. The sources connected here do not provide a fuller origin story. New texts can be added as dated contributions without presenting them as recovered historical material.",
@@ -7668,45 +7064,21 @@
       "en": "Users retain their rights in posted content. The terms require the necessary rights or an applicable legal exception and grant Pinterest a broad platform licence.",
       "ru": "Пользователи сохраняют свои права в размещенном контенте.Условия требуют необходимых прав или применимого юридического исключения и предоставляют Pinterest широкую лицензию платформы."
     },
-    "VAEL": {
-      "en": "VAEL",
-      "ru": "VAEL"
+    "FICTIONVIEW": {
+      "en": "FICTIONVIEW",
+      "ru": "FICTIONVIEW"
     },
-    "VAEL · HALVETH": {
-      "en": "VAEL · HALVETH",
+    "FICTIONVIEW · HALVETH": {
+      "en": "FICTIONVIEW · HALVETH",
       "ru": "ВАЭЛЬ · СВОБОДА"
     },
-    "VALENTINA": {
-      "en": "VALENTINA",
-      "ru": "Валентина"
+    "OPENVIEW": {
+      "en": "OPENVIEW",
+      "ru": "OPENVIEW"
     },
-    "VENARA": {
-      "en": "VENARA",
-      "ru": "VENARA"
-    },
-    "VENARA · HALVETH": {
-      "en": "VENARA · HALVETH",
-      "ru": "VENARA · HALVETH"
-    },
-    "VERA": {
-      "en": "VERA",
-      "ru": "Вера"
-    },
-    "VERACHEL": {
-      "en": "VERACHEL",
-      "ru": "VERACHEL"
-    },
-    "VERACHEL · HALVETH": {
-      "en": "HALVETH HALVETH",
-      "ru": "HALVETH HALVETH (лат.)"
-    },
-    "VERACHEL · OFFENES NAMENSFELD": {
-      "en": "CHARGE · OPEN NAME FIELD",
-      "ru": "CHARGE · ОТКРЫТЫЕ ИМЕНА"
-    },
-    "VERACHEL · OPEN NAME FIELD": {
-      "en": "Open Name Field",
-      "ru": "Поле открытых имен"
+    "OPENVIEW · HALVETH": {
+      "en": "OPENVIEW · HALVETH",
+      "ru": "OPENVIEW · HALVETH"
     },
     "VERTRAUEN WÄCHST": {
       "en": "CONFIDENTIAL GROWTH",
@@ -7743,22 +7115,6 @@
     "Vatican News.": {
       "en": "Vatican News.",
       "ru": "Новости Ватикана."
-    },
-    "Verachel-Open-Vault · drei lokal gelesene Solidity-Quelldateien, 12.09.2026.": {
-      "en": "Verachel-Open-Vault · three locally read Solidity source files, 12.09.2026.",
-      "ru": "Verachel-Open-Vault · три локально прочитанных исходных файла Solidity, 12.09.2026."
-    },
-    "Verachel-Open-Vault · three Solidity source files read locally, 12.09.2026.": {
-      "en": "Verachel-Open-Vault · three Solidity source files read locally, 12.09.2026.",
-      "ru": "Verachel-Open-Vault · три исходных файла Solidity, 12.09.2026."
-    },
-    "Verachel-Open-Vault: local project documentation, 12.09.2026.": {
-      "en": "Verachel Open Vault: local project documentation, 12.09.2026.",
-      "ru": "Verachel Open Vault: локальная проектная документация, 12.09.2026."
-    },
-    "Verachel-Open-Vault: lokale Projektdokumentation, 12.09.2026.": {
-      "en": "Verachel Open Vault: local project documentation, 12.09.2026.",
-      "ru": "Verachel Open Vault: локальная проектная документация, 12.09.2026."
     },
     "Verfolgt Fluss, Sprache, Uebersetzung, bewegte Provenienz, Erinnerung und Trägerwechsel.": {
       "en": "Tracks flow, language, translation, moving provenance, memory and change of means.",
@@ -8252,18 +7608,6 @@
       "en": "Choose a maximum of eight pictures. The selection has not changed.",
       "ru": "Выберите максимум восемь картинок. Выбор не изменился."
     },
-    "XIMENA": {
-      "en": "XIMENA",
-      "ru": "XIMENA"
-    },
-    "YARA": {
-      "en": "YARA",
-      "ru": "Яра"
-    },
-    "YASMIN": {
-      "en": "YASMINE",
-      "ru": "Ясмин"
-    },
     "YOUR IMPRINT": {
       "en": "Your Imprint",
       "ru": "Ваш отпечаток"
@@ -8272,16 +7616,12 @@
       "en": "Your Perspective",
       "ru": "Ваша перспектива"
     },
-    "YUNA": {
-      "en": "YUNA",
-      "ru": "ЮНА"
+    "FOCUSVIEW": {
+      "en": "FOCUSVIEW",
+      "ru": "FOCUSVIEW"
     },
-    "YURI": {
-      "en": "YURI",
-      "ru": "YURI"
-    },
-    "YURI · HALVETH": {
-      "en": "YURI · HALVETH",
+    "FOCUSVIEW · HALVETH": {
+      "en": "FOCUSVIEW · HALVETH",
       "ru": "ЮРИ · СПАСТЬ"
     },
     "You can prepare a receipt without a wallet. An optional connection below adds the displayed account and network to the local record.": {
@@ -8327,14 +7667,6 @@
     "Z · Half-turn": {
       "en": "Z · Half-turn",
       "ru": "Z – полуповорот"
-    },
-    "ZARA": {
-      "en": "ZARA",
-      "ru": "Зара"
-    },
-    "ZOE": {
-      "en": "ZOE",
-      "ru": "Зои"
     },
     "ZUHÖREN IST MUT": {
       "en": "Hearing is courage",
@@ -8437,7 +7769,7 @@
       "ru": "Два источника, два наблюдения."
     },
     "ZÜNDKERZE": {
-      "en": "ZÜNDKERZE",
+      "en": "SPARK PLUG",
       "ru": "ZÜNDKERZE"
     },
     "ZÜNDKERZE · HALVETH": {
@@ -8780,10 +8112,6 @@
       "en": "vB",
       "ru": "ВВВ"
     },
-    "verachelNameField": {
-      "en": "NameField",
-      "ru": "ИмяПоле"
-    },
     "von AIHASTO.": {
       "en": "by AIHASTO.",
       "ru": "АИХАСТО."
@@ -8864,8 +8192,8 @@
       "en": "Loading public data set ...",
       "ru": "Загрузка общедоступного набора данных..."
     },
-    "Öffentlicher HALVETH-Garten: JURI; YURI bleibt als historisches Registerlabel sichtbar.": {
-      "en": "Public HALVETH Garden: JURI; YURI remains visible as a historical register label.",
+    "Öffentlicher HALVETH-Garten: GOALVIEW; FOCUSVIEW bleibt als historisches Registerlabel sichtbar.": {
+      "en": "Public HALVETH Garden: GOALVIEW; FOCUSVIEW remains visible as a historical register label.",
       "ru": "Сад общественного спасения: ЮРИ; ЮРИ остается видимым в качестве исторического знака регистрации."
     },
     "Öffentlicher Stand mit fünf Records; die neun historischen Linsen stammen aus dem gesondert gebundenen Gesprächssnapshot.": {
@@ -9052,10 +8380,6 @@
       "en": "results",
       "ru": "результатов"
     },
-    "Juri": {
-      "en": "Juri",
-      "ru": "Juri"
-    },
     "Software": {
       "en": "Software",
       "ru": "Программы"
@@ -9167,6 +8491,142 @@
     "Portal Chess Challenge öffnen": {
       "en": "Open the Portal Chess challenge",
       "ru": "Открыть задачу «Портальные шахматы»"
+    },
+    "Wiederaufnahme": {
+      "en": "Resume work",
+      "ru": "Возобновление"
+    },
+    "Lokale Regeln": {
+      "en": "Local rules",
+      "ru": "Локальные правила"
+    },
+    "Fragestellung": {
+      "en": "Research question",
+      "ru": "Вопрос исследования"
+    },
+    "Quellenvergleich": {
+      "en": "Source comparison",
+      "ru": "Сравнение источников"
+    },
+    "Klartext": {
+      "en": "Plain language",
+      "ru": "Понятный язык"
+    },
+    "Werkzeuge": {
+      "en": "Tools",
+      "ru": "Инструменты"
+    },
+    "Frühe Signale": {
+      "en": "Early signals",
+      "ru": "Ранние сигналы"
+    },
+    "Beziehungen": {
+      "en": "Relationships",
+      "ru": "Связи"
+    },
+    "Zeitverlauf": {
+      "en": "Timeline",
+      "ru": "Хронология"
+    },
+    "Geometrie": {
+      "en": "Geometry",
+      "ru": "Геометрия"
+    },
+    "Übertragung": {
+      "en": "Transfer",
+      "ru": "Передача"
+    },
+    "Fehlende Angaben": {
+      "en": "Missing information",
+      "ru": "Недостающие сведения"
+    },
+    "Umgebung": {
+      "en": "Context",
+      "ru": "Контекст"
+    },
+    "Transformation": {
+      "en": "Transformation",
+      "ru": "Преобразование"
+    },
+    "Offene Rolle": {
+      "en": "Open role",
+      "ru": "Открытая роль"
+    },
+    "Blickwinkel": {
+      "en": "Viewpoint",
+      "ru": "Точка зрения"
+    },
+    "Netzwerk": {
+      "en": "Network",
+      "ru": "Сеть"
+    },
+    "Außenperspektive": {
+      "en": "Outside view",
+      "ru": "Взгляд извне"
+    },
+    "Fiktion": {
+      "en": "Fiction",
+      "ru": "Вымысел"
+    },
+    "Archiv · 01": {
+      "en": "Archive · 01",
+      "ru": "Архив · 01"
+    },
+    "Archiv · 02": {
+      "en": "Archive · 02",
+      "ru": "Архив · 02"
+    },
+    "Archiv · 03": {
+      "en": "Archive · 03",
+      "ru": "Архив · 03"
+    },
+    "Archiv · 04": {
+      "en": "Archive · 04",
+      "ru": "Архив · 04"
+    },
+    "Archiv · 05": {
+      "en": "Archive · 05",
+      "ru": "Архив · 05"
+    },
+    "Archiv · 06": {
+      "en": "Archive · 06",
+      "ru": "Архив · 06"
+    },
+    "Archiv · 07": {
+      "en": "Archive · 07",
+      "ru": "Архив · 07"
+    },
+    "Bildperspektive": {
+      "en": "Image perspective",
+      "ru": "Перспектива изображения"
+    },
+    "Archiv · 08": {
+      "en": "Archive · 08",
+      "ru": "Архив · 08"
+    },
+    "Zielsetzung": {
+      "en": "Goal setting",
+      "ru": "Постановка цели"
+    },
+    "Arbeitsprotokoll": {
+      "en": "Work log",
+      "ru": "Журнал работы"
+    },
+    "Offener Platz · 01": {
+      "en": "Open slot · 01",
+      "ru": "Свободное место · 01"
+    },
+    "Offener Platz · 02": {
+      "en": "Open slot · 02",
+      "ru": "Свободное место · 02"
+    },
+    "Offener Platz · 03": {
+      "en": "Open slot · 03",
+      "ru": "Свободное место · 03"
+    },
+    "Eintragskennung": {
+      "en": "Record identifier",
+      "ru": "Код записи"
     }
   },
   "curation": {

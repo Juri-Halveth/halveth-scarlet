@@ -57,7 +57,7 @@ test('save validation strips unrelated properties, rejects malformed states and 
 });
 test('all current identities are reused, and all six bilingual books and UI dictionaries are complete',async()=>{
   const {COPY,BOOKS}=await load('content.mjs'),{REGIONS}=await load('core.mjs');
-  assert.equal(ids.size,registry.window.HalvethUniverse.entities.length);for(const id of ['scarlet','dormammu','lucinet','halveth','rachel','verachel','mira','mita','portal-chess'])assert.ok(ids.has(id));
+  assert.equal(ids.size,registry.window.HalvethUniverse.entities.length);for(const id of ['scarlet','dormammu','lucinet','halveth','handoff','worklog','earlysignal','mita','portal-chess'])assert.ok(ids.has(id));
   assert.deepEqual(Object.keys(COPY.de).sort(),Object.keys(COPY.en).sort());
   assert.equal(BOOKS.length,6);assert.equal(REGIONS.length,6);
   for(const b of BOOKS)for(const l of ['de','en'])assert.ok(b[l][2].length>160);

@@ -25,14 +25,14 @@ You have not come to complete a prophecy. You have come because three contradict
 The archive of conflicting witnesses
 Neral lays out three scrolls: a ferry log, a displaced resident's testimony and an incomplete sketch. None speaks for the entire world.
 The ferry reached the harbour. Neral remembers a rescue; the resident remembers a closed landing. The missing page might change both accounts, but a missing page is not a verdict.
-VERACHEL asks: "Whose silence have we mistaken for agreement?"
+WORKLOG asks: "Whose silence have we mistaken for agreement?"
 * [Keep the conflicting scrolls visible together.]
   ~ wissen += 1
   You attach origins and gaps to each scroll. The archive becomes harder to read and harder to misuse.
   -> krater
 * [Let the residents add a chronicle of their own.]
   ~ freiheit += 1
-  Space for new voices opens between the old scrolls. MIRA reads one; MITA retains her own story. Similar names do not make them the same character.
+  Space for new voices opens between the old scrolls. EARLYSIGNAL reads one; MITA retains her own story. Similar names do not make them the same character.
   -> krater
 * [Preserve the fragile originals and read from copies.]
   ~ fuersorge += 1
@@ -78,7 +78,7 @@ Aven's book offers three trials. In ASHBOUND they are game actions. In the neigh
 * [Try several futures with a copy.]
   ~ freiheit += 1
   ~ wissen += 1
-  Three stones fall differently inside the model. Outside, none has fallen. VERACHEL keeps the records separate.
+  Three stones fall differently inside the model. Outside, none has fallen. WORKLOG keeps the records separate.
   -> garten
 
 === garten ===
@@ -86,7 +86,7 @@ Aven's book offers three trials. In ASHBOUND they are game actions. In the neigh
 # chapter:5
 Sixty-nine perspectives
 Miora places chairs in the garden for many perspectives. The residents remain their own characters; the archive keeps other names from the constellation separate.
-RACHEL asks about the next step. LUCINET asks about connections. HALVETH asks about sources. Scarlet asks about the possibility nobody has been able to try.
+HANDOFF asks about the next step. LUCINET asks about connections. HALVETH asks about sources. Scarlet asks about the possibility nobody has been able to try.
 Their answers do not automatically agree. That is why each decision should retain a way back.
 * [Publish the sources and invite counterproposals.]
   ~ wissen += 1

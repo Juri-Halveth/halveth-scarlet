@@ -47,7 +47,7 @@ const ids = new Set();
 const sourceId = "source-master-summary";
 const inventoryLinks = {
   lucinet: ["H", "K", "W"],
-  rachel: ["P", "K"],
+  handoff: ["P", "K"],
   pflanze: ["F", "W"],
   scarlet: ["Z", "G"],
   jarvis: ["L", "O"],
@@ -62,7 +62,7 @@ const inventoryLinks = {
   zuendkerze: ["S", "P"],
   "context-prism": ["E", "H"],
   "pi-treffpunkte": ["H", "R"],
-  verachel: ["P", "A"],
+  worklog: ["P", "A"],
 };
 const testPaths = [
   "tests/entity-signatures.test.mjs",
@@ -74,8 +74,8 @@ const sharedCode = [
   "assets/entity-signature-ui.mjs",
   "assets/entity-world-model.mjs",
 ];
-const inventorySourceCommit = "0eee33faa4a53ca595c4c21185b0fe097579c937";
-const inventoryRecordedAt = "2026-11-27T22:45:54Z";
+const inventorySourceCommit = "dda07f06dc269d366ff64329d1b2cc7cab629585";
+const inventoryRecordedAt = "2027-01-01T20:48:48Z";
 const boundFile = (p) => ({ path: p, sha256: hash(read(p)) });
 const inventory = registry.entities.map((e) => {
   if (ids.has(e.id)) throw Error("Duplicate profile ID");

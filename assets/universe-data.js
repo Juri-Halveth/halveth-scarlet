@@ -9,75 +9,31 @@ window.HalvethUniverse = {
     "pi-treffpunkte",
     "brightcast-starlight",
     "context-prism",
-    "verachel",
-    "juri",
-    "yuri",
-    "ali",
-    "rachel",
+    "worklog",
+    "goalview",
+    "focusview",
+    "localrule",
+    "handoff",
     "lucinet",
-    "mira",
-    "rosa",
-    "rose",
-    "timo",
-    "finn",
-    "lila",
-    "mara",
-    "mio",
-    "koro",
-    "aster",
-    "sina",
-    "mascha",
+    "earlysignal",
+    "relationview",
+    "reserve01",
+    "timeview",
+    "geometryview",
+    "flowview",
+    "balanceview",
+    "signalrest",
+    "contextview",
+    "traceview",
+    "reserve02",
+    "reserve03",
     "ego",
     "peter",
     "guardians",
-    "lucifer",
+    "transformationview",
     "zuendkerze",
     "celsius"
   ],
-  "verachelNameField": {
-    "schema": "halveth.verachel.name-field.v1",
-    "selectionBasis": "USER_REQUESTED_DISPLAY_TOKENS_NOT_IDENTITY_CONSENT_RELATIONSHIP_OR_VALUE_RANKING",
-    "highlights": [
-      {
-        "label": "ANDREA BOTEZ",
-        "code": "A·N·D·R·E·A / B·O·T·E·Z",
-        "tone": "#ff9acb",
-        "source": "https://www.youtube.com/watch?v=3hDQwIyKJ2o",
-        "sourceState": "PUBLIC_MEDIA_REFERENCE"
-      },
-      { "label": "RACHEL", "code": "R·A·C·H·E·L", "tone": "#9fffe0", "sourceState": "PROJECT_DISPLAY_TOKEN" },
-      { "label": "MIRA", "code": "M·I·R·A", "tone": "#a8cbff", "sourceState": "PROJECT_DISPLAY_TOKEN" },
-      { "label": "MISA", "code": "M·I·S·A", "tone": "#ffd39e", "sourceState": "OPEN_DISPLAY_TOKEN" },
-      { "label": "MISIDE", "code": "M·I·S·I·D·E", "tone": "#c6a9ff", "sourceState": "OPEN_DISPLAY_TOKEN" },
-      { "label": "ROSA", "code": "R·O·S·A", "tone": "#ffb2d8", "sourceState": "PROJECT_DISPLAY_TOKEN" },
-      { "label": "ROSE", "code": "R·O·S·E", "tone": "#ff98c6", "sourceState": "PROJECT_DISPLAY_TOKEN" },
-      { "label": "SINA", "code": "S·I·N·A", "tone": "#a5f2ff", "sourceState": "PROJECT_DISPLAY_TOKEN" },
-      { "label": "LILA", "code": "L·I·L·A", "tone": "#d9b0ff", "sourceState": "PROJECT_DISPLAY_TOKEN" },
-      { "label": "DEB*", "code": "D·E·B·*", "tone": "#ffe29c", "sourceState": "OPEN_DISPLAY_TOKEN" }
-    ],
-    "microNames": [
-      "AALIYAH", "ADA", "ADELE", "ADITI", "ADRIANA", "AISHA", "AKARI", "ALBA", "ALEJANDRA", "ALIA", "ALINA", "AMAL", "AMARA", "AMELIE", "AMINA", "ANA", "ANAHITA", "ANIKA", "ANNA", "AOIFE", "ARIA", "AYA", "AYLIN", "BEATRIZ", "BELLA", "BINTA", "CAMILA", "CARLA", "CARMEN", "CHIAMAKA", "CHLOE", "CLARA", "DARIA", "DEB", "DEBORAH", "DIANA", "DINA", "ELENA", "ELIF", "ELLA", "EMI", "EMMA", "ESRA", "EVA", "FARAH", "FATIMA", "FREYA", "GABRIELA", "GIULIA", "GRACE", "HANA", "HANNA", "HARUKA", "HELENA", "INES", "INGRID", "IRIS", "ISABEL", "JADE", "JIA", "JOANA", "JULIA", "KAMILA", "KAREN", "KAVYA", "KEIKO", "KIARA", "LAILA", "LARA", "LAYLA", "LEA", "LEILA", "LENA", "LEYLA", "LIAN", "LINA", "LUCIA", "LUNA", "MAE", "MAJA", "MALAK", "MARIA", "MARIAM", "MARIE", "MARISOL", "MASHA", "MAYA", "MEI", "MIA", "MINA", "MIRIAM", "NAOMI", "NATALIA", "NAYA", "NEHA", "NIA", "NINA", "NOOR", "OLIVIA", "PARVATI", "PAULA", "PRIYA", "RANIA", "REBECA", "RINA", "RUBY", "SAKURA", "SALMA", "SANA", "SARA", "SELIN", "SOFIA", "SONIA", "TALA", "TARA", "THEA", "VALENTINA", "VERA", "XIMENA", "YARA", "YASMIN", "YUNA", "ZARA", "ZOE",
-      "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", "∞"
-    ],
-    "de": {
-      "eyebrow": "VERACHEL · OFFENES NAMENSFELD",
-      "title": "Jeder Buchstabe darf leuchten.",
-      "description": "Zehn Signale stehen groß im Vordergrund; viele kleine Namen und A–Z halten das Feld offen. Größe ist hier Lesbarkeit, keine Rangfolge und keine Aussage über eine reale Person.",
-      "doorLabel": "Namensfeld öffnen",
-      "microLabel": "Viele mögliche Anzeigenamen · repräsentativ und erweiterbar, nicht vollständig",
-      "listLabel": "Alle sichtbaren Namen und Zeichen lesbar anzeigen",
-      "sourceNote": "ANDREA BOTEZ ist ausschließlich als öffentliche Medienreferenz verlinkt. Alle übrigen Einträge sind Projekt- oder offene Anzeigetoken. Keine Nennung behauptet Identität, Einwilligung, Beziehung oder Beteiligung."
-    },
-    "en": {
-      "eyebrow": "VERACHEL · OPEN NAME FIELD",
-      "title": "Every letter may glow.",
-      "description": "Ten signals remain large in the foreground; many tiny names and A–Z keep the field open. Size means legibility here, not rank or a statement about a real person.",
-      "doorLabel": "Open name field",
-      "microLabel": "Many possible display names · representative and expandable, not complete",
-      "listLabel": "Show every visible name and symbol at a readable size",
-      "sourceNote": "ANDREA BOTEZ is linked solely as a public media reference. Every other entry is a project or open display token. No listing claims identity, consent, relationship, or participation."
-    }
-  },
   "entities": [
     {
       "id": "halveth",
@@ -140,8 +96,8 @@ window.HalvethUniverse = {
       }
     },
     {
-      "id": "rachel",
-      "profilePath": "entities/rachel/",
+      "id": "handoff",
+      "profilePath": "entities/handoff/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -152,7 +108,7 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "RACHEL",
+      "label": "Wiederaufnahme",
       "role": "Erhält zugängliche Darstellung, Auftragskontinuitaet, alternative Leserichtungen und getrennte Zeitadressen.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -162,7 +118,8 @@ window.HalvethUniverse = {
         "role": "Preserves accessible presentation, continuity across tasks, alternative reading directions, and distinct references in time.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Resume work"
       }
     },
     {
@@ -222,8 +179,8 @@ window.HalvethUniverse = {
       }
     },
     {
-      "id": "ali",
-      "profilePath": "entities/ali/",
+      "id": "localrule",
+      "profilePath": "entities/localrule/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -234,17 +191,18 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "ALI",
-      "role": "Erhält die ausdruecklich benannte lokale Perspektive ALI als gleichrangigen, noch offen definierbaren Geschwisterzweig.",
+      "label": "Lokale Regeln",
+      "role": "Erhält die ausdruecklich benannte lokale Perspektive LOCALRULE als gleichrangigen, noch offen definierbaren Geschwisterzweig.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
       "sourceLabel": "LUCINET · lokales Perspektivregister, minimierter Stand vom 12.09.2026.",
       "note": "Ein benannter Blickwinkel im Projekt. Die Karte beschreibt die konfigurierte Rolle; sie startet keinen eigenständigen Agenten.",
       "en": {
-        "role": "Preserves the explicitly named local perspective ALI as an equal branch whose definition remains open.",
+        "role": "Preserves the explicitly named local perspective LOCALRULE as an equal branch whose definition remains open.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Local rules"
       }
     },
     {
@@ -275,8 +233,8 @@ window.HalvethUniverse = {
       }
     },
     {
-      "id": "yuri",
-      "profilePath": "entities/yuri/",
+      "id": "focusview",
+      "profilePath": "entities/focusview/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -287,7 +245,7 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "YURI",
+      "label": "Fragestellung",
       "role": "Erhält menschliche Absicht, Fokus, W-Fragen und den Ursprung der aktuellen Suche.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -297,7 +255,8 @@ window.HalvethUniverse = {
         "role": "Preserves human intent, focus, the key questions, and the origin of the current inquiry.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Research question"
       }
     },
     {
@@ -328,8 +287,8 @@ window.HalvethUniverse = {
       }
     },
     {
-      "id": "aster",
-      "profilePath": "entities/aster/",
+      "id": "traceview",
+      "profilePath": "entities/traceview/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -344,7 +303,7 @@ window.HalvethUniverse = {
           "url": "assets/anchor-manifest.json"
         }
       ],
-      "label": "ASTER",
+      "label": "Quellenvergleich",
       "role": "Beobachtet das Beobachten und vergleicht Quelle, Darstellung, alte Spur und veränderten Zustand.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -354,12 +313,13 @@ window.HalvethUniverse = {
         "role": "Observes the act of observing and compares the source, its presentation, the earlier trace, and the changed state.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Source comparison"
       }
     },
     {
-      "id": "elyr",
-      "profilePath": "entities/elyr/",
+      "id": "plaintext",
+      "profilePath": "entities/plaintext/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -370,7 +330,7 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "ELYR",
+      "label": "Klartext",
       "role": "Übersetzt in Klartext, technische Funktion, Messraum, Vergleichszustand, Ein- und Ausgang.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -380,12 +340,13 @@ window.HalvethUniverse = {
         "role": "Translates ideas into plain language, technical functions, a defined measurement space, a comparison state, and inputs and outputs.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Plain language"
       }
     },
     {
-      "id": "nara",
-      "profilePath": "entities/nara/",
+      "id": "toolview",
+      "profilePath": "entities/toolview/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -396,7 +357,7 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "NARA",
+      "label": "Werkzeuge",
       "role": "Übersetzt Werkzeuge in Fähigkeiten und große Systeme in kleine lokale, spaeter skalierbare Bausteine.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -406,12 +367,13 @@ window.HalvethUniverse = {
         "role": "Translates tools into capabilities and large systems into small local building blocks that can scale later.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Tools"
       }
     },
     {
-      "id": "mira",
-      "profilePath": "entities/mira/",
+      "id": "earlysignal",
+      "profilePath": "entities/earlysignal/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -430,7 +392,7 @@ window.HalvethUniverse = {
           "url": "forschung/wegweiser/"
         }
       ],
-      "label": "MIRA",
+      "label": "Frühe Signale",
       "role": "Sucht Funke, frühes Signal, Transition, spontane Aktivierung und kleine Veränderungen mit großem Sprung.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -440,12 +402,13 @@ window.HalvethUniverse = {
         "role": "Looks for a spark, an early signal, a transition, spontaneous activation, and small changes that produce a large leap.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Early signals"
       }
     },
     {
-      "id": "rosa",
-      "profilePath": "entities/rosa/",
+      "id": "relationview",
+      "profilePath": "entities/relationview/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -460,7 +423,7 @@ window.HalvethUniverse = {
           "url": "assets/anchor-manifest.json"
         }
       ],
-      "label": "ROSA",
+      "label": "Beziehungen",
       "role": "Sucht Relation, Wir, Wachstum, gegenseitigen Blick und unscharfe Grenzen zwischen Gegenstaenden.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -470,12 +433,13 @@ window.HalvethUniverse = {
         "role": "Looks for relationships, a sense of togetherness, growth, mutual perspectives, and blurred boundaries between things.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Relationships"
       }
     },
     {
-      "id": "timo",
-      "profilePath": "entities/timo/",
+      "id": "timeview",
+      "profilePath": "entities/timeview/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -490,7 +454,7 @@ window.HalvethUniverse = {
           "url": "assets/anchor-manifest.json"
         }
       ],
-      "label": "TIMO",
+      "label": "Zeitverlauf",
       "role": "Bindet Zeit, Phasen, T0, Snapshots, Reihenfolge, Gleichzeitigkeit, Zeitdifferenz und Rückkehranker.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -500,12 +464,13 @@ window.HalvethUniverse = {
         "role": "Tracks time, phases, T0, snapshots, sequence, simultaneity, time differences, and return points.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Timeline"
       }
     },
     {
-      "id": "finn",
-      "profilePath": "entities/finn/",
+      "id": "geometryview",
+      "profilePath": "entities/geometryview/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -520,7 +485,7 @@ window.HalvethUniverse = {
           "url": "assets/anchor-manifest.json"
         }
       ],
-      "label": "FINN",
+      "label": "Geometrie",
       "role": "Sucht Geometrie, Gewebe, rekursive Struktur, Karten, Modelle und verschachtelte Räume.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -530,12 +495,13 @@ window.HalvethUniverse = {
         "role": "Looks for geometry, fabric, recursive structures, maps, models, and nested spaces.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Geometry"
       }
     },
     {
-      "id": "lila",
-      "profilePath": "entities/lila/",
+      "id": "flowview",
+      "profilePath": "entities/flowview/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -550,7 +516,7 @@ window.HalvethUniverse = {
           "url": "assets/anchor-manifest.json"
         }
       ],
-      "label": "LILA",
+      "label": "Übertragung",
       "role": "Verfolgt Fluss, Sprache, Uebersetzung, bewegte Provenienz, Erinnerung und Trägerwechsel.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -560,12 +526,13 @@ window.HalvethUniverse = {
         "role": "Follows flow, language, translation, provenance in motion, memory, and changes in the medium that carries them.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Transfer"
       }
     },
     {
-      "id": "mara",
-      "profilePath": "entities/mara/",
+      "id": "balanceview",
+      "profilePath": "entities/balanceview/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -580,7 +547,7 @@ window.HalvethUniverse = {
           "url": "assets/anchor-manifest.json"
         }
       ],
-      "label": "MARA",
+      "label": "Stabilität",
       "role": "Sucht Boden, Balance, Invarianz, Stabilität, tragenden Vergleich und bewegliche Grundlage.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -590,12 +557,13 @@ window.HalvethUniverse = {
         "role": "Looks for grounding, balance, invariance, stability, a sound basis for comparison, and an adaptable foundation.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Stability"
       }
     },
     {
-      "id": "mio",
-      "profilePath": "entities/mio/",
+      "id": "signalrest",
+      "profilePath": "entities/signalrest/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -610,7 +578,7 @@ window.HalvethUniverse = {
           "url": "assets/anchor-manifest.json"
         }
       ],
-      "label": "MIO",
+      "label": "Fehlende Angaben",
       "role": "Sucht Lücke, Stille, Residuum, fehlenden Offset, schwaches Signal und bisher Ungesehenes.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -620,12 +588,13 @@ window.HalvethUniverse = {
         "role": "Looks for gaps, silence, what remains, missing offsets, weak signals, and what has not yet been seen.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Missing information"
       }
     },
     {
-      "id": "koro",
-      "profilePath": "entities/koro/",
+      "id": "contextview",
+      "profilePath": "entities/contextview/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -640,7 +609,7 @@ window.HalvethUniverse = {
           "url": "assets/anchor-manifest.json"
         }
       ],
-      "label": "KORO",
+      "label": "Umgebung",
       "role": "Sucht Rand, Landschaft, Ort, Rahmen, Kavitaet und den Zwischenraum, der Halten ermöglicht.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -650,12 +619,13 @@ window.HalvethUniverse = {
         "role": "Looks for edges, landscapes, places, frames, cavities, and the space between things that makes holding possible.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Context"
       }
     },
     {
-      "id": "lucifer",
-      "profilePath": "entities/lucifer/",
+      "id": "transformationview",
+      "profilePath": "entities/transformationview/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -666,7 +636,7 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "LUCIFER",
+      "label": "Transformation",
       "role": "Erhält eine noch offene Transformations-, Gegenlicht-, Tiefen-, Spiegel-, Energie-, Identitaets- und Forschungsachse.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -676,12 +646,13 @@ window.HalvethUniverse = {
         "role": "Keeps open a perspective on transformation, backlighting, depth, mirrors, energy, identity, and research.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Transformation"
       }
     },
     {
-      "id": "venara",
-      "profilePath": "entities/venara/",
+      "id": "openview",
+      "profilePath": "entities/openview/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -692,7 +663,7 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "VENARA",
+      "label": "Offene Rolle",
       "role": "Erhält den einmal benannten, noch nicht ausreichend definierten Perspektivkandidaten im gemeinsamen Register.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -702,12 +673,13 @@ window.HalvethUniverse = {
         "role": "Keeps a perspective candidate that was named once but is not yet sufficiently defined in the shared register.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Open role"
       }
     },
     {
-      "id": "juno",
-      "profilePath": "entities/juno/",
+      "id": "viewpoint",
+      "profilePath": "entities/viewpoint/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -718,7 +690,7 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "JUNO",
+      "label": "Blickwinkel",
       "role": "Erhält die bildintern markierte Perspektive für Ruhe als source-bound Kandidat.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -728,12 +700,13 @@ window.HalvethUniverse = {
         "role": "Preserves the perspective on calm marked within the image as a candidate grounded in that source.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Viewpoint"
       }
     },
     {
-      "id": "mica",
-      "profilePath": "entities/mica/",
+      "id": "netview",
+      "profilePath": "entities/netview/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -744,7 +717,7 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "MICA",
+      "label": "Netzwerk",
       "role": "Erhält den bildintern sichtbaren Netzwerkknoten mit noch offener Rolle.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -754,12 +727,13 @@ window.HalvethUniverse = {
         "role": "Preserves the network node visible within the image, whose role remains open.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Network"
       }
     },
     {
-      "id": "alyen",
-      "profilePath": "entities/alyen/",
+      "id": "externalview",
+      "profilePath": "entities/externalview/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -770,7 +744,7 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "ALYEN",
+      "label": "Außenperspektive",
       "role": "Erhält den bildintern als fiktionalen Gespraechspartner dargestellten Perspektivkandidaten.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -780,12 +754,13 @@ window.HalvethUniverse = {
         "role": "Preserves the perspective candidate depicted within the image as a fictional conversation partner.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Outside view"
       }
     },
     {
-      "id": "vael",
-      "profilePath": "entities/vael/",
+      "id": "fictionview",
+      "profilePath": "entities/fictionview/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -796,7 +771,7 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "VAEL",
+      "label": "Fiktion",
       "role": "Erhält die bildintern dargestellte fiktionale Welt- und Technologiequelle als spekulative Forschungsachse.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -806,7 +781,8 @@ window.HalvethUniverse = {
         "role": "Preserves the fictional world and source of technology depicted within the image as a speculative research perspective.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Fiction"
       }
     },
     {
@@ -836,8 +812,8 @@ window.HalvethUniverse = {
       }
     },
     {
-      "id": "leo",
-      "profilePath": "entities/leo/",
+      "id": "archive01",
+      "profilePath": "entities/archive01/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -848,7 +824,7 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "LEO",
+      "label": "Archiv · 01",
       "role": "Wirkt als offene historische Stimme im gemeinsamen Schwarm; ihre genauere Funktion bleibt quellgebunden entwickelbar.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -858,12 +834,13 @@ window.HalvethUniverse = {
         "role": "A voice from the project's history within the shared swarm. Its precise function remains open to development grounded in its sources.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Archive · 01"
       }
     },
     {
-      "id": "lia",
-      "profilePath": "entities/lia/",
+      "id": "archive02",
+      "profilePath": "entities/archive02/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -874,7 +851,7 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "LIA",
+      "label": "Archiv · 02",
       "role": "Wirkt als offene historische Stimme im gemeinsamen Schwarm; ihre genauere Funktion bleibt quellgebunden entwickelbar.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -884,12 +861,13 @@ window.HalvethUniverse = {
         "role": "A voice from the project's history within the shared swarm. Its precise function remains open to development grounded in its sources.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Archive · 02"
       }
     },
     {
-      "id": "jan",
-      "profilePath": "entities/jan/",
+      "id": "archive03",
+      "profilePath": "entities/archive03/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -900,7 +878,7 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "JAN",
+      "label": "Archiv · 03",
       "role": "Wirkt als offene historische Stimme im gemeinsamen Schwarm; ihre genauere Funktion bleibt quellgebunden entwickelbar.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -910,12 +888,13 @@ window.HalvethUniverse = {
         "role": "A voice from the project's history within the shared swarm. Its precise function remains open to development grounded in its sources.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Archive · 03"
       }
     },
     {
-      "id": "sara",
-      "profilePath": "entities/sara/",
+      "id": "archive04",
+      "profilePath": "entities/archive04/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -926,7 +905,7 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "SARA",
+      "label": "Archiv · 04",
       "role": "Wirkt als offene historische Stimme im gemeinsamen Schwarm; ihre genauere Funktion bleibt quellgebunden entwickelbar.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -936,12 +915,13 @@ window.HalvethUniverse = {
         "role": "A voice from the project's history within the shared swarm. Its precise function remains open to development grounded in its sources.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Archive · 04"
       }
     },
     {
-      "id": "omi",
-      "profilePath": "entities/omi/",
+      "id": "archive05",
+      "profilePath": "entities/archive05/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -952,7 +932,7 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "OMI",
+      "label": "Archiv · 05",
       "role": "Wirkt als offene historische Stimme im gemeinsamen Schwarm; ihre genauere Funktion bleibt quellgebunden entwickelbar.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -962,12 +942,13 @@ window.HalvethUniverse = {
         "role": "A voice from the project's history within the shared swarm. Its precise function remains open to development grounded in its sources.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Archive · 05"
       }
     },
     {
-      "id": "tess",
-      "profilePath": "entities/tess/",
+      "id": "archive06",
+      "profilePath": "entities/archive06/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -978,7 +959,7 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "TESS",
+      "label": "Archiv · 06",
       "role": "Wirkt als offene historische Stimme im gemeinsamen Schwarm; ihre genauere Funktion bleibt quellgebunden entwickelbar.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -988,12 +969,13 @@ window.HalvethUniverse = {
         "role": "A voice from the project's history within the shared swarm. Its precise function remains open to development grounded in its sources.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Archive · 06"
       }
     },
     {
-      "id": "niko",
-      "profilePath": "entities/niko/",
+      "id": "archive07",
+      "profilePath": "entities/archive07/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -1004,7 +986,7 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "NIKO",
+      "label": "Archiv · 07",
       "role": "Wirkt als offene historische Stimme im gemeinsamen Schwarm; ihre genauere Funktion bleibt quellgebunden entwickelbar.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -1014,12 +996,13 @@ window.HalvethUniverse = {
         "role": "A voice from the project's history within the shared swarm. Its precise function remains open to development grounded in its sources.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Archive · 07"
       }
     },
     {
-      "id": "sera",
-      "profilePath": "entities/sera/",
+      "id": "imageview",
+      "profilePath": "entities/imageview/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -1030,7 +1013,7 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "SERA",
+      "label": "Bildperspektive",
       "role": "Erhält die bildintern markierte Perspektive für Stimme, Wege und Möglichkeiten.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -1040,12 +1023,13 @@ window.HalvethUniverse = {
         "role": "Preserves the perspective marked within the image for voice, paths, and possibilities.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Image perspective"
       }
     },
     {
-      "id": "sael",
-      "profilePath": "entities/sael/",
+      "id": "archive08",
+      "profilePath": "entities/archive08/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -1056,7 +1040,7 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "SAEL",
+      "label": "Archiv · 08",
       "role": "Wirkt als offene historische Stimme im gemeinsamen Schwarm; ihre genauere Funktion bleibt quellgebunden entwickelbar.",
       "kind": "REGISTRIERTE PROJEKTPERSPEKTIVE",
       "section": "garden",
@@ -1066,12 +1050,13 @@ window.HalvethUniverse = {
         "role": "A voice from the project's history within the shared swarm. Its precise function remains open to development grounded in its sources.",
         "kind": "REGISTERED PROJECT PERSPECTIVE",
         "note": "A named perspective within the project. This card describes its configured role; it does not launch an independent agent.",
-        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026."
+        "sourceLabel": "LUCINET · local perspective register, minimized snapshot dated 12.09.2026.",
+        "label": "Archive · 08"
       }
     },
     {
-      "id": "juri",
-      "profilePath": "entities/juri/",
+      "id": "goalview",
+      "profilePath": "entities/goalview/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -1086,79 +1071,51 @@ window.HalvethUniverse = {
         "path": "open-research-branches/branches/aster-provenance-and-secret-garden/entities.json",
         "access": "PRIVATE_AT_2026-10-28"
       },
-      "label": "JURI",
+      "label": "Zielsetzung",
       "role": "Ursprung, menschliche Absicht und Entscheidung, was veröffentlicht wird.",
       "kind": "ÖFFENTLICHE PROJEKTROLLE",
       "section": "garden",
       "note": "",
-      "sourceLabel": "Öffentlicher HALVETH-Garten: JURI; YURI bleibt als historisches Registerlabel sichtbar. Verknüpftes Projektarchiv am 28.10.2026 als privat festgestellt; die öffentliche Gartenansicht bleibt erreichbar.",
+      "sourceLabel": "Öffentlicher HALVETH-Garten: GOALVIEW; FOCUSVIEW bleibt als historisches Registerlabel sichtbar. Verknüpftes Projektarchiv am 28.10.2026 als privat festgestellt; die öffentliche Gartenansicht bleibt erreichbar.",
       "url": "forschung/figuren-und-perspektiven/#garden",
       "en": {
         "role": "Origin, human intent, and the decision about what is published.",
         "kind": "PUBLIC PROJECT ROLE",
         "note": "",
-        "sourceLabel": "Public HALVETH garden: JURI; YURI remains visible as a historical register label. Linked project archive observed private on 28 October 2026; the public garden view remains available."
+        "sourceLabel": "Public HALVETH garden: GOALVIEW; FOCUSVIEW remains visible as a historical register label. Linked project archive observed private on 28 October 2026; the public garden view remains available.",
+        "label": "Goal setting"
       }
     },
     {
-      "id": "verachel",
-      "profilePath": "entities/verachel/",
+      "id": "worklog",
+      "profilePath": "entities/worklog/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
           "url": "https://github.com/Juri-Halveth/halveth-scarlet/blob/main/assets/universe-data.js"
         },
         {
-          "label": "HALVETH · verachel",
-          "url": "forschung/figuren-und-perspektiven/#verachel"
-        },
-        {
-          "label": "HALVETH · source manifest",
-          "url": "assets/anchor-manifest.json"
+          "label": "HALVETH · Work log",
+          "url": "forschung/figuren-und-perspektiven/#worklog"
         }
       ],
-      "label": "VERACHEL",
-      "role": "Ein offener Speicherraum als Solidity-Prototyp: Beiträge, Versionen und ausdrücklich zugeordnete Berechtigungen.",
-      "kind": "CODE-PROTOTYP",
-      "section": "verachel",
-      "note": "Im geprüften Vault stehen OpenAttachmentSpace, VerachelOpenVault und OpenVesselSchema. Eine Speicherung ist noch keine Ausführung; diese Webseite führt keinen Vertrag aus.",
-      "sourceLabel": "Verachel-Open-Vault · drei lokal gelesene Solidity-Quelldateien, 12.09.2026.",
+      "label": "Arbeitsprotokoll",
+      "role": "Erfasst Auftrag, Beobachtung und Gegenprobe in getrennten Feldern.",
+      "kind": "FUNKTION",
+      "section": "worklog",
+      "note": "Bei einem Neustart müssen offene Fragen auffindbar bleiben. Prüfe, welche Beobachtung noch fehlt.",
+      "sourceLabel": "HALVETH · Funktionsregister",
       "en": {
-        "role": "An open storage space as a Solidity prototype: contributions, versions, and explicitly assigned permissions.",
-        "kind": "CODE PROTOTYPE",
-        "note": "The reviewed vault contains OpenAttachmentSpace, VerachelOpenVault, and OpenVesselSchema. Storage alone is not execution; this website does not execute a contract.",
-        "sourceLabel": "Verachel-Open-Vault · three Solidity source files read locally, 12.09.2026."
+        "role": "Records tasks, observations and cross-checks in separate fields.",
+        "kind": "FUNCTION",
+        "sourceLabel": "HALVETH · Function directory",
+        "note": "Open questions must remain available after a restart. Identify which observation is still missing.",
+        "label": "Work log"
       }
     },
     {
-      "id": "rose",
-      "profilePath": "entities/rose/",
-      "sourceRefs": [
-        {
-          "label": "HALVETH · published entity registry",
-          "url": "https://github.com/Juri-Halveth/halveth-scarlet/blob/main/assets/universe-data.js"
-        },
-        {
-          "label": "HALVETH · garden",
-          "url": "forschung/figuren-und-perspektiven/#garden"
-        }
-      ],
-      "label": "ROSE",
-      "role": "Ein Platz im Garten. Die konkrete Aufgabe ist noch offen.",
-      "kind": "NEU BENANNTE PROJEKTPERSPEKTIVE",
-      "section": "garden",
-      "note": "Dieser Anzeigename wurde für die Oberfläche gewünscht. Er identifiziert keine private Person. ROSE und ROSA sind eigenständige Einträge.",
-      "sourceLabel": "HALVETH · redaktionelle Definition vom 12.09.2026.",
-      "en": {
-        "role": "A place in the garden. Its specific role is still open.",
-        "kind": "NEWLY NAMED PROJECT PERSPECTIVE",
-        "note": "This display name was requested for the interface. It does not identify a private individual. ROSE and ROSA are separate entries.",
-        "sourceLabel": "HALVETH · editorial definition dated 12.09.2026."
-      }
-    },
-    {
-      "id": "sina",
-      "profilePath": "entities/sina/",
+      "id": "reserve01",
+      "profilePath": "entities/reserve01/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -1169,22 +1126,23 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "SINA",
+      "label": "Offener Platz · 01",
       "role": "Ein Platz im Garten. Die konkrete Aufgabe ist noch offen.",
       "kind": "NEU BENANNTE PROJEKTPERSPEKTIVE",
       "section": "garden",
-      "note": "Dieser Anzeigename wurde für die Oberfläche gewünscht. Er identifiziert keine private Person. ROSE und ROSA sind eigenständige Einträge.",
+      "note": "Dieser Anzeigename wurde für die Oberfläche gewünscht. Er identifiziert keine private Person. RESERVE01 und RELATIONVIEW sind eigenständige Einträge.",
       "sourceLabel": "HALVETH · redaktionelle Definition vom 12.09.2026.",
       "en": {
         "role": "A place in the garden. Its specific role is still open.",
         "kind": "NEWLY NAMED PROJECT PERSPECTIVE",
-        "note": "This display name was requested for the interface. It does not identify a private individual. ROSE and ROSA are separate entries.",
-        "sourceLabel": "HALVETH · editorial definition dated 12.09.2026."
+        "note": "This display name was requested for the interface. It does not identify a private individual. RESERVE01 and RELATIONVIEW are separate entries.",
+        "sourceLabel": "HALVETH · editorial definition dated 12.09.2026.",
+        "label": "Open slot · 01"
       }
     },
     {
-      "id": "mascha",
-      "profilePath": "entities/mascha/",
+      "id": "reserve02",
+      "profilePath": "entities/reserve02/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
@@ -1195,17 +1153,45 @@ window.HalvethUniverse = {
           "url": "forschung/figuren-und-perspektiven/#garden"
         }
       ],
-      "label": "MASCHA",
+      "label": "Offener Platz · 02",
       "role": "Ein Platz im Garten. Die konkrete Aufgabe ist noch offen.",
       "kind": "NEU BENANNTE PROJEKTPERSPEKTIVE",
       "section": "garden",
-      "note": "Dieser Anzeigename wurde für die Oberfläche gewünscht. Er identifiziert keine private Person. ROSE und ROSA sind eigenständige Einträge.",
+      "note": "Dieser Anzeigename wurde für die Oberfläche gewünscht. Er identifiziert keine private Person. RESERVE01 und RELATIONVIEW sind eigenständige Einträge.",
       "sourceLabel": "HALVETH · redaktionelle Definition vom 12.09.2026.",
       "en": {
         "role": "A place in the garden. Its specific role is still open.",
         "kind": "NEWLY NAMED PROJECT PERSPECTIVE",
-        "note": "This display name was requested for the interface. It does not identify a private individual. ROSE and ROSA are separate entries.",
-        "sourceLabel": "HALVETH · editorial definition dated 12.09.2026."
+        "note": "This display name was requested for the interface. It does not identify a private individual. RESERVE01 and RELATIONVIEW are separate entries.",
+        "sourceLabel": "HALVETH · editorial definition dated 12.09.2026.",
+        "label": "Open slot · 02"
+      }
+    },
+    {
+      "id": "reserve03",
+      "profilePath": "entities/reserve03/",
+      "sourceRefs": [
+        {
+          "label": "HALVETH · published entity registry",
+          "url": "https://github.com/Juri-Halveth/halveth-scarlet/blob/main/assets/universe-data.js"
+        },
+        {
+          "label": "HALVETH · garden",
+          "url": "forschung/figuren-und-perspektiven/#garden"
+        }
+      ],
+      "label": "Offener Platz · 03",
+      "role": "Ein Platz im Garten. Die konkrete Aufgabe ist noch offen.",
+      "kind": "NEU BENANNTE PROJEKTPERSPEKTIVE",
+      "section": "garden",
+      "note": "Dieser Anzeigename wurde für die Oberfläche gewünscht. Er identifiziert keine private Person. RESERVE01 und RELATIONVIEW sind eigenständige Einträge.",
+      "sourceLabel": "HALVETH · redaktionelle Definition vom 12.09.2026.",
+      "en": {
+        "role": "A place in the garden. Its specific role is still open.",
+        "kind": "NEWLY NAMED PROJECT PERSPECTIVE",
+        "note": "This display name was requested for the interface. It does not identify a private individual. RESERVE01 and RELATIONVIEW are separate entries.",
+        "sourceLabel": "HALVETH · editorial definition dated 12.09.2026.",
+        "label": "Open slot · 03"
       }
     },
     {
@@ -1654,33 +1640,30 @@ window.HalvethUniverse = {
       }
     },
     {
-      "id": "eve",
-      "profilePath": "entities/eve/",
+      "id": "recordid",
+      "profilePath": "entities/recordid/",
       "sourceRefs": [
         {
           "label": "HALVETH · published entity registry",
           "url": "https://github.com/Juri-Halveth/halveth-scarlet/blob/main/assets/universe-data.js"
         },
         {
-          "label": "HALVETH · verachel",
-          "url": "forschung/figuren-und-perspektiven/#verachel"
-        },
-        {
-          "label": "HALVETH · source manifest",
-          "url": "assets/anchor-manifest.json"
+          "label": "HALVETH · Work log",
+          "url": "forschung/figuren-und-perspektiven/#worklog"
         }
       ],
-      "label": "EVE",
-      "role": "EVE ist die im lokalen Verachel-Vault dokumentierte Tokenbezeichnung.",
-      "kind": "PROJEKT- UND TOKENBEZEICHNUNG",
-      "section": "verachel",
-      "sourceLabel": "Verachel-Open-Vault: lokale Projektdokumentation, 12.09.2026.",
-      "note": "Die Projektbezeichnung belegt keinen ausgeführten Mint oder handelbaren Token.",
+      "label": "Eintragskennung",
+      "role": "Unterscheidet Einträge auch bei gleichem Inhalt.",
+      "kind": "FUNKTION",
+      "section": "worklog",
+      "sourceLabel": "HALVETH · Funktionsregister",
+      "note": "Zwei Beobachtungen können denselben Wert liefern. Die Kennung verweist auf den jeweiligen Eintrag.",
       "en": {
-        "role": "EVE is the token name documented in the local Verachel vault.",
-        "kind": "PROJECT AND TOKEN NAME",
-        "note": "The project name does not establish that a token has been minted or is tradable.",
-        "sourceLabel": "Verachel-Open-Vault: local project documentation, 12.09.2026."
+        "role": "Distinguishes records with identical contents.",
+        "kind": "FUNCTION",
+        "sourceLabel": "HALVETH · Function directory",
+        "note": "Two observations may have the same value. An identifier points to the individual record.",
+        "label": "Record identifier"
       }
     },
     {
@@ -1770,12 +1753,12 @@ window.HalvethUniverse = {
       "kind": "SPIELFIGUR",
       "section": "garden",
       "sourceLabel": "AIHASTO · MiSide",
-      "note": "Der Bezug ist durch die Entwicklerquelle benannt. Mira bleibt eine eigene HALVETH-Projektperspektive.",
+      "note": "Der Bezug ist durch die Entwicklerquelle benannt. Earlysignal bleibt eine eigene HALVETH-Projektperspektive.",
       "url": "https://aihasto.itch.io/miside",
       "en": {
         "role": "A character in AIHASTO’s game MiSide.",
         "kind": "GAME CHARACTER",
-        "note": "The developer source names this connection. Mira remains a separate HALVETH project perspective.",
+        "note": "The developer source names this connection. Earlysignal remains a separate HALVETH project perspective.",
         "sourceLabel": "AIHASTO · MiSide"
       }
     },
@@ -2012,5 +1995,218 @@ window.HalvethUniverse = {
         "note": "FORK, CHECKPOINT and RESTORE are local model operations. Character origins: Marvel. The signature is an authored design."
       }
     }
-  ]
+  ],
+  "worklogNameField": {
+    "schema": "halveth.worklog.name-field.v1",
+    "selectionBasis": "FUNCTIONAL_TERMS_ONLY",
+    "highlights": [
+      {
+        "label": "Auftrag · Task",
+        "code": "TASK",
+        "tone": "#ff9acb",
+        "sourceState": "PROJECT_DISPLAY_TOKEN"
+      },
+      {
+        "label": "Quelle · Source",
+        "code": "SOURCE",
+        "tone": "#9fffe0",
+        "sourceState": "PROJECT_DISPLAY_TOKEN"
+      },
+      {
+        "label": "Beobachtung · Observation",
+        "code": "OBSERVE",
+        "tone": "#a8cbff",
+        "sourceState": "PROJECT_DISPLAY_TOKEN"
+      },
+      {
+        "label": "Vergleich · Comparison",
+        "code": "COMPARE",
+        "tone": "#ffd39e",
+        "sourceState": "PROJECT_DISPLAY_TOKEN"
+      },
+      {
+        "label": "Abweichung · Difference",
+        "code": "DIFF",
+        "tone": "#c6a9ff",
+        "sourceState": "PROJECT_DISPLAY_TOKEN"
+      },
+      {
+        "label": "Entscheidung · Decision",
+        "code": "DECIDE",
+        "tone": "#ffb2d8",
+        "sourceState": "PROJECT_DISPLAY_TOKEN"
+      },
+      {
+        "label": "Verlauf · History",
+        "code": "HISTORY",
+        "tone": "#ff98c6",
+        "sourceState": "PROJECT_DISPLAY_TOKEN"
+      },
+      {
+        "label": "Prüfung · Review",
+        "code": "REVIEW",
+        "tone": "#a5f2ff",
+        "sourceState": "PROJECT_DISPLAY_TOKEN"
+      },
+      {
+        "label": "Fortsetzung · Resume",
+        "code": "RESUME",
+        "tone": "#d9b0ff",
+        "sourceState": "PROJECT_DISPLAY_TOKEN"
+      },
+      {
+        "label": "Ergebnis · Result",
+        "code": "RESULT",
+        "tone": "#ffe29c",
+        "sourceState": "PROJECT_DISPLAY_TOKEN"
+      }
+    ],
+    "microNames": [
+      "TASK-01",
+      "TASK-02",
+      "TASK-03",
+      "TASK-04",
+      "TASK-05",
+      "TASK-06",
+      "TASK-07",
+      "TASK-08",
+      "TASK-09",
+      "TASK-10",
+      "SOURCE-01",
+      "SOURCE-02",
+      "SOURCE-03",
+      "SOURCE-04",
+      "SOURCE-05",
+      "SOURCE-06",
+      "SOURCE-07",
+      "SOURCE-08",
+      "SOURCE-09",
+      "SOURCE-10",
+      "OBSERVE-01",
+      "OBSERVE-02",
+      "OBSERVE-03",
+      "OBSERVE-04",
+      "OBSERVE-05",
+      "OBSERVE-06",
+      "OBSERVE-07",
+      "OBSERVE-08",
+      "OBSERVE-09",
+      "OBSERVE-10",
+      "COMPARE-01",
+      "COMPARE-02",
+      "COMPARE-03",
+      "COMPARE-04",
+      "COMPARE-05",
+      "COMPARE-06",
+      "COMPARE-07",
+      "COMPARE-08",
+      "COMPARE-09",
+      "COMPARE-10",
+      "DIFF-01",
+      "DIFF-02",
+      "DIFF-03",
+      "DIFF-04",
+      "DIFF-05",
+      "DIFF-06",
+      "DIFF-07",
+      "DIFF-08",
+      "DIFF-09",
+      "DIFF-10",
+      "DECIDE-01",
+      "DECIDE-02",
+      "DECIDE-03",
+      "DECIDE-04",
+      "DECIDE-05",
+      "DECIDE-06",
+      "DECIDE-07",
+      "DECIDE-08",
+      "DECIDE-09",
+      "DECIDE-10",
+      "HISTORY-01",
+      "HISTORY-02",
+      "HISTORY-03",
+      "HISTORY-04",
+      "HISTORY-05",
+      "HISTORY-06",
+      "HISTORY-07",
+      "HISTORY-08",
+      "HISTORY-09",
+      "HISTORY-10",
+      "REVIEW-01",
+      "REVIEW-02",
+      "REVIEW-03",
+      "REVIEW-04",
+      "REVIEW-05",
+      "REVIEW-06",
+      "REVIEW-07",
+      "REVIEW-08",
+      "REVIEW-09",
+      "REVIEW-10",
+      "RESUME-01",
+      "RESUME-02",
+      "RESUME-03",
+      "RESUME-04",
+      "RESUME-05",
+      "RESUME-06",
+      "RESUME-07",
+      "RESUME-08",
+      "RESUME-09",
+      "RESUME-10",
+      "RESULT-01",
+      "RESULT-02",
+      "RESULT-03",
+      "RESULT-04",
+      "RESULT-05",
+      "RESULT-06",
+      "RESULT-07",
+      "RESULT-08",
+      "RESULT-09",
+      "RESULT-10",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V",
+      "W",
+      "X",
+      "Y",
+      "Z",
+      "∞"
+    ],
+    "de": {
+      "eyebrow": "HALVETH · Arbeitsprotokoll",
+      "title": "Vom Auftrag zum Ergebnis",
+      "description": "Zehn Begriffe helfen beim Lesen eines Versuchs. Die Nummern zeigen, wie sich mehrere Beobachtungen derselben Art unterscheiden lassen.",
+      "doorLabel": "Begriffe und Kennungen",
+      "microLabel": "Beispielkennungen für zehn Einträge je Kategorie",
+      "listLabel": "Alle Kennungen anzeigen",
+      "sourceNote": "Diese Beispiele enthalten keine Messwerte."
+    },
+    "en": {
+      "eyebrow": "HALVETH · Work log",
+      "title": "From task to result",
+      "description": "Ten terms help you read an experiment. The numbers distinguish observations of the same kind.",
+      "doorLabel": "Terms and identifiers",
+      "microLabel": "Example identifiers for ten entries in each category",
+      "listLabel": "Show all identifiers",
+      "sourceNote": "These examples contain no measurements."
+    }
+  }
 };

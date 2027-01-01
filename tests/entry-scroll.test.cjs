@@ -36,7 +36,7 @@ test('new entries and reloads reset restored scroll at bounded browser lifecycle
 });
 
 test('application hashes select state without acquiring a document scroll destination', () => {
-  const page = entry({ hash: '#rachel', application: true });
+  const page = entry({ hash: '#handoff', application: true });
   page.emit('load');
   assert.equal(page.scrolls.length, 1);
   assert.equal(page.scrolls[0].top, 0);

@@ -11,7 +11,7 @@ function page() {
     addEventListener(type,listener){this.listeners[type]=listener;}
   });
   globalThis.document={createElement:element,getElementById(id){if(!nodes.has(id))nodes.set(id,element());return nodes.get(id);}};
-  const entities=[{id:'scarlet',label:'SCARLET'},{id:'mara',label:'MARA'}],frames=[];
+  const entities=[{id:'scarlet',label:'SCARLET'},{id:'balanceview',label:'BALANCEVIEW'}],frames=[];
   const ui=bindSignatureUI({entities,getLanguage:()=> 'en',onChange:(...args)=>frames.push(args)});
   const event=(id,type)=>nodes.get(id).listeners[type]();
   return {nodes,entities,frames,ui,event};
@@ -22,10 +22,10 @@ test('comparison uses the edited active branch of the partner and keeps both ide
   p.nodes.get('sig-coherence').value='100';p.event('sig-coherence','change');
   p.event('signature-fork','click');
   p.nodes.get('sig-memory').value='0';p.event('sig-memory','change');
-  assert.equal(p.ui.all().find(s=>s.entityId==='mara').values.memory,0,'the shared wave receives the edited branch');
-  p.ui.select(p.entities[0]);p.nodes.get('signature-partner').value='mara';p.event('signature-partner','change');
+  assert.equal(p.ui.all().find(s=>s.entityId==='balanceview').values.memory,0,'the shared wave receives the edited branch');
+  p.ui.select(p.entities[0]);p.nodes.get('signature-partner').value='balanceview';p.event('signature-partner','change');
   const [selected,partner]=p.frames.at(-1);
-  assert.equal(selected.entityId,'scarlet');assert.equal(partner.entityId,'mara');
+  assert.equal(selected.entityId,'scarlet');assert.equal(partner.entityId,'balanceview');
   assert.equal(partner.values.coherence,1);assert.equal(partner.values.memory,0);
   p.ui.select(p.entities[1]);assert.equal(p.frames.at(-1)[1],null,'self comparison is cleared');
 });

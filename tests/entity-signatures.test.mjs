@@ -47,7 +47,7 @@ test('branch and transition budgets stop growth explicitly',()=>{
   assert.throws(()=>transition(history,'RESTORE'),/limit/);assert.equal(history.events.length,MAX_TRANSITIONS);
 });
 test('docking preserves both directions and makes no suitability claim',()=>{
-  const a=signatureFor({id:'scarlet'}),b=signatureFor({id:'mara'}),ab=docking(a,b),ba=docking(b,a);
+  const a=signatureFor({id:'scarlet'}),b=signatureFor({id:'balanceview'}),ab=docking(a,b),ba=docking(b,a);
   for(const entry of ab.contributions){const inverse=ba.contributions.find(c=>c.axis===entry.axis);assert.equal(entry.aToB,inverse.bToA);assert.equal(entry.bToA,inverse.aToB);}
   assert.equal(ab.status,'DESIGN_COMPARISON');assert.throws(()=>docking(a,a),/distinct/);
 });

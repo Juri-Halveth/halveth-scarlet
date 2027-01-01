@@ -24,7 +24,11 @@ test('all entities have a distinct static bilingual profile, editable dossier an
     assert.ok(html.includes(`<nav class="profile-bottom"><a href="../#${entity.id}">`), entity.id);
     const dossier = read(`docs/entities/${entity.id}.md`);
     assert.ok(html.includes(`data-entity-id="${entity.id}"`));
-    assert.ok(decode(html).includes(`<h1>${entity.label}</h1>`));
+    const heading = decode(html).match(/<h1>(.*?)<\/h1>/)[1];
+    if (entity.en.label && entity.en.label !== entity.label) {
+      assert.equal(heading, '<span data-lang="de">'+entity.label+'</span><span data-lang="en">'+entity.en.label+'</span>');
+      assert.equal(JSON.parse(read('languages/catalog.json')).strings[entity.label].en, entity.en.label);
+    } else assert.equal(heading, entity.label);
     assert.match(html, /<div data-lang="de" lang="de">/);
     assert.match(html, /<div data-lang="en" lang="en">/);
     assert.ok(decode(html).includes(entity.role));
@@ -61,33 +65,33 @@ test('every local profile asset, companion route and source fragment exists', ()
     }
   }
 });
-test('VERACHEL retains its interactive field and Mira has its documented history rather than a fabricated biography', () => {
-  const verachel = read('entities/verachel/index.html');
-  assert.match(verachel, /<details class="profile-names" id="name-field">/);
-  assert.match(verachel, /id="name-search"/);
-  assert.equal([...verachel.matchAll(/class="profile-signal"/g)].length, registry.verachelNameField.highlights.length);
-  assert.ok(verachel.includes('assets/entity-profile.js'));
-  const mira = read('docs/entities/mira.md');
-  assert.match(mira, /neun historischen Projektlinsen/);
-  assert.match(mira, /Mita aus MiSide/);
+test('WORKLOG retains its interactive field and Earlysignal has its documented history rather than a fabricated biography', () => {
+  const worklog = read('entities/worklog/index.html');
+  assert.match(worklog, /<details class="profile-names" id="name-field">/);
+  assert.match(worklog, /id="name-search"/);
+  assert.equal([...worklog.matchAll(/class="profile-signal"/g)].length, registry.worklogNameField.highlights.length);
+  assert.ok(worklog.includes('assets/entity-profile.js'));
+  const earlysignal = read('docs/entities/earlysignal.md');
+  assert.match(earlysignal, /neun historischen Projektlinsen/);
+  assert.match(earlysignal, /Mita aus MiSide/);
   assert.match(read('docs/entities/ironman.md'), /Redaktioneller Ansatz/);
 });
 test('profile and name search update visible entries and accessible counts', () => {
   const entries = [
-    {dataset: {search: 'mira transitions'}, hidden: false},
+    {dataset: {search: 'earlysignal transitions'}, hidden: false},
     {dataset: {search: 'dormammu questions'}, hidden: false}
   ];
-  const nameEntries = [{dataset:{name:'MIRA'},hidden:false},{dataset:{name:'ROSA'},hidden:false}];
+  const nameEntries = [{dataset:{name:'EARLYSIGNAL'},hidden:false},{dataset:{name:'RELATIONVIEW'},hidden:false}];
   const inputs = Object.fromEntries(['profile-search','name-search'].map(id => [id,{value:'',addEventListener(type,fn){this[type]=fn;}}]));
   const statuses = {'profile-results':{},'name-results':{}};
   const events = [];
   const document = {documentElement:{lang:'en'},getElementById:id=>inputs[id]||statuses[id],querySelectorAll:selector=>selector==='.profile-grid > li'?entries:nameEntries};
   const window = {HalvethLanguage:{get:()=>'en'},addEventListener(_type,fn){events.push(fn);}};
   vm.runInNewContext(read('assets/entity-profile.js'),{window,document});
-  inputs['profile-search'].value='MIRA';inputs['profile-search'].input();
+  inputs['profile-search'].value='EARLYSIGNAL';inputs['profile-search'].input();
   assert.deepEqual(entries.map(entry=>entry.hidden),[false,true]);
   assert.equal(statuses['profile-results'].textContent,'1 of 2 entries');
-  inputs['name-search'].value='rosa';inputs['name-search'].input();
+  inputs['name-search'].value='relationview';inputs['name-search'].input();
   assert.deepEqual(nameEntries.map(entry=>entry.hidden),[true,false]);
   inputs['profile-search'].value='unknown';inputs['profile-search'].input();
   assert.equal(statuses['profile-results'].textContent,'0 of 2 entries');

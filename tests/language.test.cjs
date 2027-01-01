@@ -53,14 +53,24 @@ test('retired coin profiles are absent from the active multilingual catalog and 
   assert.equal(JSON.stringify(context.window.HalvethHubTranslations),JSON.stringify(catalog.strings));
   for(const [key,value] of Object.entries(catalog.strings))assert.doesNotMatch(key+' '+JSON.stringify(value),/manta|aster · chain|rtx/i);
 });
-test('VERACHEL name field keeps ten readable signals and an open non-ranking micro field',()=>{
+test('WORKLOG name field keeps ten readable signals and an open non-ranking micro field',()=>{
   const context={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../assets/universe-data.js'),'utf8'),context);
-  const field=context.window.HalvethUniverse.verachelNameField;
-  assert.equal(field.schema,'halveth.verachel.name-field.v1');
+  const field=context.window.HalvethUniverse.worklogNameField;
+  assert.equal(field.schema,'halveth.worklog.name-field.v1');
   assert.equal(field.highlights.length,10);
   assert.equal(new Set(field.highlights.map(item=>item.label)).size,10);
   assert(field.microNames.length>=100);
   assert(field.microNames.includes('A')&&field.microNames.includes('Z')&&field.microNames.includes('∞'));
-  assert.equal(field.highlights[0].source,'https://www.youtube.com/watch?v=3hDQwIyKJ2o');
+  assert(field.highlights.every(item=>!item.source && /^[A-Z]+$/.test(item.code)));
+  assert.equal(field.microNames.filter(id=>/^[A-Z]+-[0-9]{2}$/.test(id)).length,100);
   for(const language of ['de','en'])for(const key of ['eyebrow','title','description','doorLabel','microLabel','listLabel','sourceNote'])assert(field[language][key].length,language+'.'+key);
+});
+
+test('work log switches headings, descriptions and navigation together',()=>{
+  const text=fs.readFileSync(path.join(__dirname,'../forschung/figuren-und-perspektiven/index.html'),'utf8');
+  const section=text.match(/<section id="worklog">([\s\S]+?)<\/section>/)[1];
+  for(const lang of ['de','en']){
+    assert.equal(section.split('data-lang="'+lang+'" lang="'+lang+'"').length-1,3);
+  }
+  assert.doesNotMatch(section,/<(?:span|p) lang=/);
 });

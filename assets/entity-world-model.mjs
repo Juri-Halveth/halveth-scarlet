@@ -1,3 +1,4 @@
+import {currentId} from './previous-ids.mjs';
 export const TIMELINE_KEY = 'halveth-character-moments-v1';
 export const MAX_MOMENTS = 80;
 export const MOMENT_SCHEMA = 'halveth.character-moments.v1';
@@ -42,6 +43,8 @@ export function readMoments(raw, ids) {
     const value = JSON.parse(raw);
     if (value.schema !== MOMENT_SCHEMA || !Array.isArray(value.moments) || value.moments.length > MAX_MOMENTS) throw new Error('Invalid timeline');
     for (const m of value.moments) {
+      // Only a freshly parsed object is changed. The stored JSON is untouched.
+      if (m && typeof m === 'object' && Object.hasOwn(m, 'entityId')) m.entityId = currentId(m.entityId, ids);
       if (!m || Object.keys(m).sort().join(',') !== 'entityId,recordedAt' || !ids.has(m.entityId) || typeof m.recordedAt !== 'string' || new Date(m.recordedAt).toISOString() !== m.recordedAt) throw new Error('Invalid moment');
     }
     return { moments: value.moments, state: 'LOADED' };

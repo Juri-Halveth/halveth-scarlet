@@ -2,6 +2,8 @@
 
 # Zustände, Zeit und Varianten · Interaktiver Funktionsraum
 
+[HALVETH und LUCINETA](https://github.com/Juri-Halveth/halveth-forschungslabor/blob/main/SYSTEME.md) · [Arbeitsprotokoll](https://juri-halveth.github.io/halveth-scarlet/entities/worklog/) · [Funktionen nachschlagen](https://juri-halveth.github.io/halveth-scarlet/entities/)
+
 Gib einen kurzen Text ein, erzeuge eine Variante und spiele die gespeicherten Schritte noch einmal ab. Daneben kannst du eine Zellensimulation anhalten und beobachten, wie sich ihr Zustand mit jedem Schritt verändert. Beide Werkzeuge laufen in deinem Browser.
 
 [**Funktionsraum direkt öffnen**](https://juri-halveth.github.io/halveth-scarlet/) · [Technische Demos](https://juri-halveth.github.io/halveth-scarlet/forschung/wegweiser/) · [Quellcode](https://github.com/Juri-Halveth/halveth-scarlet/tree/main)
@@ -10,7 +12,7 @@ Gib einen kurzen Text ein, erzeuge eine Variante und spiele die gespeicherten Sc
 
 [Alte glTF-Arbeitskopien unter Windows prüfen und reparieren](docs/WINDOWS_GLTF_RECOVERY.md).
 
-![SCARLET: verzweigte Zustände und Zellräume](assets/netz-starship-hero.svg)
+![HALVETH: verzweigte Zustände und Zellräume](assets/netz-starship-hero.svg)
 
 [HALVETH-Projektübersicht](https://juri-halveth.github.io/arbeiten/) · [Starship Lab als optionales Experiment](https://juri-halveth.github.io/universum/)
 

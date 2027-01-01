@@ -1,3 +1,4 @@
+import {currentId} from '../../assets/previous-ids.mjs';
 import { createQuest, validateQuest } from './quest.mjs';
 import { createExpedition, validateExpedition } from './expedition.mjs';
 export { REGIONS } from './regions.mjs';
@@ -40,10 +41,12 @@ export function validateSave(value, ids) {
   if (!value || value.schema !== 'halveth.ashbound.save.v1' || value.version !== VERSION) throw new Error('save-schema');
   if (!Array.isArray(value.choices) || value.choices.length > 5 || value.choices.some(v => !Number.isInteger(v) || v < 0 || v > 2)) throw new Error('save-choices');
   if (!REGIONS.some(r => r.id === value.region)) throw new Error('save-region');
-  if (!Array.isArray(value.party) || value.party.length > 3 || new Set(value.party).size !== value.party.length || value.party.some(id => !ids.has(id))) throw new Error('save-party');
+  if (!Array.isArray(value.party) || value.party.length > 3) throw new Error('save-party');
+  const party = value.party.map(id => currentId(id, ids));
+  if (new Set(party).size !== party.length || party.some(id => !ids.has(id))) throw new Error('save-party');
   if (!Array.isArray(value.books) || value.books.length > 6 || value.books.some(id => !Number.isInteger(id) || id < 0 || id > 5)) throw new Error('save-books');
   return { schema: value.schema, version: VERSION, choices: [...value.choices], region: value.region,
-    party: [...value.party], books: [...new Set(value.books)], quest: value.quest === undefined ? createQuest() : validateQuest(value.quest),
+    party, books: [...new Set(value.books)], quest: value.quest === undefined ? createQuest() : validateQuest(value.quest),
     expedition: value.expedition === undefined ? createExpedition() : validateExpedition(value.expedition) };
 }
 export function replay(Story, compiled, choices) {

@@ -25,14 +25,14 @@ Du bist nicht hier, um eine Prophezeiung abzuarbeiten. Du bist hier, weil drei w
 Das Archiv der widersprechenden Zeugen
 Neral legt drei Rollen nebeneinander: das Logbuch einer Faehre, die Aussage einer Vertriebenen und eine unvollstaendige Skizze. Keine ist eine Stimme der ganzen Welt.
 Die Faehre erreichte den Hafen. Neral erinnert sich an eine Rettung, die Vertriebene an eine verschlossene Anlegestelle. Die fehlende Seite kann beide Erzaehlungen veraendern, aber ein fehlendes Blatt ist noch kein Urteil.
-VERACHEL fragt: "Wessen Schweigen haben wir bisher fuer Zustimmung gehalten?"
+WORKLOG fragt: "Wessen Schweigen haben wir bisher fuer Zustimmung gehalten?"
 * [Die widerspruechlichen Rollen bleiben gemeinsam sichtbar.]
   ~ wissen += 1
   Ihr bindet Herkunft und Luecken an jede Rolle. Das Archiv wird schwerer zu lesen und schwerer zu missbrauchen.
   -> krater
 * [Die Bewohner sollen eine eigene Chronik hinzufuegen.]
   ~ freiheit += 1
-  Zwischen den alten Rollen liegt nun Platz fuer neue Stimmen. MIRA liest eine davon; MITA behaelt ihre eigene Geschichte. Ein aehnlicher Name macht sie nicht zur selben Figur.
+  Zwischen den alten Rollen liegt nun Platz fuer neue Stimmen. EARLYSIGNAL liest eine davon; MITA behaelt ihre eigene Geschichte. Ein aehnlicher Name macht sie nicht zur selben Figur.
   -> krater
 * [Die fragilen Originale werden gesichert, gelesen wird aus Kopien.]
   ~ fuersorge += 1
@@ -78,7 +78,7 @@ Avens Buch bietet drei Versuche. In ASHBOUND sind sie Spielhandlungen. Im Labor 
 * [Wir erproben mehrere Zukuenfte an einer Kopie.]
   ~ freiheit += 1
   ~ wissen += 1
-  Im Modell fallen drei Steine verschieden. Draussen ist noch keiner gefallen. VERACHEL trennt die Aufzeichnungen.
+  Im Modell fallen drei Steine verschieden. Draussen ist noch keiner gefallen. WORKLOG trennt die Aufzeichnungen.
   -> garten
 
 === garten ===
@@ -86,7 +86,7 @@ Avens Buch bietet drei Versuche. In ASHBOUND sind sie Spielhandlungen. Im Labor 
 # chapter:5
 Neunundsechzig Perspektiven
 Miora stellt im Garten Stuehle fuer viele Blickwinkel auf. Die Bewohner bleiben eigene Figuren; die Konstellation im Archiv fuehrt ihre anderen Namen getrennt.
-RACHEL fragt nach dem naechsten Schritt. LUCINET nach dem Zusammenhang. HALVETH nach der Quelle. Scarlet nach der Moeglichkeit, die noch niemand ausprobieren durfte.
+HANDOFF fragt nach dem naechsten Schritt. LUCINET nach dem Zusammenhang. HALVETH nach der Quelle. Scarlet nach der Moeglichkeit, die noch niemand ausprobieren durfte.
 Die Antworten stimmen nicht automatisch ueberein. Gerade deshalb soll jede Entscheidung einen Rueckweg behalten.
 * [Wir veroeffentlichen die Quellen und laden zu Gegenentwuerfen ein.]
   ~ wissen += 1
