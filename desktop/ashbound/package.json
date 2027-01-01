@@ -16,6 +16,7 @@
   },
   "overrides": {
     "plist": "5.0.1",
+    "@electron/asar": { "glob": "15.0.21" },
     "semver": "7.8.6"
   }
 }
